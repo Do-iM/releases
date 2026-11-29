@@ -69,7 +69,7 @@ Your email address, date of birth, and the email address used for verification a
 
 ## 4. Retention and deletion
 
-Personal information is deleted without delay when you delete your account. Posts and comments you delete are deleted right away and are not kept. In the following cases, information is kept for the stated period and then deleted.
+Personal information is deleted without delay when you delete your account. In the following cases, information is kept for the stated period and then deleted.
 
 | Information kept | Period | Reason |
 |---|---|---|

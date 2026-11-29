@@ -31,7 +31,7 @@ These terms set out the rights, obligations, and responsibilities of DDD (the "O
 
 1. You must be at least 14 years old to sign up.
 2. You sign up by signing in with a Google or Apple account and creating a profile.
-3. You must enter your real name, gender, and date of birth. You can change your gender and date of birth after sign-up in Edit profile in the app.
+3. You must enter your real name, gender, and date of birth.
 4. You may not use another person's account or hand your account over to someone else.
 5. The Operator may refuse a sign-up, or cancel it later, if:
    - false information was entered or the user impersonated someone else;
@@ -75,9 +75,9 @@ Users must not:
 ## Article 8 (Content)
 
 1. The rights to and responsibility for content belong to the user who posted it.
-2. Users allow the Operator to use their content to the extent needed to provide the Service (showing it, storing it, resizing it, and so on). The Operator will not use content for other purposes outside the Service without the user's consent.
+2. Users allow the Operator to use their content to the extent needed to provide the Service (showing it, storing it, resizing it, and so on).
 3. The Operator may hide or delete content that breaks Article 7 without prior notice.
-4. Content a user deletes is deleted right away and not kept. However, if it was reported before being deleted, the record saved at the time of the report is kept until the report is handled (at most 90 days from the report). See the Privacy Policy for details.
+4. If content was reported before being deleted, the record saved at the time of the report is kept until the report is handled (at most 90 days from the report). See the Privacy Policy for details.
 5. If you find content that infringes your rights, you can ask the Operator to remove it.
 
 ## Article 9 (Reports and restrictions)
@@ -105,7 +105,7 @@ Users must not:
 
 ## Article 11 (Notifications and advertising)
 
-1. The Operator may send notifications needed to use the Service (new messages, comments, nearby meetups, important announcements). Users can turn each type off in the app's settings.
+1. The Operator may send notifications needed to use the Service (new messages, comments, nearby meetups, important announcements).
 2. Advertising messages are sent only to users who have agreed to receive them, and users can opt out at any time in Settings > Notifications.
 
 ## Article 12 (Account deletion and termination)
