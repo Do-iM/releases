@@ -93,7 +93,7 @@ The Operator does not provide your personal information to outside parties excep
 You may request access to, correction or deletion of, or suspension of processing of your personal information. In the app, you can do so as follows:
 
 - **Access and correction**: view and change your nickname and character in your profile on the home screen.
-- **Deletion (account deletion)**: use "Delete Apple Game account" (Apple Game records only) or "Delete entire account" (all of the Operator's apps and your sign-in account) under Settings > Delete account in the app. A guest account is deleted right away together with its data. If you linked Google or Apple, "Delete entire account" is also available at https://apps.dee3.me/account/ after removing the app.
+- **Deletion (account deletion)**: use "Delete Apple Game account" (Apple Game records only) or "Delete entire account" (all of the Operator's apps and your sign-in account) under Settings > Delete account in the app. A guest account is deleted together with its data. If you linked Google or Apple, "Delete entire account" is also available at https://apps.dee3.me/account/ after removing the app.
 - **Refusing personalized ads**: turn off or reset the advertising identifier in your device settings. In regions where the consent dialog appears, you can also refuse there.
 
 You can also make requests by contacting us below, and the Operator will handle them without delay (within 10 days). A legal representative or a person you authorize can also make requests.
@@ -114,6 +114,13 @@ The Service can be used with a guest account without giving a name or contact de
 - Privacy officer: Kim Donghyeon (Representative)
 - Email: contact@dee3.me
 - Operator: DDD (502-1 37, Daelim Plaza, 56 Yongho 1-ro, Gunpo-si, Gyeonggi-do (Dang-dong), Republic of Korea)
+
+If you need to report or get advice about a privacy violation, you can contact the following Korean agencies:
+
+- Personal Information Infringement Report Center: privacy.kisa.or.kr, 118 (in Korea)
+- Personal Information Dispute Mediation Committee: www.kopico.go.kr, 1833-6972
+- Supreme Prosecutors' Office Cyber Investigation Division: www.spo.go.kr, 1301 (in Korea)
+- Korean National Police Agency Cyber Bureau: ecrm.police.go.kr, 182 (in Korea)
 
 ## 11. Changes to this policy
 
