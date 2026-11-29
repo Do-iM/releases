@@ -7,7 +7,7 @@ title: Apple Game Privacy Policy
 
 DDD (the "Operator") values the personal information of users of Apple Game (the "Service") and complies with the Personal Information Protection Act of Korea and other applicable laws. This policy explains what information the Operator collects and why, how it is used, and when it is deleted.
 
-- Effective date: December 1, 2026
+- Effective date: November 29, 2026
 - Version: 2.0
 
 This is an English translation of the Korean original ([한국어](ko/privacy)). If the two differ, the Korean version prevails.
