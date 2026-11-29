@@ -23,8 +23,6 @@ DDD ("we") operates Intervi (면저비, the "Service"). This policy explains wha
 | Google or Apple account identifier, email address | Required | Google / Apple sign-in |
 | Name (what the interviewer calls you; need not be your real name), job category and role | Required | Entered by you |
 
-If you choose "Hide My Email" with Apple, we only receive Apple's relay address. We never receive your Google or Apple password.
-
 ### While you use the Service
 
 | Item | Required | Notes |
@@ -39,8 +37,6 @@ If you choose "Hide My Email" with Apple, we only receive Apple's relay address.
 | Push notification token, device type (Android / iOS) | Optional (device permission) | To tell you when an interview evaluation is ready. |
 | Feedback you send, app version, device type, display language | Written by you | To answer you and improve the Service. |
 | Usage logs, access times, IP address | Automatic | Kept by the server for troubleshooting and fraud prevention. |
-
-We do not collect national ID numbers, phone numbers, contacts, location, or card details. Please do not enter such information in your resume or cover letters.
 
 ## 2. How we use it
 
@@ -93,7 +89,7 @@ We do not share your information except as described in section 5, or when requi
 
 Deleting your Intervi account or your entire account does not cancel a store subscription. Cancel it in Google Play or App Store subscription management.
 
-You can also contact us below; we respond within 10 days.
+You can also contact us below; we handle requests within the period set by law.
 
 ## 8. Children
 
@@ -114,6 +110,6 @@ The Service is for people aged 14 and over. If we learn that a child under 14 us
 
 ## 11. Changes
 
-We announce changes in the app and on this page.
+We post changes on this page.
 
 - November 29, 2026: First version (1.0)

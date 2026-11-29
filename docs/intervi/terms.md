@@ -42,7 +42,7 @@ We may change or discontinue parts of the Service. We will announce changes that
 ## 5. Your content
 
 1. You keep the rights to the resumes, cover letters, job postings and answers you enter.
-2. We store and process them only as needed to provide the Service. They are never shown to other users or used for advertising.
+2. We store and process them as needed to provide the Service.
 3. Do not enter content that infringes others' personal information, trade secrets or rights.
 
 ## 6. Subscriptions
@@ -52,9 +52,7 @@ We may change or discontinue parts of the Service. We will announce changes that
    - Basic: unlimited 10-minute interviews with 1 interviewer and AI cover letters, and 1 AI suggested answer per interview.
    - Pro: unlimited interviews of up to 30 minutes with up to 3 interviewers, AI cover letters and AI suggested answers.
 3. Payments are processed by Google Play and the App Store; payments and refunds follow each store's policy. Subscriptions renew automatically every month until you cancel them in the store's subscription management. Deleting your Intervi account or your entire account does not cancel them.
-4. Upgrading from Basic to Pro takes effect right away, and the unused part of your Basic payment is settled under each store's policy. Switching from Pro to Basic takes effect at the next renewal.
-5. On another device or after reinstalling, use "Restore Purchases" to continue your subscription.
-6. "Unlimited" means use by a person. Bulk use by automated means may be restricted under section 8.
+4. "Unlimited" means use by a person. Bulk use by automated means may be restricted under section 8.
 
 ## 7. Energy
 
