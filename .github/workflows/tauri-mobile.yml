@@ -166,4 +166,43 @@ jobs:
           pnpm tauri ios build --export-method app-store-connect --config src-tauri/tauri.ci.conf.json
           ipa=$(find src-tauri/gen/apple/build -name '*.ipa' | head -1)
           [ -n "$ipa" ] || { echo "No IPA"; exit 1; }
+
+          # IPA 안의 앱과 Frameworks/ 의 서명이 모두 맞는지 (같은 팀으로 서명됐는지) 본다.
+          verify_ipa() {
+            local dir app team ok=0 code
+            dir=$(mktemp -d) && unzip -q "$1" -d "$dir"
+            app=$(find "$dir/Payload" -maxdepth 1 -name '*.app' | head -1)
+            team=$(codesign -dv "$app" 2>&1 | sed -n 's/^TeamIdentifier=//p')
+            for code in "$app" "$app"/Frameworks/*; do
+              [ -e "$code" ] || continue
+              echo "== ${code#"$dir"/Payload/}"
+              codesign -dv "$code" 2>&1 | grep -E '^(Authority|TeamIdentifier)=' | head -2
+              if ! codesign --verify --strict "$code" 2>&1; then ok=1
+              elif [ "$(codesign -dv "$code" 2>&1 | sed -n 's/^TeamIdentifier=//p')" != "$team" ]; then echo "team differs from the app ($team)"; ok=1; fi
+            done
+            rm -rf "$dir"; return $ok
+          }
+
+          # Tauri 는 API 키로 서명할 때 서명 없이 아카이브하고 앱 실행 파일만 임시 인증서로 서명한 뒤 내보내며 진짜로 서명한다.
+          # 그래서 앱에 들어간 프레임워크(예: 광고 SDK 의 Swift 패키지)는 서명이 없거나 깨진 채로 남아 TestFlight 가 거절한다 (90035).
+          # 그런 때만: 아카이브 안의 프레임워크를 임시(ad-hoc)로 서명해 두고 같은 설정으로 다시 내보낸다. 프레임워크가 없는 앱은 그대로 지나간다.
+          if ! verify_ipa "$ipa"; then
+            echo "::warning title=iOS 서명::앱에 든 프레임워크의 서명이 맞지 않아 서명한 뒤 다시 내보낸다."
+            archive=$(find src-tauri/gen/apple/build -maxdepth 1 -name '*.xcarchive' | head -1)
+            [ -n "$archive" ] || { echo "No xcarchive"; exit 1; }
+            for code in "$archive"/Products/Applications/*.app/Frameworks/*; do
+              [ -e "$code" ] && codesign --force --sign - --timestamp=none "$code"
+            done
+            plist="$RUNNER_TEMP/ExportOptions.plist"
+            /usr/libexec/PlistBuddy -c 'Add :method string app-store-connect' -c 'Add :signingStyle string automatic' \
+              -c "Add :teamID string $APPLE_DEVELOPMENT_TEAM" "$plist"
+            out="$RUNNER_TEMP/export"
+            rm -rf "$out"
+            xcodebuild -exportArchive -archivePath "$archive" -exportOptionsPlist "$plist" -exportPath "$out" \
+              -allowProvisioningUpdates -authenticationKeyID "$APPLE_API_KEY" -authenticationKeyPath "$APPLE_API_KEY_PATH" \
+              -authenticationKeyIssuerID "$APPLE_API_ISSUER"
+            ipa=$(find "$out" -name '*.ipa' | head -1)
+            [ -n "$ipa" ] || { echo "No IPA after re-export"; exit 1; }
+            verify_ipa "$ipa" || { echo "::error title=iOS 서명::다시 내보낸 IPA 의 서명도 맞지 않아 올리지 않는다."; exit 1; }
+          fi
           xcrun altool --upload-app -t ios -f "$ipa" --apiKey "$APPLE_API_KEY" --apiIssuer "$APPLE_API_ISSUER"
