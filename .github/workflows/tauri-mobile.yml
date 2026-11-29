@@ -167,28 +167,49 @@ jobs:
           ipa=$(find src-tauri/gen/apple/build -name '*.ipa' | head -1)
           [ -n "$ipa" ] || { echo "No IPA"; exit 1; }
 
-          # 서명 진단 (막지 않는다): 앱과 Frameworks/* 의 서명자·지정 요구사항(designated requirement)과 --deep 검사,
-          # 그리고 내보내기(export)가 남긴 codesign 기록을 출력한다. 앱에 든 프레임워크만 TestFlight 가 거절(90035)한 원인을 찾으려는 것.
-          (
-            dir=$(mktemp -d) && unzip -q "$ipa" -d "$dir"
-            app=$(find "$dir/Payload" -maxdepth 1 -name '*.app' | head -1)
-            for code in "$app" "$app"/Frameworks/*; do
-              [ -e "$code" ] || continue
-              echo "::group::sign ${code#"$dir"/Payload/}"
-              codesign -dvvv "$code" 2>&1 | grep -vE '^(Executable|Hash choices|CMSDigest|CDHash|Timestamp|Info.plist|Sealed Resources|Internal requirements)' || true
-              codesign -d -r- "$code" 2>&1 || true
-              echo "::endgroup::"
-            done
-            echo "::group::verify --deep"
-            codesign --verify --deep --strict --verbose=4 "$app" 2>&1 || echo "deep verify failed"
-            echo "::endgroup::"
-            echo "::group::export codesign log"
-            find /var/folders "${TMPDIR:-/tmp}" -maxdepth 5 -name '*.xcdistributionlogs' 2>/dev/null | while read -r logs; do
-              echo "$logs"; ls "$logs"
-              grep -rhE 'codesign|--requirements|Signing|designated' "$logs" 2>/dev/null | cut -c1-600 | head -80
-            done
-            echo "::endgroup::"
-            rm -rf "$dir"
-          ) || true
+          # 앱에 든 프레임워크(예: 광고 SDK 의 Swift 패키지) 서명 맞추기.
+          # Tauri 는 API 키로 서명할 때 서명 없이 아카이브하므로, 아카이브 안의 프레임워크에는 만든 곳(Google)의 원래 서명이 남는다.
+          # 내보내기(export)는 그 원래 서명의 식별자(예: GoogleMobileAds)로 지정 요구사항(designated requirement)을 만들면서
+          # 서명 식별자는 번들 ID(com.google.GoogleMobileAds)로 써서, 프레임워크가 자기 요구사항을 못 맞추고 TestFlight 가 90035 로 거절한다.
+          # 그래서 식별자가 번들 ID 와 다른 프레임워크가 있으면 아카이브 안에서 임시(ad-hoc)로 다시 서명해 식별자를 맞추고 같은 설정으로 다시 내보낸다.
+          # 프레임워크가 없는 앱은 그대로 지나간다.
+          archive=$(find src-tauri/gen/apple/build -maxdepth 1 -name '*.xcarchive' | head -1)
+          [ -n "$archive" ] || { echo "No xcarchive"; exit 1; }
+          resigned=0
+          for code in "$archive"/Products/Applications/*.app/Frameworks/*.framework; do
+            [ -e "$code" ] || continue
+            id=$(codesign -dv "$code" 2>&1 | sed -n 's/^Identifier=//p' || true)
+            bundle_id=$(/usr/libexec/PlistBuddy -c 'Print :CFBundleIdentifier' "$code/Info.plist" 2>/dev/null || true)
+            if [ -n "$bundle_id" ] && [ "$id" != "$bundle_id" ]; then
+              echo "re-sign ${code##*/}: identifier '$id' -> '$bundle_id'"
+              codesign --force --sign - --timestamp=none "$code"
+              resigned=1
+            fi
+          done
+          if [ "$resigned" = 1 ]; then
+            plist="$RUNNER_TEMP/ExportOptions.plist"
+            rm -f "$plist"
+            /usr/libexec/PlistBuddy -c 'Add :method string app-store-connect' -c 'Add :signingStyle string automatic' \
+              -c "Add :teamID string $APPLE_DEVELOPMENT_TEAM" "$plist"
+            out="$RUNNER_TEMP/export"
+            rm -rf "$out"
+            xcodebuild -exportArchive -archivePath "$archive" -exportOptionsPlist "$plist" -exportPath "$out" \
+              -allowProvisioningUpdates -authenticationKeyID "$APPLE_API_KEY" -authenticationKeyPath "$APPLE_API_KEY_PATH" \
+              -authenticationKeyIssuerID "$APPLE_API_ISSUER"
+            ipa=$(find "$out" -name '*.ipa' | head -1)
+            [ -n "$ipa" ] || { echo "No IPA after re-export"; exit 1; }
+          fi
+
+          # 올리기 전에: 앱과 Frameworks/* 가 각자 자기 지정 요구사항을 맞추는지 본다 (-v 가 있어야 요구사항 불일치가 실패로 나온다).
+          dir=$(mktemp -d) && unzip -q "$ipa" -d "$dir"
+          bad=0
+          for code in "$dir"/Payload/*.app "$dir"/Payload/*.app/Frameworks/*; do
+            [ -e "$code" ] || continue
+            echo "== ${code#"$dir"/Payload/}: $(codesign -dv "$code" 2>&1 | grep -E '^(Identifier|Authority)=' | head -2 | tr '\n' ' ')"
+            codesign -d -r- "$code" 2>&1 | grep designated || true
+            codesign --verify --strict -v "$code" 2>&1 || bad=1
+          done
+          rm -rf "$dir"
+          [ "$bad" = 0 ] || { echo "::error title=iOS 서명::IPA 의 서명이 자기 지정 요구사항을 맞추지 못해 올리지 않는다."; exit 1; }
           xcrun altool --validate-app -t ios -f "$ipa" --apiKey "$APPLE_API_KEY" --apiIssuer "$APPLE_API_ISSUER"
           xcrun altool --upload-app -t ios -f "$ipa" --apiKey "$APPLE_API_KEY" --apiIssuer "$APPLE_API_ISSUER"
