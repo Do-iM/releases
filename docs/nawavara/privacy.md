@@ -157,7 +157,7 @@ If you need to report or get advice about a privacy violation, you can contact t
 
 ## 11. Changes to this policy
 
-We will announce changes in the app and on this page at least 7 days before they take effect.
+We will announce changes in the app and on this page.
 
 - November 21, 2026: first effective (version 1.0)
 - November 29, 2026: added usage statistics and the dates key features were first used to the information collected (version 1.1)

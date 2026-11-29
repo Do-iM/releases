@@ -24,7 +24,7 @@ These terms set out the rights, obligations, and responsibilities of DDD (the "O
 ## Article 3 (Effect and changes of these terms)
 
 1. These terms are posted in the app and on the Operator's web page, and take effect when the user agrees to them.
-2. The Operator may change these terms within the limits of the law. The Operator will announce changes in the app at least 7 days before they take effect, or at least 30 days before for changes unfavorable to users.
+2. The Operator may change these terms within the limits of the law. The Operator will announce changes in the app.
 3. A user who does not agree to the changed terms may delete their account. If the user does not object by the effective date after the announcement, the user is deemed to have agreed. The announcement will say so.
 
 ## Article 4 (Sign-up and accounts)
