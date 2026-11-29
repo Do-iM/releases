@@ -18,7 +18,7 @@ lang: en
 With your Google or Apple account. You must be at least 14 years old.
 
 **What can I use for free?**
-Your resume, job postings (including importing from a link), and writing cover letters yourself are free. Interviews and AI features need a subscription.
+Your resume, job postings (including importing from a link), and writing cover letters yourself are free. Interviews and AI features need a subscription. If you still have energy from an earlier version of the app, you can use it for them too.
 
 **What's the difference between Basic and Pro?**
 Basic: unlimited 10-minute interviews with 1 interviewer and 1 AI suggested answer per interview. Pro: interviews up to 30 minutes with up to 3 interviewers and unlimited AI suggested answers. Both include unlimited AI cover letters.
@@ -27,7 +27,7 @@ Basic: unlimited 10-minute interviews with 1 interviewer and 1 AI suggested answ
 It usually shows up the next time you open the app. If not, tap "Restore Purchases" on the Subscription screen, and if it still doesn't work, contact us with the time of purchase.
 
 **How do I cancel or get a refund?**
-Payments and refunds are handled by the store you paid with (Google Play or the App Store). Cancel in Settings > Manage Subscription. Deleting your account does not cancel your subscription. See Article 6 of the [Terms of Service](terms).
+Payments and refunds are handled by the store you paid with (Google Play or the App Store). Cancel in Settings > Manage Subscription. Deleting your account does not cancel your subscription. See section 6 of the [Terms of Service](terms).
 
 **How do I delete my account?**
 
