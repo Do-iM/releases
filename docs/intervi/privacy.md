@@ -114,6 +114,6 @@ The Service is for people aged 14 and over. If we learn that a child under 14 us
 
 ## 11. Changes
 
-We announce changes in the app and on this page 7 days before they take effect.
+We announce changes in the app and on this page.
 
 - November 29, 2026: First version (1.0)
