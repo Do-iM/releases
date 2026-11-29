@@ -1,129 +1,119 @@
 ---
-lang: ko
-title: 면저비 개인정보 처리방침
+title: Intervi Privacy Policy
+lang: en
 ---
 
-# 면저비 개인정보 처리방침
+# Intervi Privacy Policy
 
-DDD(이하 "운영자")은 면저비(Intervi, 이하 "서비스") 이용자의 개인정보를 소중히 다루며, 「개인정보 보호법」 등 관련 법령을 지킵니다. 이 방침은 운영자가 어떤 정보를 왜 수집하고, 어떻게 쓰고, 언제 지우는지를 알려 드립니다.
+> If the Korean and English versions differ, the Korean version prevails.
 
-- 시행일: 2026년 11월 29일
-- 버전: 1.0
+DDD ("we") operates Intervi (면저비, the "Service"). This policy explains what personal information we collect, why, how we use it, and when we delete it.
 
-[English](privacy-en)
+- Effective date: November 29, 2026
+- Version: 1.0
 
-## 1. 수집하는 개인정보와 수집 방법
+[한국어](ko/privacy)
 
-### 가입할 때
+## 1. Information we collect
 
-| 항목 | 필수 여부 | 수집 방법 |
+### When you sign up
+
+| Item | Required | How |
 |---|---|---|
-| Google 또는 Apple 계정의 식별자, 이메일 주소 | 필수 | Google·Apple 로그인 |
-| 이름(면접관이 부르는 호칭, 본명이 아니어도 됨), 직무 분류와 상세 직무 | 필수 | 이용자가 입력 |
+| Google or Apple account identifier, email address | Required | Google / Apple sign-in |
+| Name (what the interviewer calls you; need not be your real name), job category and role | Required | Entered by you |
 
-Apple 로그인에서 "이메일 가리기"를 고르면 Apple이 만든 중계용 이메일 주소만 받습니다. 운영자는 Google·Apple 계정의 비밀번호를 받지 않습니다.
+If you choose "Hide My Email" with Apple, we only receive Apple's relay address. We never receive your Google or Apple password.
 
-### 서비스를 쓰는 동안
+### While you use the Service
 
-| 항목 | 필수 여부 | 설명 |
+| Item | Required | Notes |
 |---|---|---|
-| 이력서: 성별, 경력 연차, 학력, 경력 상세, 자격사항·어학능력 | 선택 | 면접 질문과 자기소개서를 맞추는 데 씁니다. |
-| 자기소개서, 자기소개서 도우미에 적은 답 | 이용자가 작성 | 서비스의 내용 자체입니다. |
-| 채용공고(회사명, 업종, 주요업무, 지원자격, 우대사항) | 이용자가 작성 | 링크를 넣으면 이용자의 기기가 그 페이지를 받아 글자를 읽습니다. |
-| 면접 설정, 면접관의 질문과 이용자의 답변, 평가 결과 | 이용자가 작성 / 자동 | 서비스의 내용 자체입니다. |
-| 음성 입력 | 선택 (기기 권한) | 마이크 모드에서 말한 내용은 기기의 음성 인식이 글자로 바꿉니다. 운영자는 녹음을 받지 않고, 바뀐 글자만 답변으로 받습니다. 음성 인식 자체는 기기 제조사(Apple·Google)의 정책을 따릅니다. |
-| 남은 에너지(예전 버전에서 받은 것)와 사용 내역, 면접별 추천 답변 사용 횟수 | 자동 | 구독 범위와 남은 에너지를 관리하는 데 씁니다. |
-| 구독 기록(상품, 거래 번호, 만료일) | 구독 시 | 결제는 Google Play와 App Store가 처리하며, 운영자는 결제 수단 정보를 받지 않고 거래 확인에 필요한 영수증 정보만 받습니다. |
-| 푸시 알림 토큰, 기기 종류(Android·iOS) | 선택 (기기 권한) | 면접 평가가 끝났다는 알림을 보내는 데 씁니다. |
-| 의견 보내기에 적은 내용, 앱 버전, 기기 종류, 화면 언어 | 이용자가 작성 | 문의 답변과 서비스 개선에 씁니다. |
-| 서비스 이용 기록, 접속 일시, IP 주소 | 자동 | 서버가 자동으로 남깁니다. 오류 확인과 부정 이용 방지에 씁니다. |
+| Resume: gender, years of experience, education, work history, certificates and language skills | Optional | Used to tailor interview questions and cover letters. |
+| Cover letters and your answers in the cover letter helper | Written by you | Content of the Service. |
+| Job postings (company, industry, duties, requirements, preferences) | Written by you | If you enter a link, your device downloads the page and reads its text. |
+| Interview settings, interviewer questions, your answers, evaluations | Written by you / automatic | Content of the Service. |
+| Voice input | Optional (device permission) | In microphone mode your device's speech recognition turns speech into text. We never receive recordings, only the resulting text. Speech recognition itself follows the policy of your device maker (Apple / Google). |
+| Remaining energy (from earlier versions) and its use, number of suggested answers used per interview | Automatic | Managing what your plan covers and your remaining energy. |
+| Subscription records (product, transaction ID, expiry) | When you subscribe | Payments are processed by Google Play and the App Store. We never receive your payment method, only receipt data needed to verify the purchase. |
+| Push notification token, device type (Android / iOS) | Optional (device permission) | To tell you when an interview evaluation is ready. |
+| Feedback you send, app version, device type, display language | Written by you | To answer you and improve the Service. |
+| Usage logs, access times, IP address | Automatic | Kept by the server for troubleshooting and fraud prevention. |
 
-운영자는 주민등록번호, 전화번호, 주소록, 위치정보, 결제 카드 정보를 수집하지 않습니다. 이력서와 자기소개서에 이런 정보를 적지 말아 주세요.
+We do not collect national ID numbers, phone numbers, contacts, location, or card details. Please do not enter such information in your resume or cover letters.
 
-## 2. 개인정보를 쓰는 목적
+## 2. How we use it
 
-- 회원 식별과 가입 의사 확인
-- AI 모의 면접 진행과 평가, 추천 답변, 자기소개서 생성 등 서비스 제공
-- 면접 평가 완료 알림 보내기
-- 구독(베이직, 프로) 제공과 환불 처리
-- 문의 답변, 오류 확인과 서비스 개선
+- Identifying you and confirming sign-up
+- Running AI mock interviews and evaluations, suggested answers, cover letter generation
+- Notifying you when an evaluation is ready
+- Providing subscriptions (Basic, Pro) and handling refunds
+- Answering feedback, troubleshooting, improving the Service
 
-## 3. 다른 이용자에게 보이는 정보
+## 3. Information visible to other users
 
-서비스에는 다른 이용자와 정보를 나누는 기능이 없습니다. 다른 이용자에게 보이는 정보가 없습니다.
+The Service has no features for sharing with other users. Nothing is visible to other users.
 
-## 4. 보유 기간과 파기
+## 4. Retention and deletion
 
-개인정보는 7항의 방법으로 삭제를 요청하면 지체 없이 파기합니다. 다만 아래의 경우에는 정해진 기간 동안 보관한 뒤 파기합니다.
+We delete your information without delay when you request deletion as described in section 7, except:
 
-| 보관하는 정보 | 기간 | 이유 |
+| Information | Period | Reason |
 |---|---|---|
-| 구매·구독 기록 | 면저비 계정을 탈퇴해도 로그인 계정이 남아 있는 동안 보관하고, 통합 계정 탈퇴 때 파기 | 같은 거래를 두 번 반영하지 않고, 남은 구독과 구매를 다시 이어 주기 위해 |
-| 결제 기록(상품, 금액, 스토어 거래 번호, 결제 시각) | 결제한 해의 다음 해부터 6년. 탈퇴 뒤에도 보관하며, 탈퇴하면 계정과의 연결을 지워 누구인지 알 수 없는 형태로 남김 | 전자상거래 등에서의 소비자보호에 관한 법률(대금 결제와 재화 공급에 관한 기록 5년), 국세기본법 |
-| 소비자 불만 또는 분쟁 처리에 관한 기록 | 3년 | 전자상거래 등에서의 소비자보호에 관한 법률 |
-| 접속 기록 | 3개월 | 통신비밀보호법 |
+| Purchase and subscription records | Kept while your login account exists, even after you delete your Intervi account; deleted when you delete your entire account | To avoid applying the same transaction twice and to restore remaining subscriptions and purchases |
+| Payment records (product, amount, store transaction ID, payment time) | 6 years from the year after the payment. Kept after account deletion, but unlinked from your account so they no longer identify you | Korean Act on Consumer Protection in Electronic Commerce (payment and supply records, 5 years), Korean Framework Act on National Taxes |
+| Records of consumer complaints and disputes | 3 years | Korean Act on Consumer Protection in Electronic Commerce |
+| Access logs | 3 months | Korean Protection of Communications Secrets Act |
 
-파기할 때는 서버의 데이터베이스에서 되살릴 수 없게 지웁니다.
+Deleted data is removed from our database so that it cannot be restored.
 
-## 5. 개인정보 처리의 위탁과 국외 이전
+## 5. Processors and international transfers
 
-운영자는 서비스를 제공하려고 아래 업체에 개인정보 처리를 맡깁니다.
-
-| 받는 자 | 맡기는 일 | 이전되는 항목 | 이전 국가 | 보유 기간 |
+| Recipient | Purpose | Data | Country | Retention |
 |---|---|---|---|---|
-| Supabase, Inc. (서버 인프라: Amazon Web Services) | 데이터베이스, 로그인, 서버 기능 운영 | 이 방침 1항의 모든 항목 | 대한민국 (AWS 서울 리전). 운영 지원 과정에서 미국·싱가포르의 인력이 접근할 수 있음 | 탈퇴 또는 위탁 종료 시까지 |
-| Anthropic, PBC | 면접 질문·평가, 추천 답변, 자기소개서 생성, 채용공고 정리 | 이름(호칭), 직무, 이력서, 자기소개서, 채용공고, 면접 질문과 답변 | 미국 | 받은 날부터 30일 안에 삭제 (이용 정책 위반이 의심되면 최대 2년, 법령이 정한 경우 그 기간). AI 학습에 쓰이지 않음 |
-| Google LLC | Google 로그인, Android 푸시 알림 전달 (Firebase Cloud Messaging), Google Play 결제 확인 | 계정 식별자, 푸시 토큰, 알림 내용, 영수증 정보 | 미국 | 전달 즉시 또는 Google 정책에 따름 |
-| Apple Inc. | Apple 로그인, iOS 푸시 알림 전달 (APNs), App Store 결제 확인 | 계정 식별자, 푸시 토큰, 알림 내용, 영수증 정보 | 미국 | 전달 즉시 또는 Apple 정책에 따름 |
+| Supabase, Inc. (infrastructure: Amazon Web Services) | Database, sign-in, server functions | Everything in section 1 | Republic of Korea (AWS Seoul). Support staff in the US and Singapore may access it | Until account deletion or end of contract |
+| Anthropic, PBC | Interview questions and evaluation, suggested answers, cover letters, organizing job postings | Name, job, resume, cover letters, job postings, interview questions and answers | United States | Deleted within 30 days of receipt (up to 2 years if flagged for a usage policy violation, or as long as the law requires). Not used for training |
+| Google LLC | Google sign-in, Android push (Firebase Cloud Messaging), Google Play purchase verification | Account identifier, push token, notification content, receipt data | United States | On delivery or per Google's policy |
+| Apple Inc. | Apple sign-in, iOS push (APNs), App Store purchase verification | Account identifier, push token, notification content, receipt data | United States | On delivery or per Apple's policy |
 
-- 이전 시점과 방법: 서비스를 이용할 때마다 암호화된 통신(HTTPS)으로 전송합니다.
-- 국외 이전을 원하지 않으면 서비스 이용을 중단하고 탈퇴할 수 있습니다. 다만 이 경우 서비스를 이용할 수 없습니다.
+Data is sent over encrypted connections (HTTPS) whenever you use the Service. If you do not want your data transferred abroad, you may stop using the Service and delete your account.
 
-## 6. 개인정보의 제3자 제공
+## 6. Sharing with third parties
 
-운영자는 이용자의 개인정보를 5항에 적은 경우 말고는 외부에 제공하지 않습니다. 다만 법령에 따라 수사기관 등이 적법한 절차로 요구하는 경우에는 제공할 수 있습니다.
+We do not share your information except as described in section 5, or when required by law through due legal process.
 
-## 7. 이용자의 권리와 행사 방법
+## 7. Your rights
 
-이용자는 언제든지 아래 권리를 행사할 수 있습니다.
+- **Access and correction**: view and edit your resume, cover letters and job postings in the app.
+- **Deletion**: delete interviews and cover letters in the app.
+- **Delete Intervi account**: Settings > Delete account > Delete Intervi account removes all your Intervi data. Your login account and our other apps that use it remain.
+- **Delete entire account**: Settings > Delete account > Delete entire account, or the web page https://apps.dee3.me/account/, deletes your login account and its data in all our apps. You can do this even after uninstalling the app.
+- **Notifications**: turn them off in your device settings.
+- **Voice input**: turn off microphone and speech recognition permissions in your device settings and type your answers instead.
 
-- **열람·정정**: 앱에서 이력서, 자기소개서, 채용공고를 보고 고칠 수 있습니다.
-- **삭제**: 면접 기록, 자기소개서는 앱에서 지울 수 있습니다.
-- **면저비 계정 탈퇴**: 앱의 설정 > 탈퇴 > 면저비 계정 탈퇴에서 면저비의 데이터를 모두 지울 수 있습니다. 로그인 계정과, 같은 계정을 쓰는 운영자의 다른 앱은 남습니다.
-- **탈퇴(동의 철회)**: 앱의 설정 > 탈퇴 > 통합 계정 탈퇴, 또는 웹의 계정 삭제 페이지(https://apps.dee3.me/account/)에서 로그인 계정과 운영자의 모든 앱의 데이터를 지울 수 있습니다. 앱을 지운 뒤에도 할 수 있습니다.
-- **알림 수신 거부**: 기기의 설정에서 알림을 끌 수 있습니다.
-- **음성 입력 거부**: 기기의 설정에서 마이크와 음성 인식 권한을 끌 수 있습니다. 이 경우 답변을 글로 적으면 됩니다.
+Deleting your Intervi account or your entire account does not cancel a store subscription. Cancel it in Google Play or App Store subscription management.
 
-면저비 계정 탈퇴나 통합 계정 탈퇴를 해도 스토어의 구독 결제는 자동으로 해지되지 않습니다. 구독은 Google Play 또는 App Store의 구독 관리에서 해지해 주세요.
+You can also contact us below; we respond within 10 days.
 
-요청은 아래 연락처로도 할 수 있으며, 운영자는 지체 없이(10일 이내) 처리합니다. 법정대리인이나 위임을 받은 사람도 요청할 수 있습니다.
+## 8. Children
 
-## 8. 아동의 개인정보
+The Service is for people aged 14 and over. If we learn that a child under 14 uses it, we delete the account and data.
 
-서비스는 만 14세 이상만 이용할 수 있습니다. 만 14세 미만의 이용이 확인되면 계정과 정보를 삭제합니다.
+## 9. Security
 
-## 9. 개인정보를 안전하게 지키는 방법
+- All communication is encrypted (HTTPS).
+- Database access rules ensure no one but you can read your resume, cover letters and interviews.
+- We do not store passwords (Google and Apple sign-in only).
+- Server administration rights are limited, and admin keys are never included in the app.
 
-- 모든 통신은 암호화(HTTPS)합니다.
-- 데이터베이스는 이용자별 접근 규칙으로 보호해, 본인이 아닌 사람이 이력서, 자기소개서, 면접 기록을 읽을 수 없게 합니다.
-- 운영자는 이용자의 비밀번호를 보관하지 않습니다 (Google·Apple 로그인만 씁니다).
-- 서버 관리 권한은 최소한의 사람에게만 주고, 관리용 키는 앱에 넣지 않습니다.
+## 10. Contact
 
-## 10. 개인정보 보호책임자와 문의처
+- Privacy officer: Kim Donghyeon (Representative)
+- Email: contact@dee3.me
+- Operator: DDD (502-1 37, Daelim Plaza, 56 Yongho 1-ro, Gunpo-si, Gyeonggi-do (Dang-dong), Republic of Korea)
 
-- 개인정보 보호책임자: 김동현 (대표)
-- 이메일: contact@dee3.me
-- 운영자: DDD (경기도 군포시 용호1로 56, 502-1호 37(당동, 대림프라자))
+## 11. Changes
 
-개인정보 침해에 대한 신고나 상담이 필요하면 아래 기관에 문의할 수 있습니다.
+We announce changes in the app and on this page 7 days before they take effect, or 30 days before for important changes, and ask for consent again when required.
 
-- 개인정보침해신고센터: privacy.kisa.or.kr, 국번 없이 118
-- 개인정보분쟁조정위원회: www.kopico.go.kr, 1833-6972
-- 대검찰청 사이버수사과: www.spo.go.kr, 국번 없이 1301
-- 경찰청 사이버수사국: ecrm.police.go.kr, 국번 없이 182
-
-## 11. 방침의 변경
-
-이 방침을 바꿀 때는 시행 7일 전부터 앱과 이 페이지에서 알립니다. 수집 항목이나 이용 목적이 늘어나는 등 이용자에게 중요한 변경은 30일 전에 알리고, 필요한 경우 다시 동의를 받습니다.
-
-- 2026년 11월 29일: 처음 시행 (버전 1.0)
+- November 29, 2026: First version (1.0)

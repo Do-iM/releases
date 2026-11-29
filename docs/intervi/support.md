@@ -1,44 +1,44 @@
 ---
-title: 면저비 고객지원
-lang: ko
+title: Intervi Support
+lang: en
 ---
 
-# 면저비 고객지원
+# Intervi Support
 
-[English](support-en)
+[한국어](ko/support)
 
-## 문의하기
+## Contact us
 
-- **앱에서:** 설정 > 의견 보내기. 운영자에게 바로 전달됩니다. 답장은 앱에 오지 않으니, 답이 필요하면 이메일로 보내 주세요.
-- **이메일:** contact@dee3.me
+- **In the app:** Settings > Send Feedback. It goes straight to us. Replies don't appear in the app, so email us if you need an answer.
+- **By email:** contact@dee3.me
 
-## 자주 묻는 질문
+## Frequently asked questions
 
-**어떻게 로그인하나요?**
-Google 또는 Apple 계정으로 로그인합니다. 만 14세 이상만 쓸 수 있습니다.
+**How do I sign in?**
+With your Google or Apple account. You must be at least 14 years old.
 
-**무료로 쓸 수 있는 것은 무엇인가요?**
-이력서, 채용공고(링크 불러오기 포함), 자기소개서 직접 쓰기는 구독 없이 쓸 수 있습니다. 면접과 AI 기능은 구독이 필요합니다.
+**What can I use for free?**
+Your resume, job postings (including importing from a link), and writing cover letters yourself are free. Interviews and AI features need a subscription.
 
-**베이직과 프로는 무엇이 다른가요?**
-베이직은 10분·면접관 1명 면접을 무제한으로 하고, AI 추천 답변은 면접마다 1번 씁니다. 프로는 최대 30분·면접관 3명 면접과 AI 추천 답변을 무제한으로 씁니다. 둘 다 자기소개서 AI 작성은 무제한입니다.
+**What's the difference between Basic and Pro?**
+Basic: unlimited 10-minute interviews with 1 interviewer and 1 AI suggested answer per interview. Pro: interviews up to 30 minutes with up to 3 interviewers and unlimited AI suggested answers. Both include unlimited AI cover letters.
 
-**구독했는데 반영이 안 돼요.**
-보통 앱을 다시 열면 반영됩니다. 그래도 안 되면 구독 화면의 "구매 복원"을 눌러 주시고, 그래도 안 되면 결제 시각과 함께 문의해 주세요.
+**I subscribed but it isn't showing.**
+It usually shows up the next time you open the app. If not, tap "Restore Purchases" on the Subscription screen, and if it still doesn't work, contact us with the time of purchase.
 
-**구독을 해지하거나 환불받고 싶어요.**
-결제와 환불은 결제한 스토어(Google Play, App Store)가 처리합니다. 해지는 설정 > 구독 관리에서 하며, 계정을 탈퇴해도 구독은 해지되지 않습니다. 자세한 것은 [이용약관](terms) 제6조를 봐 주세요.
+**How do I cancel or get a refund?**
+Payments and refunds are handled by the store you paid with (Google Play or the App Store). Cancel in Settings > Manage Subscription. Deleting your account does not cancel your subscription. See Article 6 of the [Terms of Service](terms).
 
-**계정을 지우고 싶어요.**
+**How do I delete my account?**
 
-- 설정 > 탈퇴 > "면저비 계정 탈퇴"는 면저비 데이터만 지웁니다.
-- [통합 계정 탈퇴](../account/)는 모든 앱의 데이터와 로그인 계정을 지웁니다. 설정 > 탈퇴에도 있고, 앱을 지운 뒤에도 할 수 있습니다.
+- Settings > Delete account > "Delete Intervi account" deletes your Intervi data only.
+- [Delete entire account](../account/) deletes your data in all of our apps and your sign-in account. It is also in Settings > Delete account, and works even after you remove the app.
 
-## 정책
+## Policies
 
-- [이용약관](terms)
-- [개인정보 처리방침](privacy)
+- [Terms of Service](terms)
+- [Privacy Policy](privacy)
 
-## 개발자
+## Developer
 
 DDD · contact@dee3.me
