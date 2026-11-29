@@ -71,7 +71,7 @@ We may restrict or suspend accounts that violate these rules.
 
 ## 9. Interruptions
 
-We may suspend the Service temporarily for maintenance, outages, or outages at AI providers. If we end the Service, we will announce it in the app 30 days in advance and handle remaining paid energy and subscriptions under applicable law and store policies.
+We may suspend the Service temporarily for maintenance, outages, or outages at AI providers. If we end the Service, we will announce it in the app and handle remaining paid energy and subscriptions under applicable law and store policies.
 
 ## 10. Limitation of liability
 
@@ -81,7 +81,7 @@ We may suspend the Service temporarily for maintenance, outages, or outages at A
 
 ## 11. Changes to these terms
 
-We announce changes in the app and on this page 7 days before they take effect (30 days for unfavorable changes). If you do not agree, you may stop using the Service and delete your account.
+We post changes on this page. If you do not agree, you may stop using the Service and delete your account.
 
 ## 12. Governing law
 
