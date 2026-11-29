@@ -7,8 +7,8 @@ lang: en
 
 DDD (the "Operator") values the personal information of users of Nawavara (the "Service") and complies with the Personal Information Protection Act of Korea and other applicable laws. This policy explains what information the Operator collects and why, how it is used, and when it is deleted.
 
-- Effective date: November 21, 2026
-- Version: 1.0
+- Effective date: November 29, 2026
+- Version: 1.1
 
 This is an English translation of the Korean original ([한국어](ko/privacy)). If the two differ, the Korean version prevails.
 
@@ -37,11 +37,13 @@ If you choose "Hide My Email" with Apple sign-in, we receive only the relay emai
 | Likes, views, bookmarks, notification settings | Automatic | Used for counts and notifications. |
 | Push notification token, device type (Android, iOS) | Optional (device permission) | Used to send notifications. |
 | Coin purchase and usage history | When using paid features | Used to manage balances and handle refunds. |
+| Usage statistics: screens viewed, sign-up steps, whether notifications were allowed, app version, device type (Android, iOS), language | Automatic | Collected so that they cannot be traced to anyone. They are not stored with your account, a device identifier, or your IP address. |
+| The date you first used key features: viewing, joining, or creating a meetup, your first chat message, your first post and comment, your first coin purchase | Automatic | Recorded with your account. Only the date you first used each feature is kept, not the time or what you wrote. |
 | Service usage records, access time, IP address | Automatic | Recorded automatically by the server. Used to investigate errors and prevent abuse. |
 
 The Operator does not collect resident registration numbers, contacts, or payment card information. Apart from the name card case above, we do not collect phone numbers. Payments are processed by Google Play and the App Store; the Operator does not receive payment method information, only the receipt information needed to confirm a transaction.
 
-The Service does not include advertising that uses advertising identifiers, or third-party analytics tools.
+The Service does not include advertising that uses advertising identifiers, or third-party analytics tools. Usage statistics are collected by the Operator itself and are not sent to any other company.
 
 ## 2. Why we use your information
 
@@ -50,7 +52,7 @@ The Service does not include advertising that uses advertising identifiers, or t
 - To send notifications about new messages, comments, and nearby meetups (for nearby meetup alerts, recipients are chosen by their distance from the meetup together with how well the interests chosen in their profile match the meetup)
 - To provide paid features and handle refunds
 - To handle reports, act against users who break the Terms of Service, and respond to disputes
-- To investigate errors and improve the Service
+- To investigate errors and improve the Service (using usage statistics and the dates key features were first used to see where people stop using the Service)
 - To send advertising messages (only to users who agreed separately)
 
 ## 3. Information other users can see
@@ -78,6 +80,7 @@ Personal information is deleted without delay when you delete your account. Post
 | Payment records (product, amount, store transaction number, payment time) and coin purchase and usage history | 6 years from the start of the year after the payment | Act on the Consumer Protection in Electronic Commerce, Framework Act on National Taxes |
 | Records of consumer complaints or dispute handling | 3 years | Act on the Consumer Protection in Electronic Commerce |
 | Access logs | 3 months | Protection of Communications Secrets Act |
+| Usage statistics, the dates key features were first used | 13 months from when they were recorded | Improving the Service. When you delete your account, the dates are unlinked from it and remain only as statistics that cannot be traced to anyone. |
 
 Deleted information is erased from the server's database and storage so that it cannot be recovered.
 
@@ -86,6 +89,7 @@ After you delete your account, the following remains without information that id
 - Your comments on other users' posts and your messages in meetup chats: the author and content are removed and only their place remains, so conversations are not broken ("Deleted user", "This comment was deleted").
 - Meetups you hosted: they become ended meetups; members can still read the conversation up to that point, and they are deleted after 30 days.
 - Chat messages already delivered to another person's device: they may remain on that device. They are deleted from the server.
+- The dates you first used key features: unlinked from your account, kept only as statistics for the period in the table above (13 months), and then deleted.
 - Payment records and coin purchase and usage history: unlinked from your account, kept for the period in the table above (6 years from the start of the year after the payment), and then deleted.
 
 ## 5. Processors and international transfers
@@ -156,3 +160,4 @@ If you need to report or get advice about a privacy violation, you can contact t
 We will announce changes in the app and on this page at least 7 days before they take effect. Important changes for users, such as collecting new items or using information for new purposes, will be announced 30 days in advance, and we will ask for consent again where needed.
 
 - November 21, 2026: first effective (version 1.0)
+- November 29, 2026: added usage statistics and the dates key features were first used to the information collected (version 1.1)
