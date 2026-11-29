@@ -132,7 +132,7 @@ Users must not:
 ## Operator information
 
 - Business name: DDD
-- Representative: Donghyun Kim
+- Representative: Kim Donghyeon
 - Address: 502-1 37, Daelim Plaza, 56 Yongho 1-ro, Gunpo-si, Gyeonggi-do (Dang-dong), Republic of Korea
 - Business registration number: 762-50-01062
 - Mail-order business report number: 2025-경기군포-0276 (Gunpo City, Gyeonggi-do, +82-31-390-0990)

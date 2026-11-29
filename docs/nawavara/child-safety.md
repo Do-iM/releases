@@ -45,5 +45,5 @@ These rules are part of our [Terms of Service](terms) (Article 7, "approach mino
 
 For questions about our CSAM prevention practices and compliance:
 
-- DDD (Representative: Donghyun Kim)
+- DDD (Representative: Kim Donghyeon)
 - Email: contact@dee3.me

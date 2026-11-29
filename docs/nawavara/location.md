@@ -83,9 +83,9 @@ If a dispute about location information is not resolved through discussion, you 
 
 ## Article 12 (Location information manager and contact)
 
-- Operator: DDD (Representative: Donghyun Kim)
+- Operator: DDD (Representative: Kim Donghyeon)
 - Address: 502-1 37, Daelim Plaza, 56 Yongho 1-ro, Gunpo-si, Gyeonggi-do (Dang-dong), Republic of Korea
-- Location information manager: Donghyun Kim
+- Location information manager: Kim Donghyeon
 - Email: contact@dee3.me
 
 ## Change history
