@@ -50,7 +50,7 @@ Your friend code, nickname, character, badges, and best score and rank per mode 
 
 ## 4. Retention and deletion
 
-When you delete your account under Settings > Delete account in the app, your personal information is deleted right away. The following is kept for the stated period and then deleted.
+When you delete your account under Settings > Delete account in the app, your personal information is destroyed without delay. The following is kept for the stated period and then destroyed.
 
 | Information kept | Period | Reason |
 |---|---|---|
@@ -59,7 +59,7 @@ When you delete your account under Settings > Delete account in the app, your pe
 | Access logs | 3 months | Protection of Communications Secrets Act |
 | Usage statistics, the dates key features were first used | 13 months from when they were recorded | Improving the Service. When you delete your account, the dates are unlinked from it and remain only as statistics that cannot be traced to anyone. |
 
-After you delete your account, payment records and the dates key features were first used are unlinked from your account and kept, without anything that identifies you, only for the periods above. Remove Ads stays with your store account, so you can restore it by installing again with the same store account.
+After you delete your account, payment records and the dates key features were first used are unlinked from your account and kept, without anything that identifies you, only for the periods above.
 
 Deleted information is erased from the server's database so that it cannot be recovered.
 
@@ -90,7 +90,7 @@ The Operator does not provide your personal information to outside parties excep
 
 ## 7. Your rights and how to exercise them
 
-You can exercise the following rights at any time:
+You may request access to, correction or deletion of, or suspension of processing of your personal information. In the app, you can do so as follows:
 
 - **Access and correction**: view and change your nickname and character in your profile on the home screen.
 - **Deletion (account deletion)**: use "Delete Apple Game account" (Apple Game records only) or "Delete entire account" (all of the Operator's apps and your sign-in account) under Settings > Delete account in the app. A guest account is deleted right away together with its data. If you linked Google or Apple, "Delete entire account" is also available at https://apps.dee3.me/account/ after removing the app.
@@ -117,4 +117,4 @@ The Service can be used with a guest account without giving a name or contact de
 
 ## 11. Changes to this policy
 
-If this policy changes, we will post a notice on this page 7 days before the change takes effect.
+If this policy changes, we post the changes and their effective date on this page.
