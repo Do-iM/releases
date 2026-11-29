@@ -22,5 +22,6 @@ title: Terms and Policies
 
 - [Terms of Service](intervi/terms-en)
 - [Privacy Policy](intervi/privacy-en)
+- [Support](intervi/support-en)
 
-한국어(면저비): [이용약관](intervi/terms) · [개인정보 처리방침](intervi/privacy) · [계정 삭제](account/)
+한국어(면저비): [이용약관](intervi/terms) · [개인정보 처리방침](intervi/privacy) · [고객지원](intervi/support) · [계정 삭제](account/)
