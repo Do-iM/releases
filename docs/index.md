@@ -25,3 +25,10 @@ title: Terms and Policies
 - [Support](intervi/support)
 
 한국어(면저비): [이용약관](intervi/ko/terms) · [개인정보 처리방침](intervi/ko/privacy) · [고객지원](intervi/ko/support) · [계정 삭제](account/)
+
+## Apple Game
+
+- [Privacy Policy](applegame/privacy)
+- [Support](applegame/support)
+
+한국어(사과게임): [개인정보 처리방침](applegame/ko/privacy) · [고객 지원](applegame/ko/support) · [계정 삭제](account/)
