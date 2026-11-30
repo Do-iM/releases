@@ -8,7 +8,7 @@ lang: en
 DDD (the "Operator") values the personal information of users of Nawavara (the "Service") and complies with the Personal Information Protection Act of Korea and other applicable laws. This policy explains what information the Operator collects and why, how it is used, and when it is deleted.
 
 - Effective date: November 29, 2026
-- Version: 1.2
+- Version: 1
 
 This is an English translation of the Korean original ([한국어](ko/privacy)). If the two differ, the Korean version prevails.
 
@@ -159,6 +159,4 @@ If you need to report or get advice about a privacy violation, you can contact t
 
 We will announce changes in the app and on this page.
 
-- November 21, 2026: first effective (version 1.0)
-- November 29, 2026: added usage statistics and the dates key features were first used to the information collected (version 1.1)
-- November 29, 2026: revised the wording on retention and deletion and on how changes to this policy are announced (version 1.2)
+- November 29, 2026: first effective (version 1)
