@@ -5,7 +5,7 @@ lang: en
 
 # Nawavara Location-Based Services Terms
 
-- Effective date: November 21, 2026
+- Effective date: November 30, 2026
 - Version: 1
 
 This is an English translation of the Korean original ([한국어](ko/location)). If the two differ, the Korean version prevails.
@@ -90,4 +90,4 @@ If a dispute about location information is not resolved through discussion, you 
 
 ## Change history
 
-- November 21, 2026: first effective (version 1)
+- November 30, 2026: first effective (version 1)

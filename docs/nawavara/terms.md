@@ -5,7 +5,7 @@ lang: en
 
 # Nawavara Terms of Service
 
-- Effective date: November 29, 2026
+- Effective date: November 30, 2026
 - Version: 1
 
 This is an English translation of the Korean original ([한국어](ko/terms)). If the two differ, the Korean version prevails.
@@ -140,4 +140,4 @@ Users must not:
 
 ## Change history
 
-- November 29, 2026: first effective (version 1)
+- November 30, 2026: first effective (version 1)
