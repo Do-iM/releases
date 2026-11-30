@@ -8,7 +8,7 @@ lang: en
 > If the Korean and English versions differ, the Korean version prevails.
 
 - Effective date: November 29, 2026
-- Version: 1.0
+- Version: 1
 
 [한국어](ko/terms)
 
@@ -98,4 +98,4 @@ These terms are governed by the laws of the Republic of Korea. Disputes are reso
 
 ## Change history
 
-- November 29, 2026: First version (1.0)
+- November 29, 2026: first effective (version 1)

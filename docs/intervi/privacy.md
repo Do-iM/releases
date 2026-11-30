@@ -10,7 +10,7 @@ lang: en
 DDD ("we") operates Intervi (면저비, the "Service"). This policy explains what personal information we collect, why, how we use it, and when we delete it.
 
 - Effective date: November 29, 2026
-- Version: 1.0
+- Version: 1
 
 [한국어](ko/privacy)
 
@@ -112,4 +112,4 @@ The Service is for people aged 14 and over. If we learn that a child under 14 us
 
 We post changes on this page.
 
-- November 29, 2026: First version (1.0)
+- November 29, 2026: first effective (version 1)
