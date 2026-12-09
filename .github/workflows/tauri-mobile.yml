@@ -1,0 +1,242 @@
+# 모바일 빌드 → Android 는 Play 내부 테스트, iOS 는 TestFlight (여러 앱 공용). 비공개 쪽 mobile-release.yml 이 실행한다.
+# 앱 이름은 받은 소스의 identifier 마지막 부분과 같아야 하고, 패키지도 그 identifier 를 쓴다.
+# 설치 파일은 공개하지 않는다 (Play 업로드 실패 때만 AAB 를 산출물로 1일 보관).
+# Secrets: ANDROID_KEYSTORE(jks base64), ANDROID_KEYSTORE_PASSWORD, ANDROID_KEY_PASSWORD, PLAY_SERVICE_ACCOUNT_JSON, APPLE_API_KEY(.p8)
+# Variables: APPLE_TEAM_ID, APPLE_API_KEY_ID, APPLE_API_ISSUER
+name: tauri-mobile
+run-name: ${{ inputs.app }} ${{ inputs.version }}-${{ inputs.build }} ${{ inputs.platforms }}
+
+on:
+  workflow_dispatch:
+    inputs:
+      app:
+        description: 앱 이름 (예 nawavara). tauri.conf.json identifier 의 마지막 부분
+        required: true
+      ref:
+        description: 빌드할 비공개 저장소의 커밋
+        required: true
+      version:
+        description: 버전 X.Y.Z (tauri.conf.json 의 version 과 같아야 한다, 각 숫자 0~99)
+        required: true
+      build:
+        description: 태그 끝의 -N (0~99). 빌드 번호 = X*1000000 + Y*10000 + Z*100 + N
+        required: true
+      platforms:
+        description: 빌드할 플랫폼 목록
+        default: '["android", "ios"]'
+        required: true
+      notes:
+        description: 바뀐 점 (Play 테스트 버전의 출시 노트)
+        required: true
+
+permissions:
+  contents: read
+
+# 같은 앱은 한 번에 하나씩 (스토어 업로드가 겹치지 않게). 다른 앱끼리는 같이 돈다.
+concurrency: tauri-mobile-${{ inputs.app }}
+
+jobs:
+  build:
+    strategy:
+      fail-fast: false
+      matrix:
+        platform: ${{ fromJSON(inputs.platforms) }}
+    runs-on: ${{ matrix.platform == 'ios' && 'xcode-27' || 'ubuntu-latest' }}
+    defaults:
+      run:
+        shell: bash
+        working-directory: apps/${{ inputs.app }}
+    env:
+      RUSTFLAGS: -A warnings
+      APP: ${{ inputs.app }}
+      VERSION: ${{ inputs.version }}
+      BUILD: ${{ inputs.build }}
+      NOTES: ${{ inputs.notes }}
+    steps:
+      - uses: Do-iM/releases/.github/actions/tauri-setup@main
+        with:
+          repository: ${{ vars.WORKSPACES_REPO }}
+          ref: ${{ inputs.ref }}
+          token: ${{ secrets.WORKSPACES_TOKEN }}
+          source_path: apps/${{ inputs.app }}
+          rust_targets: ${{ matrix.platform == 'ios' && 'aarch64-apple-ios' || 'aarch64-linux-android,armv7-linux-androideabi' }}
+          cache_key: ${{ inputs.app }}-${{ matrix.platform }}
+
+      # 빌드 번호 = X*1000000 + Y*10000 + Z*100 + N (태그 X.Y.Z-N, 각 숫자 0~99).
+      # 로컬 빌드(Tauri 기본 X*1000000 + Y*1000 + Z)보다 늘 크거나 같다.
+      - name: Check the source and write the build config
+        run: |
+          [[ "$APP" =~ ^[a-z0-9]+$ ]] || { echo "Bad app $APP (영문 소문자·숫자만, - 없이)"; exit 1; }
+          node -e '
+            const fs = require("fs");
+            const { APP, VERSION, BUILD, GITHUB_ENV } = process.env;
+            const base = JSON.parse(fs.readFileSync("src-tauri/tauri.conf.json", "utf8"));
+            if (base.version !== VERSION) throw new Error(`version ${VERSION} is not tauri.conf.json version ${base.version}`);
+            // 앱 이름 = 식별자의 마지막 부분 (태그를 잘못 쳐서 다른 앱 이름으로 올라가지 않게).
+            if (base.identifier.split(".").pop() !== APP) throw new Error(`app ${APP} is not the last part of identifier ${base.identifier}`);
+            // 자리가 겹치지 않게 각 숫자는 0~99 (앞에 0 없이).
+            const parts = `${VERSION}.${BUILD}`.split(".");
+            if (parts.length !== 4 || !parts.every((p) => /^(0|[1-9][0-9]?)$/.test(p))) {
+              throw new Error(`version ${VERSION} and build ${BUILD} must be X.Y.Z and N with each number 0~99`);
+            }
+            const [x, y, z, n] = parts.map(Number);
+            const buildNumber = x * 1000000 + y * 10000 + z * 100 + n;
+            fs.appendFileSync(GITHUB_ENV, `APP_PACKAGE=${base.identifier}\nBUILD_NUMBER=${buildNumber}\n`);
+            fs.writeFileSync("src-tauri/tauri.ci.conf.json", JSON.stringify({
+              bundle: { android: { versionCode: buildNumber }, iOS: { bundleVersion: String(buildNumber) } },
+            }));
+          '
+
+      # ---------- Android ----------
+      - if: matrix.platform == 'android'
+        uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: 21
+
+      - if: matrix.platform == 'android'
+        name: Build AAB
+        env:
+          ANDROID_KEYSTORE: ${{ secrets.ANDROID_KEYSTORE }}
+          ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
+          ANDROID_KEY_ALIAS: upload
+        run: |
+          export NDK_HOME="$ANDROID_NDK_LATEST_HOME"
+          echo "$ANDROID_KEYSTORE" | base64 --decode > "$RUNNER_TEMP/upload.jks"
+          # 앱의 build.gradle.kts 를 고치지 않고 Gradle 의 주입 서명 속성으로 release 를 서명한다.
+          mkdir -p ~/.gradle
+          {
+            echo "android.injected.signing.store.file=$RUNNER_TEMP/upload.jks"
+            echo "android.injected.signing.store.password=$ANDROID_KEYSTORE_PASSWORD"
+            echo "android.injected.signing.key.alias=$ANDROID_KEY_ALIAS"
+            echo "android.injected.signing.key.password=$ANDROID_KEY_PASSWORD"
+          } >> ~/.gradle/gradle.properties
+          pnpm tauri android build --aab --target aarch64 armv7 --config src-tauri/tauri.ci.conf.json
+          aab=$(find "$PWD/src-tauri/gen/android/app/build/outputs/bundle" -name '*.aab' | head -1)
+          [ -n "$aab" ] || { echo "No AAB"; exit 1; }
+          echo "AAB=$aab" >> "$GITHUB_ENV"
+          mkdir -p "$RUNNER_TEMP/whatsnew"
+          node -e 'process.stdout.write([...process.env.NOTES].slice(0, 500).join(""))' > "$RUNNER_TEMP/whatsnew/whatsnew-ko-KR"
+
+      - if: matrix.platform == 'android'
+        id: play
+        name: Upload to Play internal testing
+        continue-on-error: true
+        uses: r0adkll/upload-google-play@v1
+        with:
+          serviceAccountJsonPlainText: ${{ secrets.PLAY_SERVICE_ACCOUNT_JSON }}
+          packageName: ${{ env.APP_PACKAGE }}
+          releaseFiles: ${{ env.AAB }}
+          releaseName: ${{ inputs.version }} (${{ env.BUILD_NUMBER }})
+          tracks: internal
+          status: completed
+          whatsNewDirectory: ${{ runner.temp }}/whatsnew
+
+      # Play 가 검토에서 거부된 변경이 남은 앱의 edit 을 자동으로 검토에 보내지 않으면, commit 이
+      # "Changes cannot be sent for review automatically ... changesNotSentForReview" 로 거절된다.
+      # 처음 업로드가 실패하면 changesNotSentForReview=true 로 한 번 다시 올린다 (새 edit 으로 AAB 를 다시 올리고 commit).
+      # 처음부터 true 로 주지 않는 것은, 그러면 정상 앱도 매번 콘솔에서 검토에 보내야 해서다.
+      # 다른 까닭으로 실패했으면 다시 올려도 같은 까닭으로 실패하고, 아래의 실패 처리로 간다.
+      - if: matrix.platform == 'android' && steps.play.outcome == 'failure'
+        id: play_review
+        name: Upload to Play internal testing (changes not sent for review)
+        continue-on-error: true
+        uses: r0adkll/upload-google-play@v1
+        with:
+          serviceAccountJsonPlainText: ${{ secrets.PLAY_SERVICE_ACCOUNT_JSON }}
+          packageName: ${{ env.APP_PACKAGE }}
+          releaseFiles: ${{ env.AAB }}
+          releaseName: ${{ inputs.version }} (${{ env.BUILD_NUMBER }})
+          tracks: internal
+          status: completed
+          whatsNewDirectory: ${{ runner.temp }}/whatsnew
+          changesNotSentForReview: true
+
+      - if: matrix.platform == 'android' && steps.play_review.outcome == 'success'
+        name: Send changes for review in Play Console
+        run: |
+          msg="Play 에 ${VERSION} (${BUILD_NUMBER}) 을 올렸지만 검토에 보내지 않았다 (처음 commit 이 거절돼 changesNotSentForReview=true 로 다시 올림). Play Console 의 '게시 개요'에서 '검토를 위해 변경사항 보내기'를 눌러야 내부 테스트에 반영된다."
+          echo "::warning title=Play Console 에서 검토에 보내기 필요::$msg"
+          { echo "### Play Console 에서 검토에 보내기 필요"; echo; echo "$msg"; } >> "$GITHUB_STEP_SUMMARY"
+
+      # Play 업로드가 (다시 올려도) 실패하면 AAB 를 받아 콘솔에 손으로 올릴 수 있게 남긴다.
+      # 공개 저장소의 산출물은 GitHub 에 로그인한 누구나 받을 수 있으므로 하루만 둔다. 받은 뒤 바로 지워도 된다.
+      - if: matrix.platform == 'android' && steps.play.outcome == 'failure' && steps.play_review.outcome != 'success'
+        uses: actions/upload-artifact@v7
+        with:
+          name: ${{ inputs.app }}-${{ inputs.version }}-${{ env.BUILD_NUMBER }}-aab
+          path: ${{ env.AAB }}
+          retention-days: 1
+          if-no-files-found: error
+
+      - if: matrix.platform == 'android' && steps.play.outcome == 'failure' && steps.play_review.outcome != 'success'
+        name: Play upload failed
+        run: |
+          echo "::error title=Play 업로드 실패::위 Upload to Play internal testing 단계의 오류를 확인한다. 이 버전이 필요하면 이 실행의 Artifacts 에서 AAB 를 받아 Play Console 내부 테스트에 손으로 올리고 출시한다."
+          exit 1
+
+      # ---------- iOS ----------
+      - if: matrix.platform == 'ios'
+        name: Build IPA and upload to TestFlight
+        env:
+          # 팀 ID, 키 ID, 발급자 ID 는 비밀이 아니라 저장소 변수(Variables)에서 읽는다. 비밀은 .p8 내용뿐이다.
+          APPLE_DEVELOPMENT_TEAM: ${{ vars.APPLE_TEAM_ID }}
+          APPLE_API_ISSUER: ${{ vars.APPLE_API_ISSUER }}
+          APPLE_API_KEY: ${{ vars.APPLE_API_KEY_ID }}
+          APPLE_API_KEY_CONTENT: ${{ secrets.APPLE_API_KEY }}
+        run: |
+          # App Store Connect API 키로 서명 인증서와 프로필을 자동으로 받는다 (Xcode 자동 서명).
+          mkdir -p ~/.appstoreconnect/private_keys
+          export APPLE_API_KEY_PATH=~/.appstoreconnect/private_keys/AuthKey_$APPLE_API_KEY.p8
+          printf '%s' "$APPLE_API_KEY_CONTENT" > "$APPLE_API_KEY_PATH"
+          pnpm tauri ios build --export-method app-store-connect --config src-tauri/tauri.ci.conf.json
+          ipa=$(find src-tauri/gen/apple/build -name '*.ipa' | head -1)
+          [ -n "$ipa" ] || { echo "No IPA"; exit 1; }
+
+          # 앱에 든 프레임워크(예: 광고 SDK 의 Swift 패키지) 서명 맞추기.
+          # Tauri 는 API 키로 서명할 때 서명 없이 아카이브하므로, 아카이브 안의 프레임워크에는 만든 곳(Google)의 원래 서명이 남는다.
+          # 내보내기(export)는 그 원래 서명의 식별자(예: GoogleMobileAds)로 지정 요구사항(designated requirement)을 만들면서
+          # 서명 식별자는 번들 ID(com.google.GoogleMobileAds)로 써서, 프레임워크가 자기 요구사항을 못 맞추고 TestFlight 가 90035 로 거절한다.
+          # 그래서 식별자가 번들 ID 와 다른 프레임워크가 있으면 아카이브 안에서 임시(ad-hoc)로 다시 서명해 식별자를 맞추고 같은 설정으로 다시 내보낸다.
+          # 프레임워크가 없는 앱은 그대로 지나간다.
+          archive=$(find src-tauri/gen/apple/build -maxdepth 1 -name '*.xcarchive' | head -1)
+          [ -n "$archive" ] || { echo "No xcarchive"; exit 1; }
+          resigned=0
+          for code in "$archive"/Products/Applications/*.app/Frameworks/*.framework; do
+            [ -e "$code" ] || continue
+            id=$(codesign -dv "$code" 2>&1 | sed -n 's/^Identifier=//p' || true)
+            bundle_id=$(/usr/libexec/PlistBuddy -c 'Print :CFBundleIdentifier' "$code/Info.plist" 2>/dev/null || true)
+            if [ -n "$bundle_id" ] && [ "$id" != "$bundle_id" ]; then
+              echo "re-sign ${code##*/}: identifier '$id' -> '$bundle_id'"
+              codesign --force --sign - --timestamp=none "$code"
+              resigned=1
+            fi
+          done
+          if [ "$resigned" = 1 ]; then
+            plist="$RUNNER_TEMP/ExportOptions.plist"
+            rm -f "$plist"
+            /usr/libexec/PlistBuddy -c 'Add :method string app-store-connect' -c 'Add :signingStyle string automatic' \
+              -c "Add :teamID string $APPLE_DEVELOPMENT_TEAM" "$plist"
+            out="$RUNNER_TEMP/export"
+            rm -rf "$out"
+            xcodebuild -exportArchive -archivePath "$archive" -exportOptionsPlist "$plist" -exportPath "$out" \
+              -allowProvisioningUpdates -authenticationKeyID "$APPLE_API_KEY" -authenticationKeyPath "$APPLE_API_KEY_PATH" \
+              -authenticationKeyIssuerID "$APPLE_API_ISSUER"
+            ipa=$(find "$out" -name '*.ipa' | head -1)
+            [ -n "$ipa" ] || { echo "No IPA after re-export"; exit 1; }
+          fi
+
+          # 올리기 전에: 앱과 Frameworks/* 가 각자 자기 지정 요구사항을 맞추는지 본다 (-v 가 있어야 요구사항 불일치가 실패로 나온다).
+          dir=$(mktemp -d) && unzip -q "$ipa" -d "$dir"
+          bad=0
+          for code in "$dir"/Payload/*.app "$dir"/Payload/*.app/Frameworks/*; do
+            [ -e "$code" ] || continue
+            echo "== ${code#"$dir"/Payload/}: $(codesign -dv "$code" 2>&1 | grep -E '^(Identifier|Authority)=' | head -2 | tr '\n' ' ')"
+            codesign -d -r- "$code" 2>&1 | grep designated || true
+            codesign --verify --strict -v "$code" 2>&1 || bad=1
+          done
+          rm -rf "$dir"
+          [ "$bad" = 0 ] || { echo "::error title=iOS 서명::IPA 의 서명이 자기 지정 요구사항을 맞추지 못해 올리지 않는다."; exit 1; }
+          xcrun altool --validate-app -t ios -f "$ipa" --apiKey "$APPLE_API_KEY" --apiIssuer "$APPLE_API_ISSUER"
+          xcrun altool --upload-app -t ios -f "$ipa" --apiKey "$APPLE_API_KEY" --apiIssuer "$APPLE_API_ISSUER"
