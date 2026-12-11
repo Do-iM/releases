@@ -12,6 +12,8 @@ DDD (the "Operator") values the personal information of users of Apple Game (the
 
 This is an English translation of the Korean original ([한국어](ko/privacy)). If the two differ, the Korean version prevails.
 
+[한국어](ko/privacy) · [日本語](ja/privacy) · [繁體中文](zh-Hant/privacy) · [Español](es/privacy) · [Português](pt-BR/privacy) · [Deutsch](de/privacy) · [Français](fr/privacy)
+
 ## 1. Information we collect and how
 
 The Service creates a guest account the first time you open it, without signing up. It does not ask for your name, email address, or phone number.

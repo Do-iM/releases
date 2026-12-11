@@ -10,7 +10,7 @@ DDD(이하 "운영자")는 사과게임(이하 "서비스") 이용자의 개인�
 - 시행일: 2026년 11월 29일
 - 버전: 1
 
-[English](../privacy)
+[English](../privacy) · [日本語](../ja/privacy) · [繁體中文](../zh-Hant/privacy) · [Español](../es/privacy) · [Português](../pt-BR/privacy) · [Deutsch](../de/privacy) · [Français](../fr/privacy)
 
 ## 1. 수집하는 개인정보와 수집 방법
 
