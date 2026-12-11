@@ -7,7 +7,7 @@ lang: ko
 
 - 시행일: 2026년 12월 11일
 
-[English](../child-safety)
+**한국어** · [English](../child-safety) · [日本語](../ja/child-safety) · [繁體中文](../zh-Hant/child-safety) · [Español](../es/child-safety) · [Português](../pt-BR/child-safety) · [Deutsch](../de/child-safety) · [Français](../fr/child-safety)
 
 나와바라는 DDD 가 운영하는 동네 모임 앱입니다. 나와바라는 아동 성 착취물(CSAM)을 포함한 아동 성적 학대·착취(CSAE)를 서비스의 어디에서도 허용하지 않습니다.
 

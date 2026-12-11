@@ -5,7 +5,7 @@ lang: en
 
 # Nawavara Support
 
-[한국어](ko/support)
+[한국어](ko/support) · **English** · [日本語](ja/support) · [繁體中文](zh-Hant/support) · [Español](es/support) · [Português](pt-BR/support) · [Deutsch](de/support) · [Français](fr/support)
 
 ## Contact us
 

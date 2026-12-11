@@ -8,7 +8,7 @@ title: 나와바라 위치기반서비스 이용약관
 - 시행일: 2026년 12월 11일
 - 버전: 2
 
-[English](../location)
+**한국어** · [English](../location) · [日本語](../ja/location) · [繁體中文](../zh-Hant/location) · [Español](../es/location) · [Português](../pt-BR/location) · [Deutsch](../de/location) · [Français](../fr/location)
 
 ## 제1조 (목적)
 

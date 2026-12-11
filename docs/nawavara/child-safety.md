@@ -7,7 +7,9 @@ lang: en
 
 - Effective date: December 11, 2026
 
-This is an English translation of the Korean original ([한국어](ko/child-safety)). If the two differ, the Korean version prevails.
+This is an English translation of the Korean original. If the two differ, the Korean version prevails.
+
+[한국어](ko/child-safety) · **English** · [日本語](ja/child-safety) · [繁體中文](zh-Hant/child-safety) · [Español](es/child-safety) · [Português](pt-BR/child-safety) · [Deutsch](de/child-safety) · [Français](fr/child-safety)
 
 Nawavara is a neighborhood meetup app operated by DDD. We do not tolerate child sexual abuse and exploitation (CSAE), including child sexual abuse material (CSAM), anywhere in the service.
 

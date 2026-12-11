@@ -8,7 +8,9 @@ lang: en
 - Effective date: December 11, 2026
 - Version: 2
 
-This is an English translation of the Korean original ([한국어](ko/location)). If the two differ, the Korean version prevails.
+This is an English translation of the Korean original. If the two differ, the Korean version prevails.
+
+[한국어](ko/location) · **English** · [日本語](ja/location) · [繁體中文](zh-Hant/location) · [Español](es/location) · [Português](pt-BR/location) · [Deutsch](de/location) · [Français](fr/location)
 
 ## Article 1 (Purpose)
 

@@ -10,7 +10,9 @@ DDD (the "Operator") values the personal information of users of Nawavara (the "
 - Effective date: December 11, 2026
 - Version: 2
 
-This is an English translation of the Korean original ([한국어](ko/privacy)). If the two differ, the Korean version prevails.
+This is an English translation of the Korean original. If the two differ, the Korean version prevails.
+
+[한국어](ko/privacy) · **English** · [日本語](ja/privacy) · [繁體中文](zh-Hant/privacy) · [Español](es/privacy) · [Português](pt-BR/privacy) · [Deutsch](de/privacy) · [Français](fr/privacy)
 
 ## 1. Information we collect and how
 

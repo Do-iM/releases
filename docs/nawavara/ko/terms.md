@@ -8,7 +8,7 @@ title: 나와바라 이용약관
 - 시행일: 2026년 12월 11일
 - 버전: 2
 
-[English](../terms)
+**한국어** · [English](../terms) · [日本語](../ja/terms) · [繁體中文](../zh-Hant/terms) · [Español](../es/terms) · [Português](../pt-BR/terms) · [Deutsch](../de/terms) · [Français](../fr/terms)
 
 ## 제1조 (목적)
 
