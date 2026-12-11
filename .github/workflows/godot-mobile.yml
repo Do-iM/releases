@@ -207,6 +207,7 @@ jobs:
           "$GODOT" --headless --path "games/$GAME" --import || true
           "$GODOT" --headless --path "games/$GAME" --export-release iOS "$out/$APP.ipa"
           [ -d "$out/$APP.xcodeproj" ] || { echo "No Xcode project"; exit 1; }
+          python3 scripts/ios-locales.py "$out" "$APP"
 
           archive="$RUNNER_TEMP/$APP.xcarchive"
           xcodebuild -project "$out/$APP.xcodeproj" -scheme "$APP" -configuration Release \
