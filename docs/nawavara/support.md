@@ -11,6 +11,7 @@ lang: en
 
 - **In the app:** Settings > Talk to the developer > "Contact us · Suggestions" or "Report a bug". Replies arrive as a notification and appear in "My messages and replies".
 - **By email:** contact@dee3.me
+- **By phone:** 050-5070-5030
 
 ## Frequently asked questions
 
@@ -45,4 +46,4 @@ Open the menu on a profile, meetup, post, or comment, or long-press a chat messa
 
 ## Developer
 
-DDD · contact@dee3.me
+DDD · contact@dee3.me · 050-5070-5030

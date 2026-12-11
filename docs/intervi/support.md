@@ -11,6 +11,7 @@ lang: en
 
 - **In the app:** Settings > Send Feedback. It goes straight to us. Replies don't appear in the app, so email us if you need an answer.
 - **By email:** contact@dee3.me
+- **By phone:** 050-5070-5030
 
 ## Frequently asked questions
 
@@ -41,4 +42,4 @@ Payments and refunds are handled by the store you paid with (Google Play or the 
 
 ## Developer
 
-DDD · contact@dee3.me
+DDD · contact@dee3.me · 050-5070-5030

@@ -95,6 +95,7 @@ These terms are governed by the laws of the Republic of Korea. Disputes are reso
 - Business registration number: 762-50-01062
 - Mail-order business report number: 2025-경기군포-0276 (Gunpo City, Gyeonggi-do, +82-31-390-0990)
 - Email: contact@dee3.me
+- Phone: 050-5070-5030
 
 ## Change history
 

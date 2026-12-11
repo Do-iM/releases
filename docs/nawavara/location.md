@@ -87,6 +87,7 @@ If a dispute about location information is not resolved through discussion, you 
 - Address: 502-1 37, Daelim Plaza, 56 Yongho 1-ro, Gunpo-si, Gyeonggi-do (Dang-dong), Republic of Korea
 - Location information manager: Kim Donghyeon
 - Email: contact@dee3.me
+- Phone: 050-5070-5030
 
 ## Change history
 

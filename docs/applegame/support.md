@@ -10,6 +10,7 @@ title: Apple Game Support
 ## Contact us
 
 - **Email:** contact@dee3.me
+- **Phone:** 050-5070-5030
 - Include your friend code (the 6 characters shown in Add Friend on the Friends tab) so we can check quickly.
 
 ## Frequently asked questions
@@ -39,4 +40,4 @@ On the home screen, tap your nickname in your profile to change it, or tap your 
 
 ## Developer
 
-DDD · contact@dee3.me
+DDD · contact@dee3.me · 050-5070-5030

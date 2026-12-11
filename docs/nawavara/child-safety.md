@@ -32,6 +32,7 @@ These rules are part of our [Terms of Service](terms) (Article 7, "approach mino
 
 - **In the app:** open the menu on a profile, meetup, post, or comment, or long-press a chat message, choose **Report**, and select **Sexual content**. Add a short note if you can. The report saves what was on screen at that time, so it remains for review even if the content is later deleted.
 - **By email:** contact@dee3.me. Please include the user's name, the meetup or post, and when it happened. Do not attach the abusive images themselves.
+- **By phone:** 050-5070-5030
 - **If a child is in immediate danger,** call the police first (112 in Korea, or your local emergency number).
 
 ## What we do
@@ -47,3 +48,4 @@ For questions about our CSAM prevention practices and compliance:
 
 - DDD (Representative: Kim Donghyeon)
 - Email: contact@dee3.me
+- Phone: 050-5070-5030

@@ -106,6 +106,7 @@ The Service is for people aged 14 and over. If we learn that a child under 14 us
 
 - Privacy officer: Kim Donghyeon (Representative)
 - Email: contact@dee3.me
+- Phone: 050-5070-5030
 - Operator: DDD (502-1 37, Daelim Plaza, 56 Yongho 1-ro, Gunpo-si, Gyeonggi-do (Dang-dong), Republic of Korea)
 
 ## 11. Changes

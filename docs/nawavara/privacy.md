@@ -146,6 +146,7 @@ Only people aged 14 or older can sign up for the Service. If we find that a chil
 
 - Privacy officer: Kim Donghyeon (Representative)
 - Email: contact@dee3.me
+- Phone: 050-5070-5030
 - Operator: DDD (502-1 37, Daelim Plaza, 56 Yongho 1-ro, Gunpo-si, Gyeonggi-do (Dang-dong), Republic of Korea)
 
 If you need to report or get advice about a privacy violation, you can contact the following Korean agencies:
