@@ -5,8 +5,8 @@ lang: en
 
 # Nawavara Terms of Service
 
-- Effective date: November 30, 2026
-- Version: 1
+- Effective date: December 11, 2026
+- Version: 2
 
 This is an English translation of the Korean original ([한국어](ko/terms)). If the two differ, the Korean version prevails.
 
@@ -29,7 +29,7 @@ These terms set out the rights, obligations, and responsibilities of DDD (the "O
 
 ## Article 4 (Sign-up and accounts)
 
-1. You must be at least 14 years old to sign up.
+1. You must be at least 19 years old (an adult) to sign up.
 2. You sign up by signing in with a Google or Apple account and creating a profile.
 3. You must enter your real name, gender, and date of birth.
 4. You may not use another person's account or hand your account over to someone else.
@@ -142,3 +142,4 @@ Users must not:
 ## Change history
 
 - November 30, 2026: first effective (version 1)
+- December 11, 2026: updated minimum sign-up age to 19+ (adults only) and added operator phone number (version 2)

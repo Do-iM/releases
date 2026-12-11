@@ -5,8 +5,8 @@ lang: en
 
 # Nawavara Location-Based Services Terms
 
-- Effective date: November 30, 2026
-- Version: 1
+- Effective date: December 11, 2026
+- Version: 2
 
 This is an English translation of the Korean original ([한국어](ko/location)). If the two differ, the Korean version prevails.
 
@@ -66,7 +66,7 @@ The Operator automatically records, in its location information system, data tha
 
 ## Article 8 (Rights of legal representatives)
 
-Handling the location information of children under 14 requires the consent of a legal representative. Only people aged 14 or older can sign up for the Service, so it does not accept such users.
+Only adults aged 19 or older can sign up for the Service, so it does not collect or use location information of children under 14 or minors.
 
 ## Article 9 (Rights of guardians of children aged 8 or under and others)
 
@@ -92,3 +92,4 @@ If a dispute about location information is not resolved through discussion, you 
 ## Change history
 
 - November 30, 2026: first effective (version 1)
+- December 11, 2026: updated minimum sign-up age to 19+ (adults only) and added phone number (version 2)

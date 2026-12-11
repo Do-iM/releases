@@ -16,7 +16,7 @@ lang: en
 ## Frequently asked questions
 
 **How do I sign in?**
-With your Google or Apple account. You must be at least 14 years old to sign up.
+With your Google or Apple account. You must be at least 19 years old (an adult) to sign up.
 
 **Nearby meetups don't show up.**
 Nawavara uses your location to show your neighborhood. Allow location for Nawavara in your phone's settings. If location is off, the app uses your last known location.

@@ -5,7 +5,7 @@ lang: en
 
 # Nawavara Child Safety Standards
 
-- Effective date: November 21, 2026
+- Effective date: December 11, 2026
 
 This is an English translation of the Korean original ([한국어](ko/child-safety)). If the two differ, the Korean version prevails.
 
@@ -13,7 +13,7 @@ Nawavara is a neighborhood meetup app operated by DDD. We do not tolerate child 
 
 ## Who can use Nawavara
 
-- You must be at least 14 years old to sign up. An account found to have given a false birth date to get around this is deleted.
+- You must be at least 19 years old (an adult) to sign up. An account found to have given a false birth date to get around this is deleted.
 
 ## What is prohibited
 

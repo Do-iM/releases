@@ -7,8 +7,8 @@ lang: en
 
 DDD (the "Operator") values the personal information of users of Nawavara (the "Service") and complies with the Personal Information Protection Act of Korea and other applicable laws. This policy explains what information the Operator collects and why, how it is used, and when it is deleted.
 
-- Effective date: November 30, 2026
-- Version: 1
+- Effective date: December 11, 2026
+- Version: 2
 
 This is an English translation of the Korean original ([한국어](ko/privacy)). If the two differ, the Korean version prevails.
 
@@ -133,7 +133,7 @@ You can also make requests by contacting us below, and the Operator will handle 
 
 ## 8. Children's information
 
-Only people aged 14 or older can sign up for the Service. If we find that a child under 14 has signed up, we delete the account and its information.
+Only adults aged 19 or older can sign up for the Service. If we find that someone under 19 has signed up, we delete the account and its information.
 
 ## 9. How we protect your information
 
@@ -161,3 +161,4 @@ If you need to report or get advice about a privacy violation, you can contact t
 We will announce changes in the app and on this page.
 
 - November 30, 2026: first effective (version 1)
+- December 11, 2026: updated minimum sign-up age to 19+ (adults only) and added phone number (version 2)
