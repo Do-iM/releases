@@ -12,7 +12,7 @@ DDD ("we") operates Intervi (면저비, the "Service"). This policy explains wha
 - Effective date: November 29, 2026
 - Version: 1
 
-[한국어](ko/privacy)
+[한국어](ko/privacy) · [日本語](ja/privacy) · [繁體中文](zh-Hant/privacy) · [Español](es/privacy) · [Português (Brasil)](pt-BR/privacy) · [Deutsch](de/privacy) · [Français](fr/privacy)
 
 ## 1. Information we collect
 

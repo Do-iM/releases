@@ -8,7 +8,7 @@ title: 면저비 이용약관
 - 시행일: 2026년 11월 29일
 - 버전: 1
 
-[English](../terms)
+[English](../terms) · [日本語](../ja/terms) · [繁體中文](../zh-Hant/terms) · [Español](../es/terms) · [Português (Brasil)](../pt-BR/terms) · [Deutsch](../de/terms) · [Français](../fr/terms)
 
 ## 제1조 (목적)
 

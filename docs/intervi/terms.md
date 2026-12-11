@@ -10,7 +10,7 @@ lang: en
 - Effective date: November 29, 2026
 - Version: 1
 
-[한국어](ko/terms)
+[한국어](ko/terms) · [日本語](ja/terms) · [繁體中文](zh-Hant/terms) · [Español](es/terms) · [Português (Brasil)](pt-BR/terms) · [Deutsch](de/terms) · [Français](fr/terms)
 
 ## 1. Purpose
 

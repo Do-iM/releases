@@ -5,7 +5,7 @@ lang: ko
 
 # 면저비 고객지원
 
-[English](../support)
+[English](../support) · [日本語](../ja/support) · [繁體中文](../zh-Hant/support) · [Español](../es/support) · [Português (Brasil)](../pt-BR/support) · [Deutsch](../de/support) · [Français](../fr/support)
 
 ## 문의하기
 
