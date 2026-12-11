@@ -29,6 +29,9 @@ on:
         description: 바뀐 점 (Play 테스트 버전의 출시 노트)
         required: true
 
+env:
+  PERSONAL_TOOLS: "autobot admin"  # 사용자 전용 도구. Actions 로 빌드하지 않는다
+
 permissions:
   contents: read
 
@@ -36,7 +39,17 @@ permissions:
 concurrency: tauri-mobile-${{ inputs.app }}
 
 jobs:
+  guard:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Refuse personal tools
+        env:
+          APP: ${{ inputs.app }}
+        run: |
+          if [[ " $PERSONAL_TOOLS " == *" $APP "* ]]; then echo "::error::$APP 은 사용자 전용 도구라 Actions 로 빌드하지 않는다."; exit 1; fi
+
   build:
+    needs: guard
     strategy:
       fail-fast: false
       matrix:
