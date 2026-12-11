@@ -1,0 +1,210 @@
+# Godot 게임 모바일 빌드 → Android 는 Play 내부 테스트, iOS 는 TestFlight. 비공개 쪽 godot-release.yml 이 실행한다.
+# 게임 폴더·패키지·버전 확인과 프리셋 값 쓰기는 소스의 scripts/release-prep.sh 가 한다. 엔진 버전은 scripts/godot-version.
+# 설치 파일은 공개하지 않는다 (Play 업로드 실패 때만 AAB 를 산출물로 1일 보관).
+# Secrets: WORKSPACES_TOKEN, ANDROID_KEYSTORE(jks base64), ANDROID_KEYSTORE_PASSWORD, ANDROID_KEY_PASSWORD, PLAY_SERVICE_ACCOUNT_JSON, APPLE_API_KEY(.p8)
+# Variables: WORKSPACES_REPO, APPLE_TEAM_ID, APPLE_API_KEY_ID, APPLE_API_ISSUER
+name: godot-mobile
+run-name: ${{ inputs.app }} ${{ inputs.version }}-${{ inputs.build }} ${{ inputs.platforms }}
+
+on:
+  workflow_dispatch:
+    inputs:
+      app:
+        description: 앱 이름 (패키지 me.dee3.<앱> 의 마지막 부분)
+        required: true
+      ref:
+        description: 빌드할 비공개 저장소의 커밋
+        required: true
+      version:
+        description: 버전 X.Y.Z (project.godot 의 config/version)
+        required: true
+      build:
+        description: 태그 끝의 -N (0~99). 빌드 번호 = X*1000000 + Y*10000 + Z*100 + N
+        required: true
+      platforms:
+        description: 빌드할 플랫폼 목록
+        default: '["android", "ios"]'
+        required: true
+      notes:
+        description: 바뀐 점 (Play 테스트 버전의 출시 노트)
+        required: true
+
+permissions:
+  contents: read
+
+concurrency: godot-mobile-${{ inputs.app }}
+
+jobs:
+  build:
+    strategy:
+      fail-fast: false
+      matrix:
+        platform: ${{ fromJSON(inputs.platforms) }}
+    runs-on: ${{ matrix.platform == 'ios' && 'xcode-27' || 'ubuntu-latest' }}
+    defaults:
+      run:
+        shell: bash
+    env:
+      APP: ${{ inputs.app }}
+      VERSION: ${{ inputs.version }}
+      BUILD: ${{ inputs.build }}
+      NOTES: ${{ inputs.notes }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          repository: ${{ vars.WORKSPACES_REPO }}
+          ref: ${{ inputs.ref }}
+          token: ${{ secrets.WORKSPACES_TOKEN }}
+          persist-credentials: false
+
+      - name: Check the source and write the export presets
+        run: |
+          scripts/release-prep.sh "$APP" "$VERSION" "$BUILD" > "$RUNNER_TEMP/prep.env"
+          cat "$RUNNER_TEMP/prep.env" | tee -a "$GITHUB_ENV"
+          scripts/sync.sh "$(sed -n 's/^GAME=//p' "$RUNNER_TEMP/prep.env")"
+
+      - name: Install Godot and export templates
+        run: |
+          v=$(cat scripts/godot-version)                       # 예: 4.7.2-stable
+          base="https://github.com/godotengine/godot/releases/download/$v"
+          tmp=$(mktemp -d)
+          if [ "$RUNNER_OS" = macOS ]; then
+            curl -fsSL -o "$tmp/g.zip" "$base/Godot_v${v}_macos.universal.zip"
+            unzip -q "$tmp/g.zip" -d "$tmp"
+            bin="$tmp/Godot.app/Contents/MacOS/Godot"
+            tpl="$HOME/Library/Application Support/Godot/export_templates/${v/-/.}"
+          else
+            curl -fsSL -o "$tmp/g.zip" "$base/Godot_v${v}_linux.x86_64.zip"
+            unzip -q "$tmp/g.zip" -d "$tmp"
+            bin="$tmp/Godot_v${v}_linux.x86_64"
+            tpl="$HOME/.local/share/godot/export_templates/${v/-/.}"
+          fi
+          curl -fsSL -o "$tmp/t.tpz" "$base/Godot_v${v}_export_templates.tpz"
+          unzip -q "$tmp/t.tpz" -d "$tmp"
+          mkdir -p "$tpl"
+          cp -R "$tmp/templates/." "$tpl/"
+          echo "GODOT=$bin" >> "$GITHUB_ENV"
+          "$bin" --version
+
+      # ---------- Android ----------
+      - if: matrix.platform == 'android'
+        uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: 17
+
+      - if: matrix.platform == 'android'
+        name: Build AAB
+        env:
+          ANDROID_KEYSTORE: ${{ secrets.ANDROID_KEYSTORE }}
+          ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
+          ANDROID_KEY_ALIAS: upload
+        run: |
+          v=$(cat scripts/godot-version)
+          mkdir -p ~/.config/godot
+          printf '[gd_resource type="EditorSettings" format=3]\n\n[resource]\nexport/android/java_sdk_path = "%s"\nexport/android/android_sdk_path = "%s"\n' \
+            "$JAVA_HOME" "$ANDROID_HOME" > ~/.config/godot/"editor_settings-$(cut -d. -f1-2 <<<"$v").tres"
+          jks="$RUNNER_TEMP/upload.jks"
+          echo "$ANDROID_KEYSTORE" | base64 --decode > "$jks"
+          # Godot 은 저장소·키 비밀번호를 하나만 받는다. 다르면 이 사본의 키 비밀번호를 저장소 것으로 맞춘다.
+          if [ "$ANDROID_KEY_PASSWORD" != "$ANDROID_KEYSTORE_PASSWORD" ]; then
+            keytool -keypasswd -keystore "$jks" -alias "$ANDROID_KEY_ALIAS" -storepass "$ANDROID_KEYSTORE_PASSWORD" \
+              -keypass "$ANDROID_KEY_PASSWORD" -new "$ANDROID_KEYSTORE_PASSWORD"
+          fi
+          export GODOT_ANDROID_KEYSTORE_RELEASE_PATH="$jks"
+          export GODOT_ANDROID_KEYSTORE_RELEASE_USER="$ANDROID_KEY_ALIAS"
+          export GODOT_ANDROID_KEYSTORE_RELEASE_PASSWORD="$ANDROID_KEYSTORE_PASSWORD"
+          proj="games/$GAME"
+          "$GODOT" --headless --path "$proj" --import || true
+          aab="$RUNNER_TEMP/$APP.aab"
+          "$GODOT" --headless --path "$proj" --install-android-build-template --export-release Android "$aab"
+          [ -f "$aab" ] || { echo "No AAB"; exit 1; }
+          echo "AAB=$aab" >> "$GITHUB_ENV"
+          mkdir -p "$RUNNER_TEMP/whatsnew"
+          node -e 'process.stdout.write([...process.env.NOTES].slice(0, 500).join(""))' > "$RUNNER_TEMP/whatsnew/whatsnew-ko-KR"
+
+      - if: matrix.platform == 'android'
+        id: play
+        name: Upload to Play internal testing
+        continue-on-error: true
+        uses: r0adkll/upload-google-play@v1
+        with:
+          serviceAccountJsonPlainText: ${{ secrets.PLAY_SERVICE_ACCOUNT_JSON }}
+          packageName: ${{ env.APP_PACKAGE }}
+          releaseFiles: ${{ env.AAB }}
+          releaseName: ${{ inputs.version }} (${{ env.BUILD_NUMBER }})
+          tracks: internal
+          status: completed
+          whatsNewDirectory: ${{ runner.temp }}/whatsnew
+
+      - if: matrix.platform == 'android' && steps.play.outcome == 'failure'
+        id: play_review
+        name: Upload to Play internal testing (changes not sent for review)
+        continue-on-error: true
+        uses: r0adkll/upload-google-play@v1
+        with:
+          serviceAccountJsonPlainText: ${{ secrets.PLAY_SERVICE_ACCOUNT_JSON }}
+          packageName: ${{ env.APP_PACKAGE }}
+          releaseFiles: ${{ env.AAB }}
+          releaseName: ${{ inputs.version }} (${{ env.BUILD_NUMBER }})
+          tracks: internal
+          status: completed
+          whatsNewDirectory: ${{ runner.temp }}/whatsnew
+          changesNotSentForReview: true
+
+      - if: matrix.platform == 'android' && steps.play_review.outcome == 'success'
+        name: Send changes for review in Play Console
+        run: |
+          msg="Play 에 ${VERSION} (${BUILD_NUMBER}) 을 올렸지만 검토에 보내지 않았다. Play Console 의 '게시 개요'에서 '검토를 위해 변경사항 보내기'를 눌러야 내부 테스트에 반영된다."
+          echo "::warning title=Play Console 에서 검토에 보내기 필요::$msg"
+          { echo "### Play Console 에서 검토에 보내기 필요"; echo; echo "$msg"; } >> "$GITHUB_STEP_SUMMARY"
+
+      - if: matrix.platform == 'android' && steps.play.outcome == 'failure' && steps.play_review.outcome != 'success'
+        uses: actions/upload-artifact@v7
+        with:
+          name: ${{ inputs.app }}-${{ inputs.version }}-${{ env.BUILD_NUMBER }}-aab
+          path: ${{ env.AAB }}
+          retention-days: 1
+          if-no-files-found: error
+
+      - if: matrix.platform == 'android' && steps.play.outcome == 'failure' && steps.play_review.outcome != 'success'
+        name: Play upload failed
+        run: |
+          echo "::error title=Play 업로드 실패::Upload to Play internal testing 단계의 오류를 확인한다. 필요하면 이 실행의 Artifacts 에서 AAB 를 받아 Play Console 내부 테스트에 손으로 올린다."
+          exit 1
+
+      # ---------- iOS ----------
+      - if: matrix.platform == 'ios'
+        name: Build IPA and upload to TestFlight
+        env:
+          TEAM: ${{ vars.APPLE_TEAM_ID }}
+          APPLE_API_ISSUER: ${{ vars.APPLE_API_ISSUER }}
+          APPLE_API_KEY: ${{ vars.APPLE_API_KEY_ID }}
+          APPLE_API_KEY_CONTENT: ${{ secrets.APPLE_API_KEY }}
+        run: |
+          mkdir -p ~/.appstoreconnect/private_keys
+          key=~/.appstoreconnect/private_keys/AuthKey_$APPLE_API_KEY.p8
+          printf '%s' "$APPLE_API_KEY_CONTENT" > "$key"
+          auth=(-allowProvisioningUpdates -authenticationKeyID "$APPLE_API_KEY" -authenticationKeyPath "$key" -authenticationKeyIssuerID "$APPLE_API_ISSUER")
+
+          # Godot 은 Xcode 프로젝트만 만든다 (release-prep.sh 가 export_project_only=true). 서명·업로드는 여기서.
+          out="$RUNNER_TEMP/ios"
+          mkdir -p "$out"
+          "$GODOT" --headless --path "games/$GAME" --import || true
+          "$GODOT" --headless --path "games/$GAME" --export-release iOS "$out/$APP.ipa"
+          [ -d "$out/$APP.xcodeproj" ] || { echo "No Xcode project"; exit 1; }
+
+          archive="$RUNNER_TEMP/$APP.xcarchive"
+          xcodebuild -project "$out/$APP.xcodeproj" -scheme "$APP" -configuration Release \
+            -destination 'generic/platform=iOS' -archivePath "$archive" archive "${auth[@]}" \
+            DEVELOPMENT_TEAM="$TEAM" CODE_SIGN_STYLE=Automatic CODE_SIGN_IDENTITY="Apple Development" PROVISIONING_PROFILE_SPECIFIER=
+
+          plist="$RUNNER_TEMP/ExportOptions.plist"
+          /usr/libexec/PlistBuddy -c 'Add :method string app-store-connect' -c 'Add :signingStyle string automatic' \
+            -c "Add :teamID string $TEAM" "$plist"
+          xcodebuild -exportArchive -archivePath "$archive" -exportOptionsPlist "$plist" -exportPath "$RUNNER_TEMP/export" "${auth[@]}"
+          ipa=$(find "$RUNNER_TEMP/export" -name '*.ipa' | head -1)
+          [ -n "$ipa" ] || { echo "No IPA"; exit 1; }
+          xcrun altool --validate-app -t ios -f "$ipa" --apiKey "$APPLE_API_KEY" --apiIssuer "$APPLE_API_ISSUER"
+          xcrun altool --upload-app -t ios -f "$ipa" --apiKey "$APPLE_API_KEY" --apiIssuer "$APPLE_API_ISSUER"
