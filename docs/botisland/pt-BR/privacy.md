@@ -7,8 +7,8 @@ title: Política de Privacidade de Ilha dos Robôs: Náufragos
 
 A DDD (o "Operador") valoriza as informações pessoais dos usuários de Ilha dos Robôs: Náufragos (o "Serviço") e cumpre a Lei de Proteção de Informações Pessoais da Coreia e demais leis aplicáveis. Esta política explica quais informações o Operador coleta e por quê, como as usa e quando as exclui.
 
-- Data de vigência: 14 de dezembro de 2026
-- Versão: 2
+- Data de vigência: 11 de dezembro de 2026
+- Versão: 1
 
 Esta é uma tradução do original em coreano ([한국어](../ko/privacy)). Em caso de divergência, prevalece a versão em coreano.
 
@@ -21,7 +21,7 @@ O Serviço cria uma conta de convidado na primeira vez que você o abre, sem cad
 | Item | Obrigatório | Descrição |
 |---|---|---|
 | Identificador da conta (um valor aleatório) | Obrigatório (automático) | Criado com a conta de convidado. Os registros abaixo são salvos com ele. |
-| Registros de jogo: construções feitas, áreas abertas, melhorias construídas, número de robôs, itens empilhados nas máquinas e no chão, última posição, último salvamento | Automático | Usados para salvar seu progresso, calcular o que seus robôs produziram enquanto você estava fora e permitir continuar em outro aparelho. |
+| Progresso do jogo (dados salvos) e último salvamento | Automático | Usados para salvar seu progresso, calcular o que seus robôs fizeram enquanto você estava fora e permitir continuar em outro aparelho. |
 | Identificador e e-mail da conta Google ou Apple | Opcional (se você vincular) | Recebidos quando você vincula uma conta Google ou Apple pelo menu ≡. Usados só para manter seus registros em outro aparelho. Se você escolher "Ocultar Meu E-mail" na Apple, recebemos apenas o endereço de retransmissão criado pela Apple. |
 | Registros de uso, horários de acesso, endereço IP | Automático | Registrados automaticamente pelo servidor. Usados para investigar erros e evitar abusos. |
 
@@ -62,7 +62,7 @@ O Operador não fornece informações pessoais a ninguém, exceto conforme a se�
 
 Você pode pedir acesso, correção ou exclusão, ou a suspensão do tratamento de suas informações pessoais. No app, você pode fazer assim:
 
-- **Acesso**: veja suas construções, áreas e robôs na tela do jogo.
+- **Acesso**: veja seu progresso na tela do jogo.
 - **Exclusão**: em menu ≡ > Excluir conta, escolha "Excluir conta de Ilha dos Robôs: Náufragos" (só os registros deste jogo) ou "Excluir conta inteira" (todos os apps do Operador e sua conta de login). Uma conta de convidado é excluída por inteiro. Se você vinculou Google ou Apple, também pode excluir a conta inteira em https://apps.dee3.me/account/ depois de remover o app.
 
 Você também pode enviar o pedido para o contato abaixo, e o Operador o atenderá sem demora (em até 10 dias). Um representante legal ou pessoa autorizada também pode fazer o pedido.
@@ -88,6 +88,3 @@ O Serviço pode ser usado com uma conta de convidado sem informar nome ou contat
 ## 11. Alterações nesta política
 
 Se esta política mudar, as alterações e a data de vigência serão publicadas no app e nesta página antes de entrarem em vigor.
-
-- 11 de dezembro de 2026: primeira versão em vigor (versão 1)
-- 14 de dezembro de 2026: o jogo não tem mais dinheiro; "dinheiro" saiu dos registros de jogo e entraram "construções feitas" (versão 2)

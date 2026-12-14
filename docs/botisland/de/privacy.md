@@ -7,8 +7,8 @@ title: Datenschutzerklärung für Roboterinsel: Gestrandet
 
 DDD (der „Betreiber“) schützt die personenbezogenen Daten der Nutzer von Roboterinsel: Gestrandet (der „Dienst“) und hält das koreanische Gesetz zum Schutz personenbezogener Daten sowie weitere geltende Gesetze ein. Diese Erklärung beschreibt, welche Daten der Betreiber erhebt und warum, wie er sie verwendet und wann er sie löscht.
 
-- Gültig ab: 14. Dezember 2026
-- Version: 2
+- Gültig ab: 11. Dezember 2026
+- Version: 1
 
 Dies ist eine Übersetzung des koreanischen Originals ([한국어](../ko/privacy)). Bei Abweichungen gilt die koreanische Fassung.
 
@@ -21,7 +21,7 @@ Der Dienst erstellt beim ersten Öffnen ohne Registrierung ein Gastkonto. Er fra
 | Daten | Erforderlich | Beschreibung |
 |---|---|---|
 | Kontokennung (ein Zufallswert) | Erforderlich (automatisch) | Wird mit dem Gastkonto erstellt. Die folgenden Daten werden damit gespeichert. |
-| Spieldaten: errichtete Gebäude, geöffnete Gebiete, gebaute Upgrades, Anzahl der Roboter, auf Maschinen und dem Boden gestapelte Gegenstände, letzte Position, Zeitpunkt der letzten Speicherung | Automatisch | Zum Speichern deines Fortschritts, zum Berechnen dessen, was deine Roboter in deiner Abwesenheit hergestellt haben, und zum Weiterspielen auf anderen Geräten. |
+| Spielfortschritt (Speicherdaten) und Zeitpunkt der letzten Speicherung | Automatisch | Zum Speichern deines Fortschritts, zum Berechnen dessen, was deine Roboter in deiner Abwesenheit getan haben, und zum Weiterspielen auf anderen Geräten. |
 | Kennung und E-Mail-Adresse des Google- oder Apple-Kontos | Freiwillig (bei Verknüpfung) | Erhalten wir, wenn du über das ≡-Menü ein Google- oder Apple-Konto verknüpfst. Wird nur genutzt, um deine Daten auf anderen Geräten zu behalten. Wählst du bei Apple „E-Mail-Adresse verbergen“, erhalten wir nur die von Apple erstellte Weiterleitungsadresse. |
 | Nutzungsprotokolle, Zugriffszeiten, IP-Adresse | Automatisch | Werden vom Server automatisch erfasst. Dienen der Fehlersuche und der Verhinderung von Missbrauch. |
 
@@ -62,7 +62,7 @@ Der Betreiber gibt personenbezogene Daten außer wie in Abschnitt 5 beschrieben 
 
 Du kannst Auskunft, Berichtigung oder Löschung sowie die Einschränkung der Verarbeitung deiner Daten verlangen. In der App geht das so:
 
-- **Auskunft**: Gebäude, Gebiete und Roboter siehst du auf dem Spielbildschirm.
+- **Auskunft**: Deinen Fortschritt siehst du auf dem Spielbildschirm.
 - **Löschung**: Wähle unter ≡-Menü > Konto löschen „Roboterinsel: Gestrandet-Konto löschen“ (nur die Daten dieses Spiels) oder „Gesamtes Konto löschen“ (alle Apps des Betreibers und dein Anmeldekonto). Ein Gastkonto wird vollständig gelöscht. Hast du Google oder Apple verknüpft, kannst du dein gesamtes Konto auch nach dem Entfernen der App unter https://apps.dee3.me/account/ löschen.
 
 Du kannst deine Anfrage auch an die unten genannte Adresse senden; der Betreiber bearbeitet sie unverzüglich (innerhalb von 10 Tagen). Auch ein gesetzlicher Vertreter oder eine bevollmächtigte Person kann sie stellen.
@@ -88,6 +88,3 @@ Der Dienst kann mit einem Gastkonto ohne Namen oder Kontaktdaten genutzt werden 
 ## 11. Änderungen dieser Erklärung
 
 Ändert sich diese Erklärung, werden die Änderungen und ihr Gültigkeitsdatum vorher in der App und auf dieser Seite bekannt gegeben.
-
-- 11. Dezember 2026: erstmals gültig (Version 1)
-- 14. Dezember 2026: Das Spiel hat kein Geld mehr; „Geld“ wurde aus den Spieldaten entfernt und „errichtete Gebäude“ ergänzt (Version 2)

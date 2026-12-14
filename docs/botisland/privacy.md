@@ -7,8 +7,8 @@ title: Bot Island: Castaway Privacy Policy
 
 DDD (the "Operator") values the personal information of users of Bot Island: Castaway (the "Service") and complies with the Personal Information Protection Act of Korea and other applicable laws. This policy explains what information the Operator collects and why, how it is used, and when it is deleted.
 
-- Effective date: December 14, 2026
-- Version: 2
+- Effective date: December 11, 2026
+- Version: 1
 
 This is an English translation of the Korean original ([한국어](ko/privacy)). If the two differ, the Korean version prevails.
 
@@ -21,7 +21,7 @@ The Service creates a guest account the first time you open it, without signing 
 | Item | Required | Description |
 |---|---|---|
 | Account identifier (a random value) | Required (automatic) | Created with the guest account. The records below are stored with it. |
-| Play records: buildings built, zones opened, upgrades built, number of robots, items piled on machines and the ground, last position, when last saved | Automatic | Used to save your progress, work out what your robots made while you were away, and let you continue on another device. |
+| Game progress (save data) and when it was last saved | Automatic | Used to save your progress, work out what your robots did while you were away, and let you continue on another device. |
 | Google or Apple account identifier, email address | Optional (if you link one) | Received when you link a Google or Apple account from the ≡ menu. Used only to keep your records on another device. If you choose "Hide My Email" with Apple, we receive only the relay address Apple creates. |
 | Service usage logs, access times, IP address | Automatic | Recorded automatically by the server. Used to investigate errors and prevent abuse. |
 
@@ -62,7 +62,7 @@ The Operator does not provide personal information to anyone except as described
 
 You can ask to access, correct or delete, or stop the processing of your personal information. In the app you can do so as follows.
 
-- **Access**: See your buildings, zones and robots on the game screen.
+- **Access**: See your progress on the game screen.
 - **Deletion**: From ≡ menu > Delete account, choose "Delete Bot Island: Castaway account" (this game's records only) or "Delete entire account" (all of the Operator's apps and your sign-in account). A guest account is deleted entirely. If you linked Google or Apple, you can also delete your entire account at https://apps.dee3.me/account/ after removing the app.
 
 You can also send a request to the contact below, and the Operator will handle it without delay (within 10 days). A legal representative or authorized person may also make a request.
@@ -88,6 +88,3 @@ The Service can be used with a guest account without giving a name or contact de
 ## 11. Changes to this policy
 
 If this policy changes, the changes and their effective date are posted in the app and on this page before they take effect.
-
-- December 11, 2026: first in effect (Version 1)
-- December 14, 2026: the game no longer has money, so "money" was removed from play records and "buildings built" added (Version 2)
