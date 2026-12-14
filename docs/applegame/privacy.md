@@ -7,8 +7,8 @@ title: Apple Game Privacy Policy
 
 DDD (the "Operator") values the personal information of users of Apple Game (the "Service") and complies with the Personal Information Protection Act of Korea and other applicable laws. This policy explains what information the Operator collects and why, how it is used, and when it is deleted.
 
-- Effective date: November 29, 2026
-- Version: 1
+- Effective date: December 21, 2026
+- Version: 2
 
 This is an English translation of the Korean original ([한국어](ko/privacy)). If the two differ, the Korean version prevails.
 
@@ -27,8 +27,9 @@ The Service creates a guest account the first time you open it, without signing 
 | Google or Apple account identifier, email address | Optional (if you link one) | Received when you link a Google or Apple account in Settings. Used only to keep your records on another device. If you choose "Hide My Email" with Apple, we receive only the relay address Apple creates. |
 | Remove Ads purchase records (product, store transaction number, purchase time) | If you buy it | Used to apply the purchase and to answer restore and refund requests. |
 | Advertising identifier | If you see ads (depends on device settings and your consent) | Collected by Google AdMob, which shows the ads. See section 5. Ads are not loaded for users who bought Remove Ads. |
-| Usage statistics: screens viewed, round results (mode, apples cleared), app version, device type (Android, iOS), language | Automatic | Collected so that they cannot be traced to anyone. They are not stored with your account, a device identifier, or your IP address. |
-| The date you first used key features: first finished round, first full clear, first friend request, linking Google or Apple, owning Remove Ads | Automatic | Recorded with your account. Only the date is kept, not the time or any content. |
+| Usage statistics: screens viewed, round results (mode, apples cleared), progress when a round is left early (time played, apples cleared, how it was left), app version, device type (Android, iOS), language | Automatic | Not stored with your account or IP address; stored with the install number below. |
+| The date you first used key features: first finished round, first full clear, first friend request, linking Google or Apple, owning Remove Ads | Automatic | Recorded with your account and the install number below. Only the date is kept, not the time or any content. |
+| Install information: a random install number, how the app was installed (Google Play install information, links made by the Operator), device information (OS version, model, language, time zone), the days you open the app | Automatic | Sent once at first launch and then once on each day you open the app. Used to see where installs come from and whether people come back. The install number is a random value the app stores on your device and is deleted from the device when you delete the app. The Operator does not read advertising identifiers (Android advertising ID, iOS IDFA). |
 | Service usage records, access time, IP address | Automatic | Recorded automatically by the server. Used to investigate errors and prevent abuse. |
 
 The Operator does not collect resident registration numbers, contacts, location, or payment method information. Payments are processed by Google Play and the App Store; the Operator receives only the receipt information needed to confirm a transaction.
@@ -45,6 +46,7 @@ Accounts, friend codes, nicknames, badges, scores, and friends from the earlier 
 - To apply Remove Ads and answer restore and refund requests
 - To show ads (to users who did not buy Remove Ads)
 - To investigate errors and improve the Service (using usage statistics and the dates key features were first used to see where people stop playing)
+- To see where installs come from and whether people come back (install information)
 
 ## 3. Information other users can see
 
@@ -60,8 +62,9 @@ When you delete your account under Settings > Delete account in the app, your pe
 | Records of consumer complaints or dispute handling | 3 years | Act on the Consumer Protection in Electronic Commerce |
 | Access logs | 3 months | Protection of Communications Secrets Act |
 | Usage statistics, the dates key features were first used | 13 months from when they were recorded | Improving the Service. When you delete your account, the dates are unlinked from it and remain only as statistics that cannot be traced to anyone. |
+| Install information | 13 months from when it was recorded | Analyzing install sources and return visits. Deleted automatically after this period. |
 
-After you delete your account, payment records and the dates key features were first used are unlinked from your account and kept, without anything that identifies you, only for the periods above.
+After you delete your account, payment records, the dates key features were first used, and usage statistics are unlinked from your account and kept, as statistics not linked to any account, only for the periods above. Only the random install number stays with them.
 
 Deleted information is erased from the server's database so that it cannot be recovered.
 
@@ -128,3 +131,6 @@ If you need to report or get advice about a privacy violation, you can contact t
 ## 11. Changes to this policy
 
 If this policy changes, we post the changes and their effective date on this page.
+
+- November 29, 2026: first effective (version 1)
+- December 21, 2026: added install information (install number, install source, device information) and progress when a round is left early to usage statistics (version 2)

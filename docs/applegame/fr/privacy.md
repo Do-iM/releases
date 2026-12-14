@@ -7,8 +7,8 @@ title: Politique de confidentialité d’Apple Game
 
 DDD (l’« Exploitant ») accorde une grande importance aux données personnelles des utilisateurs d’Apple Game (le « Service ») et respecte la loi coréenne sur la protection des informations personnelles (개인정보 보호법) ainsi que les autres lois applicables. La présente politique vous explique quelles données l’Exploitant collecte et pourquoi, comment il les utilise et quand il les supprime.
 
-- Date d’entrée en vigueur : 29 novembre 2026
-- Version : 1
+- Date d’entrée en vigueur : 21 décembre 2026
+- Version : 2
 
 Ceci est une traduction française de l’original coréen ([한국어](../ko/privacy)). En cas de divergence, la version coréenne prévaut.
 
@@ -27,8 +27,9 @@ Le Service crée un compte invité lors de la première ouverture, sans inscript
 | Identifiant du compte Google ou Apple, adresse e-mail | Facultatif (si vous en associez un) | Reçus lorsque vous associez un compte Google ou Apple dans les Réglages. Utilisés uniquement pour vous permettre de retrouver vos données sur un autre appareil. Si vous choisissez « Masquer mon adresse e-mail » avec Apple, nous ne recevons que l’adresse relais créée par Apple. |
 | Données d’achat de « Supprimer les pubs » (produit, numéro de transaction de la boutique, heure d’achat) | Si vous l’achetez | Utilisées pour appliquer l’achat et répondre aux demandes de restauration et de remboursement. |
 | Identifiant publicitaire | Si vous voyez des publicités (selon les réglages de l’appareil et votre consentement) | Collecté par Google AdMob, qui affiche les publicités. Voir la section 5. Aucune publicité n’est chargée pour les utilisateurs ayant acheté « Supprimer les pubs ». |
-| Statistiques d’utilisation : écrans consultés, résultats des parties (mode, nombre de pommes retirées), version de l’app, type d’appareil (Android, iOS), langue | Automatique | Collectées de façon à ne pouvoir être rattachées à personne. Elles ne sont pas enregistrées avec votre compte, un identifiant d’appareil ou votre adresse IP. |
-| Date de première utilisation des fonctions principales : première partie terminée, premier plateau entièrement vidé, première demande d’ami envoyée, association de Google ou Apple, possession de « Supprimer les pubs » | Automatique | Enregistrée avec votre compte. Seule la date de première utilisation est conservée, sans l’heure ni aucun contenu. |
+| Statistiques d’utilisation : écrans consultés, résultats des parties (mode, nombre de pommes retirées), progression lorsqu’une partie est quittée en cours (temps joué, nombre de pommes retirées, façon de quitter), version de l’app, type d’appareil (Android, iOS), langue | Automatique | Elles ne sont pas enregistrées avec votre compte ni votre adresse IP, mais avec le numéro d’installation ci-dessous. |
+| Date de première utilisation des fonctions principales : première partie terminée, premier plateau entièrement vidé, première demande d’ami envoyée, association de Google ou Apple, possession de « Supprimer les pubs » | Automatique | Enregistrée avec votre compte et le numéro d’installation ci-dessous. Seule la date de première utilisation est conservée, sans l’heure ni aucun contenu. |
+| Informations d’installation : un numéro d’installation aléatoire, la façon dont l’application a été installée (informations d’installation de Google Play, liens créés par l’Opérateur), des informations sur l’appareil (version du système, modèle, langue, fuseau horaire), les jours où vous ouvrez l’application | Automatique | Envoyées une fois au premier lancement, puis une fois chaque jour où vous ouvrez l’application. Elles servent à savoir d’où viennent les installations et si les joueurs reviennent. Le numéro d’installation est une valeur aléatoire que l’application enregistre sur votre appareil ; il est supprimé de l’appareil lorsque vous supprimez l’application. L’Opérateur ne lit pas les identifiants publicitaires (identifiant publicitaire Android, IDFA iOS). |
 | Historique d’utilisation du Service, heures de connexion, adresse IP | Automatique | Enregistrés automatiquement par le serveur. Utilisés pour examiner les erreurs et prévenir les abus. |
 
 L’Exploitant ne collecte ni numéro d’enregistrement de résident coréen, ni contacts, ni localisation, ni informations sur les moyens de paiement. Les paiements sont traités par Google Play et l’App Store ; l’Exploitant ne reçoit que les informations de reçu nécessaires pour confirmer une transaction.
@@ -45,6 +46,7 @@ Les comptes, codes ami, pseudos, badges, scores et relations d’amitié de la v
 - Appliquer « Supprimer les pubs » et répondre aux demandes de restauration et de remboursement
 - Afficher des publicités (aux utilisateurs n’ayant pas acheté « Supprimer les pubs »)
 - Examiner les erreurs et améliorer le Service (les statistiques d’utilisation et les dates de première utilisation des fonctions principales permettent de voir à quel moment les joueurs s’arrêtent)
+- Savoir d’où viennent les installations et si les joueurs reviennent (informations d’installation)
 
 ## 3. Données visibles par les autres utilisateurs
 
@@ -60,8 +62,9 @@ Lorsque vous supprimez votre compte dans l’app via Réglages > Supprimer le co
 | Historique des réclamations des consommateurs ou du traitement des litiges | 3 ans | Loi coréenne sur la protection des consommateurs dans le commerce électronique (전자상거래 등에서의 소비자보호에 관한 법률) |
 | Journaux de connexion | 3 mois | Loi coréenne sur la protection du secret des communications (통신비밀보호법) |
 | Statistiques d’utilisation, dates de première utilisation des fonctions principales | 13 mois à compter de leur enregistrement | Amélioration du Service. Lorsque vous supprimez votre compte, les dates sont dissociées de celui-ci et ne subsistent que sous forme de statistiques ne pouvant être rattachées à personne. |
+| Informations d’installation | 13 mois à compter de leur enregistrement | Analyse de l’origine des installations et des retours. Supprimées automatiquement à l’issue de ce délai. |
 
-Après la suppression de votre compte, les données de paiement et les dates de première utilisation des fonctions principales sont dissociées de votre compte et conservées, sans aucun élément permettant de vous identifier, uniquement pendant les durées ci-dessus.
+Après la suppression de votre compte, les données de paiement, les dates de première utilisation des fonctions principales et les statistiques d’utilisation sont dissociées de votre compte et conservées, sous forme de statistiques non rattachées à un compte, uniquement pendant les durées ci-dessus. Seul le numéro d’installation aléatoire est conservé avec elles.
 
 Les données supprimées sont effacées de la base de données du serveur de manière à ne pas pouvoir être restaurées.
 
@@ -128,3 +131,6 @@ Si vous souhaitez signaler une atteinte à la vie privée ou obtenir des conseil
 ## 11. Modification de la présente politique
 
 En cas de modification de la présente politique, nous publions les changements et leur date d’entrée en vigueur sur cette page.
+
+- 29 novembre 2026 : première entrée en vigueur (version 1)
+- 21 décembre 2026 : ajout des informations d’installation (numéro d’installation, origine de l’installation, informations sur l’appareil) et de la progression lorsqu’une partie est quittée en cours dans les statistiques d’utilisation (version 2)

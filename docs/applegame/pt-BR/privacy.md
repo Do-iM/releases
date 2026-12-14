@@ -7,8 +7,8 @@ title: Política de Privacidade do Apple Game
 
 A DDD (o "Operador") valoriza as informações pessoais dos usuários do Apple Game (o "Serviço") e cumpre a Lei de Proteção de Informações Pessoais da Coreia (개인정보 보호법) e demais leis aplicáveis. Esta política explica quais informações o Operador coleta e por quê, como elas são usadas e quando são excluídas.
 
-- Data de vigência: 29 de novembro de 2026
-- Versão: 1
+- Data de vigência: 21 de dezembro de 2026
+- Versão: 2
 
 Esta é uma tradução para o português do original em coreano ([한국어](../ko/privacy)). Se as duas versões forem diferentes, prevalece a versão em coreano.
 
@@ -27,8 +27,9 @@ O Serviço cria uma conta de convidado na primeira vez que você o abre, sem cad
 | Identificador da conta Google ou Apple, endereço de e-mail | Opcional (se você vincular uma) | Recebido quando você vincula uma conta Google ou Apple em Configurações. Usado apenas para manter seus registros em outro dispositivo. Se você escolher "Ocultar Meu E-mail" com a Apple, recebemos apenas o endereço de retransmissão criado pela Apple. |
 | Registros da compra de Remover anúncios (produto, número da transação na loja, horário da compra) | Se você comprar | Usados para aplicar a compra e responder a pedidos de restauração e reembolso. |
 | Identificador de publicidade | Se você vir anúncios (depende das configurações do dispositivo e do seu consentimento) | Coletado pelo Google AdMob, que exibe os anúncios. Veja a seção 5. Os anúncios não são carregados para usuários que compraram Remover anúncios. |
-| Estatísticas de uso: telas vistas, resultados das partidas (modo, maçãs eliminadas), versão do app, tipo de dispositivo (Android, iOS), idioma | Automático | Coletadas de forma que não possam ser associadas a ninguém. Não são armazenadas com sua conta, um identificador do dispositivo ou seu endereço IP. |
-| A data em que você usou recursos importantes pela primeira vez: primeira partida concluída, primeira vez que eliminou todas as maçãs, primeiro pedido de amizade, vinculação com Google ou Apple, posse de Remover anúncios | Automático | Registrada com sua conta. Apenas a data é mantida, não o horário nem qualquer conteúdo. |
+| Estatísticas de uso: telas vistas, resultados das partidas (modo, maçãs eliminadas), progresso ao sair de uma partida no meio (tempo jogado, maçãs eliminadas, como saiu), versão do app, tipo de dispositivo (Android, iOS), idioma | Automático | Não são armazenadas com sua conta nem com seu endereço IP; são armazenadas com o número de instalação abaixo. |
+| A data em que você usou recursos importantes pela primeira vez: primeira partida concluída, primeira vez que eliminou todas as maçãs, primeiro pedido de amizade, vinculação com Google ou Apple, posse de Remover anúncios | Automático | Registrada com sua conta e com o número de instalação abaixo. Apenas a data é mantida, não o horário nem qualquer conteúdo. |
+| Informações de instalação: um número de instalação aleatório, como o app foi instalado (informações de instalação do Google Play, links criados pelo Operador), informações do dispositivo (versão do sistema, modelo, idioma, fuso horário), os dias em que você abre o app | Automático | Enviadas uma vez na primeira abertura e depois uma vez em cada dia em que você abre o app. Usadas para saber de onde vêm as instalações e se as pessoas voltam. O número de instalação é um valor aleatório que o app guarda no seu dispositivo e é apagado do dispositivo quando você exclui o app. O Operador não lê identificadores de publicidade (ID de publicidade do Android, IDFA do iOS). |
 | Registros de uso do Serviço, horário de acesso, endereço IP | Automático | Registrados automaticamente pelo servidor. Usados para investigar erros e evitar abusos. |
 
 O Operador não coleta números de registro de residente, contatos, localização nem informações de meios de pagamento. Os pagamentos são processados pelo Google Play e pela App Store; o Operador recebe apenas as informações do recibo necessárias para confirmar a transação.
@@ -45,6 +46,7 @@ Contas, códigos de amigo, apelidos, emblemas, pontuações e amigos da versão 
 - Para aplicar Remover anúncios e responder a pedidos de restauração e reembolso
 - Para exibir anúncios (para usuários que não compraram Remover anúncios)
 - Para investigar erros e melhorar o Serviço (usando as estatísticas de uso e as datas em que os recursos importantes foram usados pela primeira vez para ver onde as pessoas param de jogar)
+- Para saber de onde vêm as instalações e se as pessoas voltam (informações de instalação)
 
 ## 3. Informações que outros usuários podem ver
 
@@ -60,8 +62,9 @@ Quando você exclui sua conta em Configurações > Excluir conta no app, suas in
 | Registros de reclamações de consumidores ou de tratamento de disputas | 3 anos | Lei de Proteção do Consumidor no Comércio Eletrônico (전자상거래 등에서의 소비자보호에 관한 법률) |
 | Registros de acesso | 3 meses | Lei de Proteção do Sigilo das Comunicações (통신비밀보호법) |
 | Estatísticas de uso, datas em que os recursos importantes foram usados pela primeira vez | 13 meses a partir do registro | Melhoria do Serviço. Quando você exclui sua conta, as datas são desvinculadas dela e permanecem apenas como estatísticas que não podem ser associadas a ninguém. |
+| Informações de instalação | 13 meses a partir do registro | Análise da origem das instalações e do retorno dos usuários. Excluídas automaticamente após esse prazo. |
 
-Depois que você exclui sua conta, os registros de pagamento e as datas em que os recursos importantes foram usados pela primeira vez são desvinculados da sua conta e mantidos, sem nada que identifique você, apenas pelos períodos acima.
+Depois que você exclui sua conta, os registros de pagamento, as datas em que os recursos importantes foram usados pela primeira vez e as estatísticas de uso são desvinculados da sua conta e mantidos, como estatísticas não vinculadas a nenhuma conta, apenas pelos períodos acima. Somente o número de instalação aleatório permanece com eles.
 
 As informações excluídas são apagadas do banco de dados do servidor de forma que não possam ser recuperadas.
 
@@ -128,3 +131,6 @@ Se você precisar denunciar uma violação de privacidade ou obter orientação 
 ## 11. Alterações nesta política
 
 Se esta política mudar, publicaremos as alterações e a data de vigência nesta página.
+
+- 29 de novembro de 2026: primeira vigência (versão 1)
+- 21 de dezembro de 2026: inclusão das informações de instalação (número de instalação, origem da instalação, informações do dispositivo) e do progresso ao sair de uma partida no meio nas estatísticas de uso (versão 2)

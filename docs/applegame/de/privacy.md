@@ -7,8 +7,8 @@ title: Apple Game Datenschutzerklärung
 
 DDD (der „Betreiber“) geht sorgfältig mit den personenbezogenen Daten der Nutzer von Apple Game (der „Dienst“) um und hält das koreanische Gesetz zum Schutz personenbezogener Daten (개인정보 보호법) und andere geltende Gesetze ein. Diese Erklärung zeigt dir, welche Daten der Betreiber erhebt und warum, wie er sie verwendet und wann er sie löscht.
 
-- Gültig ab: 29. November 2026
-- Version: 1
+- Gültig ab: 21. Dezember 2026
+- Version: 2
 
 Dies ist eine deutsche Übersetzung des koreanischen Originals ([한국어](../ko/privacy)). Weichen die beiden voneinander ab, gilt die koreanische Fassung.
 
@@ -27,8 +27,9 @@ Der Dienst legt beim ersten Öffnen ohne Registrierung ein Gastkonto an. Er frag
 | Kennung des Google- oder Apple-Kontos, E-Mail-Adresse | Optional (wenn du eines verknüpfst) | Erhalten wir, wenn du in den Einstellungen ein Google- oder Apple-Konto verknüpfst. Wird nur verwendet, damit du deine Daten auf einem anderen Gerät weiterverwenden kannst. Wählst du bei der Anmeldung mit Apple „E-Mail-Adresse verbergen“, erhalten wir nur die von Apple erstellte Weiterleitungsadresse. |
 | Kaufdaten zu „Werbung entfernen“ (Produkt, Transaktionsnummer des Stores, Kaufzeitpunkt) | Wenn du es kaufst | Werden verwendet, um den Kauf freizuschalten und Anfragen zur Wiederherstellung und Erstattung zu beantworten. |
 | Werbe-ID | Wenn du Werbung siehst (abhängig von Geräteeinstellungen und deiner Einwilligung) | Wird von Google AdMob erhoben, das die Werbung anzeigt. Siehe Abschnitt 5. Für Nutzer, die „Werbung entfernen“ gekauft haben, wird keine Werbung geladen. |
-| Nutzungsstatistiken: angesehene Bildschirme, Rundenergebnisse (Modus, Anzahl entfernter Äpfel), App-Version, Gerätetyp (Android, iOS), Sprache | Automatisch | Werden so erhoben, dass sie niemandem zugeordnet werden können. Sie werden nicht zusammen mit deinem Konto, einer Gerätekennung oder deiner IP-Adresse gespeichert. |
-| Datum der ersten Nutzung wichtiger Funktionen: erste beendete Runde, erstes vollständiges Abräumen, erste gesendete Freundschaftsanfrage, Verknüpfung mit Google oder Apple, Besitz von „Werbung entfernen“ | Automatisch | Wird mit deinem Konto gespeichert. Nur das Datum der ersten Nutzung wird festgehalten, weder Uhrzeit noch Inhalte. |
+| Nutzungsstatistiken: angesehene Bildschirme, Rundenergebnisse (Modus, Anzahl entfernter Äpfel), Fortschritt beim vorzeitigen Verlassen einer Runde (gespielte Zeit, Anzahl entfernter Äpfel, Art des Verlassens), App-Version, Gerätetyp (Android, iOS), Sprache | Automatisch | Werden nicht zusammen mit deinem Konto oder deiner IP-Adresse gespeichert, sondern mit der unten genannten Installationsnummer. |
+| Datum der ersten Nutzung wichtiger Funktionen: erste beendete Runde, erstes vollständiges Abräumen, erste gesendete Freundschaftsanfrage, Verknüpfung mit Google oder Apple, Besitz von „Werbung entfernen“ | Automatisch | Wird mit deinem Konto und der unten genannten Installationsnummer gespeichert. Nur das Datum der ersten Nutzung wird festgehalten, weder Uhrzeit noch Inhalte. |
+| Installationsdaten: eine zufällige Installationsnummer, wie die App installiert wurde (Installationsdaten von Google Play, vom Betreiber erstellte Links), Geräteinformationen (Betriebssystemversion, Modell, Sprache, Zeitzone), die Tage, an denen du die App öffnest | Automatisch | Werden beim ersten Start einmal und danach an jedem Tag, an dem du die App öffnest, einmal gesendet. Damit sehen wir, woher Installationen kommen und ob Nutzer wiederkommen. Die Installationsnummer ist ein zufälliger Wert, den die App auf deinem Gerät speichert; sie wird vom Gerät gelöscht, wenn du die App löschst. Der Betreiber liest keine Werbe-IDs (Android-Werbe-ID, iOS-IDFA). |
 | Nutzungsprotokolle des Dienstes, Zugriffszeitpunkte, IP-Adresse | Automatisch | Werden vom Server automatisch aufgezeichnet. Werden verwendet, um Fehler zu untersuchen und Missbrauch zu verhindern. |
 
 Der Betreiber erhebt keine koreanischen Einwohnermeldenummern, Kontakte, Standortdaten oder Zahlungsmitteldaten. Zahlungen werden von Google Play und dem App Store abgewickelt; der Betreiber erhält nur die Belegdaten, die zur Bestätigung einer Transaktion nötig sind.
@@ -45,6 +46,7 @@ Konten, Freundescodes, Spitznamen, Abzeichen, Punktzahlen und Freundschaften aus
 - Um „Werbung entfernen“ freizuschalten und Anfragen zur Wiederherstellung und Erstattung zu beantworten
 - Um Werbung anzuzeigen (für Nutzer, die „Werbung entfernen“ nicht gekauft haben)
 - Um Fehler zu untersuchen und den Dienst zu verbessern (anhand der Nutzungsstatistiken und der Daten der ersten Nutzung wichtiger Funktionen sehen wir, an welcher Stelle Nutzer aufhören)
+- Um zu sehen, woher Installationen kommen und ob Nutzer wiederkommen (Installationsdaten)
 
 ## 3. Für andere Nutzer sichtbare Daten
 
@@ -60,8 +62,9 @@ Wenn du dein Konto in der App unter Einstellungen > Konto löschen löschst, wer
 | Aufzeichnungen über Verbraucherbeschwerden oder die Beilegung von Streitigkeiten | 3 Jahre | Koreanisches Gesetz über den Verbraucherschutz im elektronischen Geschäftsverkehr (전자상거래 등에서의 소비자보호에 관한 법률) |
 | Zugriffsprotokolle | 3 Monate | Koreanisches Gesetz zum Schutz des Kommunikationsgeheimnisses (통신비밀보호법) |
 | Nutzungsstatistiken, Daten der ersten Nutzung wichtiger Funktionen | 13 Monate ab der Aufzeichnung | Verbesserung des Dienstes. Wenn du dein Konto löschst, wird die Verbindung der Daten zu deinem Konto getrennt, und sie bleiben nur als Statistik erhalten, die niemandem zugeordnet werden kann. |
+| Installationsdaten | 13 Monate ab der Aufzeichnung | Analyse der Installationsquellen und Wiederkehr. Werden nach Ablauf automatisch gelöscht. |
 
-Nach dem Löschen deines Kontos werden die Zahlungsdaten und die Daten der ersten Nutzung wichtiger Funktionen von deinem Konto getrennt und ohne Angaben, die dich identifizieren, nur für die oben genannten Zeiträume aufbewahrt.
+Nach dem Löschen deines Kontos werden die Zahlungsdaten, die Daten der ersten Nutzung wichtiger Funktionen und die Nutzungsstatistiken von deinem Konto getrennt und als keinem Konto zugeordnete Statistiken nur für die oben genannten Zeiträume aufbewahrt. Dabei bleibt nur die zufällige Installationsnummer erhalten.
 
 Gelöschte Daten werden so aus der Datenbank des Servers gelöscht, dass sie nicht wiederhergestellt werden können.
 
@@ -128,3 +131,6 @@ Wenn du eine Verletzung des Datenschutzes melden oder dich dazu beraten lassen m
 ## 11. Änderungen dieser Erklärung
 
 Wenn sich diese Erklärung ändert, veröffentlichen wir die Änderungen und das Datum ihres Inkrafttretens auf dieser Seite.
+
+- 29. November 2026: erstmals gültig (Version 1)
+- 21. Dezember 2026: Erhebung von Installationsdaten (Installationsnummer, Installationsquelle, Geräteinformationen) und Fortschritt beim vorzeitigen Verlassen einer Runde in den Nutzungsstatistiken ergänzt (Version 2)
