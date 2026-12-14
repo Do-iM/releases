@@ -7,8 +7,8 @@ title: Política de privacidad de Bot Island: Náufragos
 
 DDD (el "Operador") valora la información personal de los usuarios de Bot Island: Náufragos (el "Servicio") y cumple la Ley de Protección de Información Personal de Corea y demás leyes aplicables. Esta política explica qué información recopila el Operador y por qué, cómo la usa y cuándo la elimina.
 
-- Fecha de entrada en vigor: 11 de diciembre de 2026
-- Versión: 1
+- Fecha de entrada en vigor: 14 de diciembre de 2026
+- Versión: 2
 
 Esta es una traducción del original en coreano ([한국어](../ko/privacy)). Si difieren, prevalece la versión en coreano.
 
@@ -21,7 +21,7 @@ El Servicio crea una cuenta de invitado la primera vez que lo abres, sin registr
 | Dato | Obligatorio | Descripción |
 |---|---|---|
 | Identificador de cuenta (un valor aleatorio) | Obligatorio (automático) | Se crea con la cuenta de invitado. Los registros siguientes se guardan con él. |
-| Registros de juego: dinero, zonas abiertas, mejoras compradas, número de robots, objetos apilados en máquinas y en el suelo, última posición, último guardado | Automático | Para guardar tu progreso, calcular lo que ganaron tus robots mientras no estabas y permitirte seguir en otro dispositivo. |
+| Registros de juego: edificios construidos, zonas abiertas, mejoras construidas, número de robots, objetos apilados en máquinas y en el suelo, última posición, último guardado | Automático | Para guardar tu progreso, calcular lo que produjeron tus robots mientras no estabas y permitirte seguir en otro dispositivo. |
 | Identificador y correo electrónico de la cuenta de Google o Apple | Opcional (si vinculas una) | Se recibe al vincular una cuenta de Google o Apple desde el menú ≡. Solo se usa para conservar tus registros en otro dispositivo. Si eliges "Ocultar mi correo" con Apple, solo recibimos la dirección de reenvío que crea Apple. |
 | Registros de uso, horas de acceso, dirección IP | Automático | El servidor los registra automáticamente. Se usan para investigar errores y prevenir abusos. |
 
@@ -62,7 +62,7 @@ El Operador no cede información personal a nadie salvo lo descrito en la secci�
 
 Puedes solicitar el acceso, la rectificación o supresión, o la suspensión del tratamiento de tu información personal. En la app puedes hacerlo así:
 
-- **Acceso**: consulta tu dinero, zonas y robots en la pantalla del juego.
+- **Acceso**: consulta tus edificios, zonas y robots en la pantalla del juego.
 - **Supresión**: en menú ≡ > Eliminar cuenta, elige "Eliminar cuenta de Bot Island: Náufragos" (solo los registros de este juego) o "Eliminar cuenta completa" (todas las apps del Operador y tu cuenta de inicio de sesión). Una cuenta de invitado se elimina por completo. Si vinculaste Google o Apple, también puedes eliminar tu cuenta completa en https://apps.dee3.me/account/ después de desinstalar la app.
 
 También puedes enviar tu solicitud al contacto de abajo, y el Operador la atenderá sin demora (en un plazo de 10 días). También puede hacerla un representante legal o una persona autorizada.
@@ -88,3 +88,6 @@ El Servicio se puede usar con una cuenta de invitado sin dar nombre ni datos de 
 ## 11. Cambios en esta política
 
 Si esta política cambia, los cambios y su fecha de entrada en vigor se publican en la app y en esta página antes de que se apliquen.
+
+- 11 de diciembre de 2026: primera versión en vigor (versión 1)
+- 14 de diciembre de 2026: el juego ya no tiene dinero; se quitó «dinero» de los registros de juego y se añadieron «edificios construidos» (versión 2)

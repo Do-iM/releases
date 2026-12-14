@@ -7,8 +7,8 @@ title: Politique de confidentialité de L’Île aux Robots : Naufragés
 
 DDD (l’« Opérateur ») accorde de l’importance aux informations personnelles des utilisateurs de L’Île aux Robots : Naufragés (le « Service ») et respecte la loi coréenne sur la protection des informations personnelles et les autres lois applicables. Cette politique explique quelles informations l’Opérateur collecte et pourquoi, comment il les utilise et quand il les supprime.
 
-- Date d’entrée en vigueur : 11 décembre 2026
-- Version : 1
+- Date d’entrée en vigueur : 14 décembre 2026
+- Version : 2
 
 Ceci est une traduction de l’original coréen ([한국어](../ko/privacy)). En cas de différence, la version coréenne prévaut.
 
@@ -21,7 +21,7 @@ Le Service crée un compte invité à la première ouverture, sans inscription. 
 | Donnée | Obligatoire | Description |
 |---|---|---|
 | Identifiant de compte (une valeur aléatoire) | Obligatoire (automatique) | Créé avec le compte invité. Les données ci-dessous y sont associées. |
-| Données de jeu : argent, zones ouvertes, améliorations achetées, nombre de robots, objets empilés sur les machines et au sol, dernière position, dernière sauvegarde | Automatique | Pour sauvegarder ta progression, calculer ce que tes robots ont gagné pendant ton absence et te permettre de continuer sur un autre appareil. |
+| Données de jeu : bâtiments construits, zones ouvertes, améliorations construites, nombre de robots, objets empilés sur les machines et au sol, dernière position, dernière sauvegarde | Automatique | Pour sauvegarder ta progression, calculer ce que tes robots ont produit pendant ton absence et te permettre de continuer sur un autre appareil. |
 | Identifiant et adresse e-mail du compte Google ou Apple | Facultatif (si tu en associes un) | Reçus quand tu associes un compte Google ou Apple depuis le menu ≡. Utilisés uniquement pour conserver tes données sur un autre appareil. Si tu choisis « Masquer mon adresse e-mail » avec Apple, nous ne recevons que l’adresse relais créée par Apple. |
 | Journaux d’utilisation, heures d’accès, adresse IP | Automatique | Enregistrés automatiquement par le serveur. Utilisés pour analyser les erreurs et prévenir les abus. |
 
@@ -62,7 +62,7 @@ L’Opérateur ne communique d’informations personnelles à personne, sauf com
 
 Tu peux demander l’accès, la rectification ou la suppression de tes informations personnelles, ou la suspension de leur traitement. Dans l’app, tu peux le faire ainsi :
 
-- **Accès** : consulte ton argent, tes zones et tes robots sur l’écran de jeu.
+- **Accès** : consulte tes bâtiments, tes zones et tes robots sur l’écran de jeu.
 - **Suppression** : dans menu ≡ > Supprimer le compte, choisis « Supprimer le compte L’Île aux Robots : Naufragés » (seulement les données de ce jeu) ou « Supprimer le compte entier » (toutes les apps de l’Opérateur et ton compte de connexion). Un compte invité est supprimé entièrement. Si tu as associé Google ou Apple, tu peux aussi supprimer ton compte entier sur https://apps.dee3.me/account/ après avoir désinstallé l’app.
 
 Tu peux aussi envoyer ta demande au contact ci-dessous ; l’Opérateur la traitera sans délai (sous 10 jours). Un représentant légal ou une personne mandatée peut également la faire.
@@ -88,3 +88,6 @@ Le Service peut être utilisé avec un compte invité sans nom ni coordonnées, 
 ## 11. Modifications de cette politique
 
 Si cette politique change, les modifications et leur date d’entrée en vigueur sont publiées dans l’app et sur cette page avant leur application.
+
+- 11 décembre 2026 : première version en vigueur (version 1)
+- 14 décembre 2026 : le jeu n’a plus d’argent ; « argent » a été retiré des données de jeu et « bâtiments construits » ajouté (version 2)

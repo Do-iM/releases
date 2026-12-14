@@ -18,9 +18,9 @@ title: Soporte de Bot Island: Náufragos
 Vincula una cuenta de Google o Apple desde el menú ≡ arriba a la izquierda y luego vincula la misma cuenta en el nuevo dispositivo.
 
 **¿Puedo jugar sin conexión a internet?**
-No. Tu progreso se guarda en el servidor, y lo que ganan tus robots mientras no estás se calcula con el reloj del servidor, así que hace falta conexión. Si se corta, el juego se pausa y continúa cuando vuelves a estar en línea.
+No. Tu progreso se guarda en el servidor, y lo que producen tus robots mientras no estás se calcula con el reloj del servidor, así que hace falta conexión. Si se corta, el juego se pausa y continúa cuando vuelves a estar en línea.
 
-**¿Gano dinero mientras no juego?**
+**¿Se acumulan materiales mientras no juego?**
 Si tienes robots, siguen trabajando mientras no estás, hasta 2 horas o hasta que se llene la pila de salida.
 
 **¿Cómo elimino mi cuenta?**

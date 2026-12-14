@@ -18,9 +18,9 @@ title: Assistance L’Île aux Robots : Naufragés
 Associe un compte Google ou Apple depuis le menu ≡ en haut à gauche, puis associe le même compte sur le nouvel appareil.
 
 **Puis-je jouer sans internet ?**
-Non. Ta progression est sauvegardée sur le serveur, et ce que gagnent tes robots pendant ton absence est calculé avec l’horloge du serveur ; une connexion est donc nécessaire. Si elle est coupée, le jeu se met en pause et reprend dès que tu es de nouveau en ligne.
+Non. Ta progression est sauvegardée sur le serveur, et ce que produisent tes robots pendant ton absence est calculé avec l’horloge du serveur ; une connexion est donc nécessaire. Si elle est coupée, le jeu se met en pause et reprend dès que tu es de nouveau en ligne.
 
-**Est-ce que je gagne de l’argent pendant mon absence ?**
+**Les matériaux s’accumulent-ils pendant mon absence ?**
 Si tu as des robots, ils continuent de travailler pendant ton absence, jusqu’à 2 heures ou jusqu’à ce que la pile de sortie soit pleine.
 
 **Comment supprimer mon compte ?**

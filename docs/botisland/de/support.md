@@ -18,9 +18,9 @@ title: Support für Roboterinsel: Gestrandet
 Verknüpfe über das ≡-Menü oben links ein Google- oder Apple-Konto und verknüpfe dasselbe Konto auf dem neuen Gerät.
 
 **Kann ich ohne Internet spielen?**
-Nein. Dein Fortschritt wird auf dem Server gespeichert, und was deine Roboter in deiner Abwesenheit verdienen, wird mit der Serverzeit berechnet. Deshalb ist eine Internetverbindung nötig. Bricht sie ab, pausiert das Spiel und läuft weiter, sobald du wieder online bist.
+Nein. Dein Fortschritt wird auf dem Server gespeichert, und was deine Roboter in deiner Abwesenheit herstellen, wird mit der Serverzeit berechnet. Deshalb ist eine Internetverbindung nötig. Bricht sie ab, pausiert das Spiel und läuft weiter, sobald du wieder online bist.
 
-**Verdiene ich Geld, während ich weg bin?**
+**Sammelt sich Material an, während ich weg bin?**
 Wenn du Roboter hast, arbeiten sie weiter, bis zu 2 Stunden oder bis der Ausgabestapel voll ist.
 
 **Wie lösche ich mein Konto?**

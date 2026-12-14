@@ -18,9 +18,9 @@ title: Bot Island: Castaway Support
 Link a Google or Apple account from the ≡ menu at the top left, then link the same account on the new device.
 
 **Can I play without an internet connection?**
-No. Your progress is saved on the server, and what your robots earn while you are away is calculated with the server's clock, so an internet connection is needed. If the connection drops, the game pauses and continues when you are back online.
+No. Your progress is saved on the server, and what your robots make while you are away is calculated with the server's clock, so an internet connection is needed. If the connection drops, the game pauses and continues when you are back online.
 
-**Do I earn money while I'm away?**
+**Do materials pile up while I'm away?**
 If you have robots, they keep working while you are away, for up to 2 hours or until the output pile is full.
 
 **How do I delete my account?**
