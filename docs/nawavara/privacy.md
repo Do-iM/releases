@@ -39,14 +39,14 @@ If you choose "Hide My Email" with Apple sign-in, we receive only the relay emai
 | Likes, views, bookmarks, notification settings | Automatic | Used for counts and notifications. |
 | Push notification token, device type (Android, iOS) | Optional (device permission) | Used to send notifications. |
 | Coin purchase and usage history | When using paid features | Used to manage balances and handle refunds. |
-| Usage statistics: screens viewed, sign-up steps, whether notifications were allowed, app version, device type (Android, iOS), language | Automatic | Collected so that they cannot be traced to anyone. They are not stored with your account, a device identifier, or your IP address. |
+| Usage statistics: screens viewed, sign-up steps, whether notifications were allowed, app version, device type (Android, iOS), language | Automatic | Collected so that they cannot be traced to anyone. They are not stored with your account or IP address. From app version 1.0.6, the install number below is stored with them. |
 | The date you first used key features: signing up, viewing, joining, or creating a meetup, your first chat message, your first post and comment, your first coin purchase | Automatic | Recorded with your account. Only the date you first used each feature is kept, not the time or what you wrote. |
-| Install source: a random install number, which ad or link you installed from (Google Play install information, Meta ad information), device information (OS version, model, language, time zone) | Automatic | Used to measure how well ads work. The install number is a random value the app stores on your device; it is not an advertising identifier. |
+| Install source: a random install number, which ad or link you installed from (Google Play install information, Meta ad information), device information (OS version, model, language, time zone), Android Advertising ID (except in Europe) | Automatic | Used to measure how well ads work. The install number is a random value the app stores on your device; it is not an advertising identifier. The Android Advertising ID is not collected if you delete it or turn off personalized ads in your phone settings, and the server deletes it after 7 days. |
 | Service usage records, access time, IP address | Automatic | Recorded automatically by the server. Used to investigate errors and prevent abuse. |
 
 The Operator does not collect resident registration numbers, contacts, or payment card information. Apart from the name card case above, we do not collect phone numbers. Payments are processed by Google Play and the App Store; the Operator does not receive payment method information, only the receipt information needed to confirm a transaction.
 
-The Service does not use advertising identifiers (IDFA, Advertising ID) and does not track you by linking your activity with other companies' apps or websites. Usage statistics are collected by the Operator itself. However, if you are confirmed to have installed the app from a Meta ad, the Operator tells Meta about the install, the days you open the app, signing up, and your first use of key features, together with the install number and device information, to measure how well ads work (Section 5).
+On iPhone, the Service does not use the advertising identifier (IDFA). On Android, it reads the Advertising ID outside Europe (EEA, UK, Switzerland). Usage statistics are collected by the Operator itself. If you are confirmed to have installed the app from a Meta ad, the Operator tells Meta about the install, the days you open the app, signing up, and your first use of key features, together with the install number, device information, and Android Advertising ID, to measure how well ads work (Section 5).
 
 ## 2. Why we use your information
 
@@ -107,7 +107,7 @@ The Operator entrusts the processing of personal information to the following co
 | Google LLC | Google sign-in, Android push notification delivery (Firebase Cloud Messaging) | Account identifier, push token, notification title and content | United States | Upon delivery, or per Google's policy |
 | Apple Inc. | Apple sign-in, iOS push notification delivery (APNs) | Account identifier, push token, notification title and content | United States | Upon delivery, or per Apple's policy |
 | Cloudflare, Inc. | Sending company/school verification code emails | The email address being verified, the verification code | United States | Upon sending, or per Cloudflare's policy |
-| Meta Platforms, Inc. | Measuring ad performance (only if you installed from a Meta ad) | Install number, device information (OS version, model, language, time zone), install, days you open the app, sign-up, first use of key features | United States | Per Meta's policy |
+| Meta Platforms, Inc. | Measuring ad performance (only if you installed from a Meta ad) | Install number, device information (OS version, model, language, time zone), Android Advertising ID (except in Europe), install, days you open the app, sign-up, first use of key features | United States | Per Meta's policy |
 
 - When and how: transferred over encrypted connections (HTTPS) each time you use the Service.
 - If you do not want your information transferred abroad, you can stop using the Service and delete your account. In that case, you cannot use the Service.
@@ -168,4 +168,4 @@ We will announce changes in the app and on this page.
 
 - November 30, 2026: first effective (version 1)
 - December 11, 2026: updated minimum sign-up age to 19+ (adults only) and added phone number (version 2)
-- December 14, 2026: added install source collection, Meta ad measurement, and recording the sign-up date (version 3)
+- December 14, 2026: added install source collection, the Android Advertising ID (except in Europe), Meta ad measurement, and recording the sign-up date (version 3)
