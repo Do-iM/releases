@@ -7,8 +7,8 @@ lang: de
 
 DDD (der „Betreiber“) schätzt die personenbezogenen Daten der Nutzer von Nawavara (der „Dienst“) und hält das koreanische Gesetz zum Schutz personenbezogener Daten (Personal Information Protection Act) sowie andere anwendbare Gesetze ein. Diese Erklärung beschreibt, welche Daten der Betreiber erhebt und warum, wie sie verwendet werden und wann sie gelöscht werden.
 
-- Inkrafttreten: 11. Dezember 2026
-- Version: 2
+- Inkrafttreten: 14. Dezember 2026
+- Version: 3
 
 [한국어](../ko/privacy) · [English](../privacy) · [日本語](../ja/privacy) · [繁體中文](../zh-Hant/privacy) · [Español](../es/privacy) · [Português](../pt-BR/privacy) · **Deutsch** · [Français](../fr/privacy)
 
@@ -40,12 +40,13 @@ Wenn Sie bei der Anmeldung mit Apple „E-Mail-Adresse verbergen“ wählen, erh
 | Push-Token, Gerätetyp (Android, iOS) | Optional (Geräteberechtigung) | Wird zum Senden von Mitteilungen verwendet. |
 | Kauf- und Nutzungsverlauf von Coins | Bei Nutzung kostenpflichtiger Funktionen | Wird zur Verwaltung von Guthaben und zur Abwicklung von Erstattungen verwendet. |
 | Nutzungsstatistiken: angesehene Bildschirme, Schritte der Registrierung, ob Mitteilungen erlaubt wurden, App-Version, Gerätetyp (Android, iOS), Sprache | Automatisch | Werden so erhoben, dass sie keiner Person zugeordnet werden können. Sie werden nicht mit Ihrem Konto, einer Gerätekennung oder Ihrer IP-Adresse gespeichert. |
-| Das Datum, an dem Sie wichtige Funktionen zum ersten Mal genutzt haben: Ansehen, Beitreten oder Erstellen eines Treffens, Ihre erste Chatnachricht, Ihr erster Beitrag und Kommentar, Ihr erster Coin-Kauf | Automatisch | Wird mit Ihrem Konto gespeichert. Es wird nur das Datum der ersten Nutzung jeder Funktion aufbewahrt, nicht die Uhrzeit oder was Sie geschrieben haben. |
+| Das Datum, an dem Sie wichtige Funktionen zum ersten Mal genutzt haben: Registrierung, Ansehen, Beitreten oder Erstellen eines Treffens, Ihre erste Chatnachricht, Ihr erster Beitrag und Kommentar, Ihr erster Coin-Kauf | Automatisch | Wird mit Ihrem Konto gespeichert. Es wird nur das Datum der ersten Nutzung jeder Funktion aufbewahrt, nicht die Uhrzeit oder was Sie geschrieben haben. |
+| Installationsquelle: eine zufällige Installationsnummer, über welche Anzeige oder welchen Link Sie die App installiert haben (Installationsinformationen von Google Play, Anzeigeninformationen von Meta), Geräteinformationen (Betriebssystemversion, Modell, Sprache, Zeitzone) | Automatisch | Wird verwendet, um die Wirkung von Anzeigen zu messen. Die Installationsnummer ist ein zufälliger Wert, den die App auf Ihrem Gerät speichert; sie ist keine Werbe-ID. |
 | Aufzeichnungen über die Nutzung des Dienstes, Zugriffszeit, IP-Adresse | Automatisch | Werden vom Server automatisch aufgezeichnet. Werden verwendet, um Fehler zu untersuchen und Missbrauch zu verhindern. |
 
 Der Betreiber erhebt keine koreanischen Einwohnermeldenummern, keine Kontakte und keine Zahlungskartendaten. Abgesehen vom oben genannten Fall der Visitenkarte erheben wir keine Telefonnummern. Zahlungen werden von Google Play und dem App Store abgewickelt; der Betreiber erhält keine Informationen zum Zahlungsmittel, sondern nur die Belegdaten, die zur Bestätigung einer Transaktion nötig sind.
 
-Der Dienst enthält keine Werbung, die Werbe-IDs verwendet, und keine Analysewerkzeuge von Drittanbietern. Nutzungsstatistiken werden vom Betreiber selbst erhoben und an kein anderes Unternehmen gesendet.
+Der Dienst verwendet keine Werbe-IDs (IDFA, Werbe-ID) und verfolgt Sie nicht, indem er Ihre Aktivitäten mit Apps oder Websites anderer Unternehmen verknüpft. Nutzungsstatistiken werden vom Betreiber selbst erhoben. Wenn jedoch feststeht, dass Sie die App über eine Meta-Anzeige installiert haben, teilt der Betreiber Meta die Installation, die Tage, an denen Sie die App öffnen, die Registrierung und die erste Nutzung wichtiger Funktionen zusammen mit der Installationsnummer und den Geräteinformationen mit, um die Wirkung von Anzeigen zu messen (Abschnitt 5).
 
 ## 2. Wofür wir Ihre Daten verwenden
 
@@ -55,6 +56,7 @@ Der Dienst enthält keine Werbung, die Werbe-IDs verwendet, und keine Analysewer
 - Zur Bereitstellung kostenpflichtiger Funktionen und zur Abwicklung von Erstattungen
 - Zur Bearbeitung von Meldungen, zum Vorgehen gegen Nutzer, die gegen die Nutzungsbedingungen verstoßen, und zur Reaktion auf Streitigkeiten
 - Zur Untersuchung von Fehlern und zur Verbesserung des Dienstes (mithilfe von Nutzungsstatistiken und der Daten der ersten Nutzung wichtiger Funktionen, um zu sehen, an welcher Stelle Menschen aufhören, den Dienst zu nutzen)
+- Zur Messung der Wirkung von Anzeigen (über welche Anzeige oder welchen Link Sie installiert haben)
 - Zum Senden von Werbenachrichten (nur an Nutzer, die gesondert zugestimmt haben)
 
 ## 3. Daten, die andere Nutzer sehen können
@@ -83,6 +85,7 @@ Personenbezogene Daten werden unverzüglich gelöscht, wenn Sie Ihr Konto lösch
 | Aufzeichnungen über Verbraucherbeschwerden oder die Beilegung von Streitigkeiten | 3 Jahre | Koreanisches Gesetz über den Verbraucherschutz im elektronischen Handel |
 | Zugriffsprotokolle | 3 Monate | Koreanisches Gesetz zum Schutz des Kommunikationsgeheimnisses (Protection of Communications Secrets Act) |
 | Nutzungsstatistiken, Daten der ersten Nutzung wichtiger Funktionen | 13 Monate ab der Aufzeichnung | Verbesserung des Dienstes. Wenn Sie Ihr Konto löschen, wird die Verknüpfung der Daten mit dem Konto aufgehoben, und sie bleiben nur als Statistik erhalten, die keiner Person zugeordnet werden kann. |
+| Installationsquelle | 13 Monate ab der Aufzeichnung | Messung der Anzeigenwirkung. Wird nach Ablauf dieses Zeitraums automatisch gelöscht. |
 
 Gelöschte Daten werden so aus der Datenbank und dem Speicher des Servers entfernt, dass sie nicht wiederhergestellt werden können.
 
@@ -104,6 +107,7 @@ Der Betreiber beauftragt die folgenden Unternehmen mit der Verarbeitung personen
 | Google LLC | Anmeldung mit Google, Zustellung von Push-Mitteilungen auf Android (Firebase Cloud Messaging) | Kontokennung, Push-Token, Titel und Inhalt der Mitteilung | Vereinigte Staaten | Bis zur Zustellung oder gemäß den Richtlinien von Google |
 | Apple Inc. | Anmeldung mit Apple, Zustellung von Push-Mitteilungen auf iOS (APNs) | Kontokennung, Push-Token, Titel und Inhalt der Mitteilung | Vereinigte Staaten | Bis zur Zustellung oder gemäß den Richtlinien von Apple |
 | Cloudflare, Inc. | Versand von E-Mails mit Bestätigungscodes für die Firmen-/Hochschul-Verifizierung | Die zu verifizierende E-Mail-Adresse, der Bestätigungscode | Vereinigte Staaten | Bis zum Versand oder gemäß den Richtlinien von Cloudflare |
+| Meta Platforms, Inc. | Messung der Anzeigenwirkung (nur bei Installation über eine Meta-Anzeige) | Installationsnummer, Geräteinformationen (Betriebssystemversion, Modell, Sprache, Zeitzone), Installation, Tage, an denen Sie die App öffnen, Registrierung, erste Nutzung wichtiger Funktionen | Vereinigte Staaten | Gemäß den Richtlinien von Meta |
 
 - Zeitpunkt und Art: Die Übermittlung erfolgt bei jeder Nutzung des Dienstes über verschlüsselte Verbindungen (HTTPS).
 - Wenn Sie nicht möchten, dass Ihre Daten ins Ausland übermittelt werden, können Sie die Nutzung des Dienstes beenden und Ihr Konto löschen. In diesem Fall können Sie den Dienst nicht nutzen.
@@ -164,3 +168,4 @@ Wir geben Änderungen in der App und auf dieser Seite bekannt.
 
 - 30. November 2026: erstmals in Kraft (Version 1)
 - 11. Dezember 2026: Mindestalter für die Registrierung auf 19 Jahre (nur Volljährige) geändert und Telefonnummer ergänzt (Version 2)
+- 14. Dezember 2026: Erhebung der Installationsquelle, Messung von Meta-Anzeigen und Aufzeichnung des Registrierungsdatums ergänzt (Version 3)

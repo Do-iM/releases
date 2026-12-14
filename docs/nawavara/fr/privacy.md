@@ -7,8 +7,8 @@ lang: fr
 
 DDD (l'« Opérateur ») accorde une grande importance aux informations personnelles des utilisateurs de Nawavara (le « Service ») et respecte la loi coréenne sur la protection des informations personnelles (Personal Information Protection Act) ainsi que les autres lois applicables. La présente politique explique quelles informations l'Opérateur collecte et pourquoi, comment elles sont utilisées et quand elles sont supprimées.
 
-- Date d'entrée en vigueur : 11 décembre 2026
-- Version : 2
+- Date d'entrée en vigueur : 14 décembre 2026
+- Version : 3
 
 Ceci est une traduction française de l'original coréen. En cas de divergence, la version coréenne prévaut.
 
@@ -40,12 +40,13 @@ Si vous choisissez « Masquer mon adresse e-mail » lors de la connexion avec 
 | Jeton de notification push, type d'appareil (Android, iOS) | Facultatif (autorisation de l'appareil) | Utilisés pour envoyer des notifications. |
 | Historique d'achat et d'utilisation des pièces | Lors de l'utilisation des fonctionnalités payantes | Utilisé pour gérer les soldes et traiter les remboursements. |
 | Statistiques d'utilisation : écrans consultés, étapes de l'inscription, autorisation ou non des notifications, version de l'application, type d'appareil (Android, iOS), langue | Automatique | Collectées de manière à ne pouvoir être rattachées à personne. Elles ne sont pas enregistrées avec votre compte, un identifiant d'appareil ou votre adresse IP. |
-| Date de première utilisation des fonctionnalités clés : consultation, participation ou création d'une sortie, premier message de discussion, première publication et premier commentaire, premier achat de pièces | Automatique | Enregistrée avec votre compte. Seule la date de première utilisation de chaque fonctionnalité est conservée, ni l'heure ni ce que vous avez écrit. |
+| Date de première utilisation des fonctionnalités clés : inscription, consultation, participation ou création d'une sortie, premier message de discussion, première publication et premier commentaire, premier achat de pièces | Automatique | Enregistrée avec votre compte. Seule la date de première utilisation de chaque fonctionnalité est conservée, ni l'heure ni ce que vous avez écrit. |
+| Source d'installation : un numéro d'installation aléatoire, l'annonce ou le lien à partir duquel vous avez installé l'application (informations d'installation de Google Play, informations publicitaires de Meta), informations sur l'appareil (version du système, modèle, langue, fuseau horaire) | Automatique | Utilisées pour mesurer l'efficacité des annonces. Le numéro d'installation est une valeur aléatoire que l'application enregistre sur votre appareil ; ce n'est pas un identifiant publicitaire. |
 | Historique d'utilisation du Service, heure de connexion, adresse IP | Automatique | Enregistrés automatiquement par le serveur. Utilisés pour analyser les erreurs et prévenir les abus. |
 
 L'Opérateur ne collecte pas de numéros d'enregistrement de résident, de contacts ni d'informations de carte de paiement. En dehors du cas de la carte de visite ci-dessus, nous ne collectons pas de numéros de téléphone. Les paiements sont traités par Google Play et l'App Store ; l'Opérateur ne reçoit pas les informations sur le moyen de paiement, seulement les informations de reçu nécessaires pour confirmer une transaction.
 
-Le Service ne comprend ni publicité utilisant des identifiants publicitaires, ni outils d'analyse tiers. Les statistiques d'utilisation sont collectées par l'Opérateur lui-même et ne sont transmises à aucune autre entreprise.
+Le Service n'utilise pas d'identifiants publicitaires (IDFA, identifiant publicitaire) et ne vous suit pas en reliant votre activité aux applications ou sites web d'autres entreprises. Les statistiques d'utilisation sont collectées par l'Opérateur lui-même. Toutefois, s'il est confirmé que vous avez installé l'application à partir d'une annonce Meta, l'Opérateur informe Meta de l'installation, des jours où vous ouvrez l'application, de l'inscription et de la première utilisation des fonctionnalités clés, avec le numéro d'installation et les informations sur l'appareil, afin de mesurer l'efficacité des annonces (section 5).
 
 ## 2. Pourquoi nous utilisons vos informations
 
@@ -55,6 +56,7 @@ Le Service ne comprend ni publicité utilisant des identifiants publicitaires, n
 - Pour fournir les fonctionnalités payantes et traiter les remboursements
 - Pour traiter les signalements, prendre des mesures contre les utilisateurs qui enfreignent les Conditions d'utilisation et répondre aux litiges
 - Pour analyser les erreurs et améliorer le Service (à l'aide des statistiques d'utilisation et des dates de première utilisation des fonctionnalités clés, afin de voir où les utilisateurs cessent d'utiliser le Service)
+- Pour mesurer l'efficacité des annonces (l'annonce ou le lien à partir duquel vous avez installé l'application)
 - Pour envoyer des messages publicitaires (uniquement aux utilisateurs qui y ont consenti séparément)
 
 ## 3. Informations visibles par les autres utilisateurs
@@ -83,6 +85,7 @@ Les informations personnelles sont supprimées sans délai lorsque vous supprime
 | Registres des réclamations des consommateurs ou du traitement des litiges | 3 ans | Loi coréenne sur la protection des consommateurs dans le commerce électronique |
 | Journaux de connexion | 3 mois | Loi coréenne sur la protection du secret des communications |
 | Statistiques d'utilisation, dates de première utilisation des fonctionnalités clés | 13 mois à compter de leur enregistrement | Amélioration du Service. Lorsque vous supprimez votre compte, les dates en sont dissociées et ne subsistent que sous forme de statistiques ne pouvant être rattachées à personne. |
+| Source d'installation | 13 mois à compter de son enregistrement | Mesure de l'efficacité des annonces. Supprimée automatiquement après cette période. |
 
 Les informations supprimées sont effacées de la base de données et du stockage du serveur de manière à ne pas pouvoir être récupérées.
 
@@ -104,6 +107,7 @@ L'Opérateur confie le traitement des informations personnelles aux entreprises 
 | Google LLC | Connexion Google, envoi des notifications push Android (Firebase Cloud Messaging) | Identifiant du compte, jeton push, titre et contenu de la notification | États-Unis | Dès la remise, ou selon la politique de Google |
 | Apple Inc. | Connexion Apple, envoi des notifications push iOS (APNs) | Identifiant du compte, jeton push, titre et contenu de la notification | États-Unis | Dès la remise, ou selon la politique d'Apple |
 | Cloudflare, Inc. | Envoi des e-mails de code de vérification d'entreprise ou d'école | L'adresse e-mail à vérifier, le code de vérification | États-Unis | Dès l'envoi, ou selon la politique de Cloudflare |
+| Meta Platforms, Inc. | Mesure de l'efficacité des annonces (uniquement si vous avez installé à partir d'une annonce Meta) | Numéro d'installation, informations sur l'appareil (version du système, modèle, langue, fuseau horaire), installation, jours où vous ouvrez l'application, inscription, première utilisation des fonctionnalités clés | États-Unis | Selon la politique de Meta |
 
 - Moment et méthode : transférés via des connexions chiffrées (HTTPS) à chaque utilisation du Service.
 - Si vous ne souhaitez pas que vos informations soient transférées à l'étranger, vous pouvez cesser d'utiliser le Service et supprimer votre compte. Dans ce cas, vous ne pourrez pas utiliser le Service.
@@ -164,3 +168,4 @@ Nous annonçons les modifications dans l'application et sur cette page.
 
 - 30 novembre 2026 : première entrée en vigueur (version 1)
 - 11 décembre 2026 : âge minimum d'inscription porté à 19 ans (adultes uniquement) et ajout du numéro de téléphone (version 2)
+- 14 décembre 2026 : ajout de la collecte de la source d'installation, de la mesure des annonces Meta et de l'enregistrement de la date d'inscription (version 3)

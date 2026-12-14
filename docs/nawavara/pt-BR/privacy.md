@@ -7,8 +7,8 @@ lang: pt-BR
 
 A DDD (a "Operadora") valoriza as informações pessoais dos usuários do Nawavara (o "Serviço") e cumpre a Lei de Proteção de Informações Pessoais da Coreia (Personal Information Protection Act) e as demais leis aplicáveis. Esta política explica quais informações a Operadora coleta e por quê, como elas são usadas e quando são apagadas.
 
-- Data de vigência: 11 de dezembro de 2026
-- Versão: 2
+- Data de vigência: 14 de dezembro de 2026
+- Versão: 3
 
 Esta é uma tradução do original em coreano. Se houver diferença entre as versões, prevalece a versão em coreano.
 
@@ -40,12 +40,13 @@ Se você escolher "Ocultar meu e-mail" no login com Apple, recebemos só o ender
 | Token de notificação push, tipo de aparelho (Android, iOS) | Opcional (permissão do aparelho) | Usados para enviar notificações. |
 | Histórico de compra e uso de moedas | Ao usar recursos pagos | Usado para gerenciar saldos e tratar reembolsos. |
 | Estatísticas de uso: telas vistas, etapas do cadastro, se as notificações foram permitidas, versão do app, tipo de aparelho (Android, iOS), idioma | Automático | Coletadas de forma que não possam ser associadas a ninguém. Não são armazenadas com a sua conta, um identificador do aparelho ou o seu endereço IP. |
-| A data em que você usou pela primeira vez os principais recursos: ver, participar ou criar um grupo, sua primeira mensagem de chat, seu primeiro post e comentário, sua primeira compra de moedas | Automático | Registrada com a sua conta. É mantida só a data em que você usou cada recurso pela primeira vez, não o horário nem o que você escreveu. |
+| A data em que você usou pela primeira vez os principais recursos: cadastrar-se, ver, participar ou criar um grupo, sua primeira mensagem de chat, seu primeiro post e comentário, sua primeira compra de moedas | Automático | Registrada com a sua conta. É mantida só a data em que você usou cada recurso pela primeira vez, não o horário nem o que você escreveu. |
+| Origem da instalação: um número de instalação aleatório, de qual anúncio ou link você instalou o app (informações de instalação do Google Play, informações de anúncios da Meta), informações do aparelho (versão do sistema, modelo, idioma, fuso horário) | Automático | Usado para medir o desempenho dos anúncios. O número de instalação é um valor aleatório que o app guarda no seu aparelho; não é um identificador de publicidade. |
 | Registros de uso do Serviço, horário de acesso, endereço IP | Automático | Registrados automaticamente pelo servidor. Usados para investigar erros e evitar abusos. |
 
 A Operadora não coleta números de registro de residente, contatos nem dados de cartão de pagamento. Fora o caso do cartão de visita acima, não coletamos números de telefone. Os pagamentos são processados pelo Google Play e pela App Store; a Operadora não recebe dados do meio de pagamento, só as informações do recibo necessárias para confirmar uma transação.
 
-O Serviço não inclui publicidade que use identificadores de publicidade nem ferramentas de análise de terceiros. As estatísticas de uso são coletadas pela própria Operadora e não são enviadas a nenhuma outra empresa.
+O Serviço não usa identificadores de publicidade (IDFA, ID de publicidade) e não rastreia você ligando sua atividade a apps ou sites de outras empresas. As estatísticas de uso são coletadas pela própria Operadora. No entanto, se for confirmado que você instalou o app a partir de um anúncio da Meta, a Operadora informa à Meta a instalação, os dias em que você abre o app, o cadastro e o primeiro uso dos principais recursos, junto com o número de instalação e as informações do aparelho, para medir o desempenho dos anúncios (seção 5).
 
 ## 2. Por que usamos suas informações
 
@@ -55,6 +56,7 @@ O Serviço não inclui publicidade que use identificadores de publicidade nem fe
 - Para oferecer recursos pagos e tratar reembolsos
 - Para tratar denúncias, agir contra usuários que violem os Termos de Uso e responder a controvérsias
 - Para investigar erros e melhorar o Serviço (usando as estatísticas de uso e as datas do primeiro uso dos principais recursos para ver onde as pessoas deixam de usar o Serviço)
+- Para medir o desempenho dos anúncios (de qual anúncio ou link você instalou o app)
 - Para enviar mensagens publicitárias (só a usuários que concordaram separadamente)
 
 ## 3. Informações que outros usuários podem ver
@@ -83,6 +85,7 @@ As informações pessoais são apagadas sem demora quando você exclui sua conta
 | Registros de reclamações de consumidores ou de tratamento de controvérsias | 3 anos | Lei de Proteção ao Consumidor no Comércio Eletrônico |
 | Registros de acesso | 3 meses | Lei de Proteção do Sigilo das Comunicações (Protection of Communications Secrets Act) |
 | Estatísticas de uso, as datas do primeiro uso dos principais recursos | 13 meses a partir do registro | Melhorar o Serviço. Quando você exclui sua conta, as datas são desvinculadas dela e ficam só como estatísticas que não podem ser associadas a ninguém. |
+| Origem da instalação | 13 meses a partir do registro | Medir o desempenho dos anúncios. Apagada automaticamente após esse período. |
 
 As informações apagadas são eliminadas do banco de dados e do armazenamento do servidor de modo que não possam ser recuperadas.
 
@@ -104,6 +107,7 @@ A Operadora confia o tratamento de informações pessoais às empresas abaixo pa
 | Google LLC | Login com Google, entrega de notificações push no Android (Firebase Cloud Messaging) | Identificador da conta, token de push, título e conteúdo da notificação | Estados Unidos | Até a entrega, ou conforme a política do Google |
 | Apple Inc. | Login com Apple, entrega de notificações push no iOS (APNs) | Identificador da conta, token de push, título e conteúdo da notificação | Estados Unidos | Até a entrega, ou conforme a política da Apple |
 | Cloudflare, Inc. | Envio dos e-mails com o código de verificação de empresa/instituição de ensino | O endereço de e-mail que está sendo verificado, o código de verificação | Estados Unidos | Até o envio, ou conforme a política da Cloudflare |
+| Meta Platforms, Inc. | Medição do desempenho dos anúncios (só se você instalou a partir de um anúncio da Meta) | Número de instalação, informações do aparelho (versão do sistema, modelo, idioma, fuso horário), instalação, dias em que você abre o app, cadastro, primeiro uso dos principais recursos | Estados Unidos | Conforme a política da Meta |
 
 - Quando e como: transferidos por conexões criptografadas (HTTPS) sempre que você usa o Serviço.
 - Se você não quiser que suas informações sejam transferidas para o exterior, pode parar de usar o Serviço e excluir sua conta. Nesse caso, você não poderá usar o Serviço.
@@ -164,3 +168,4 @@ Anunciaremos as alterações no app e nesta página.
 
 - 30 de novembro de 2026: primeira vigência (versão 1)
 - 11 de dezembro de 2026: idade mínima para cadastro alterada para 19 anos ou mais (só adultos) e telefone adicionado (versão 2)
+- 14 de dezembro de 2026: adicionadas a coleta da origem da instalação, a medição de anúncios da Meta e o registro da data de cadastro (versão 3)

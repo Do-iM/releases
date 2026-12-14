@@ -7,8 +7,8 @@ lang: es
 
 DDD (el "Operador") valora la información personal de los usuarios de Nawavara (el "Servicio") y cumple la Ley de Protección de la Información Personal de Corea y las demás leyes aplicables. Esta política explica qué información recopila el Operador y por qué, cómo la usa y cuándo la elimina.
 
-- Fecha de entrada en vigor: 11 de diciembre de 2026
-- Versión: 2
+- Fecha de entrada en vigor: 14 de diciembre de 2026
+- Versión: 3
 
 Esta es una traducción al español del original en coreano. Si hay diferencias entre ambas, prevalece la versión en coreano.
 
@@ -40,12 +40,13 @@ Si eliges "Ocultar mi correo electrónico" al iniciar sesión con Apple, solo re
 | Token de notificaciones push, tipo de dispositivo (Android, iOS) | Opcional (permiso del dispositivo) | Se usa para enviar notificaciones. |
 | Historial de compra y uso de monedas | Al usar funciones de pago | Se usa para gestionar los saldos y tramitar los reembolsos. |
 | Estadísticas de uso: pantallas vistas, pasos del registro, si se permitieron las notificaciones, versión de la app, tipo de dispositivo (Android, iOS), idioma | Automático | Se recopilan de forma que no se puedan asociar a nadie. No se guardan con tu cuenta, con un identificador del dispositivo ni con tu dirección IP. |
-| La fecha en que usaste por primera vez funciones clave: ver un grupo, unirte o crearlo, tu primer mensaje de chat, tu primera publicación y tu primer comentario, tu primera compra de monedas | Automático | Se registra con tu cuenta. Solo se conserva la fecha del primer uso de cada función, no la hora ni lo que escribiste. |
+| La fecha en que usaste por primera vez funciones clave: registrarte, ver un grupo, unirte o crearlo, tu primer mensaje de chat, tu primera publicación y tu primer comentario, tu primera compra de monedas | Automático | Se registra con tu cuenta. Solo se conserva la fecha del primer uso de cada función, no la hora ni lo que escribiste. |
+| Origen de la instalación: un número de instalación aleatorio, desde qué anuncio o enlace instalaste la app (información de instalación de Google Play, información de anuncios de Meta), información del dispositivo (versión del sistema operativo, modelo, idioma, zona horaria) | Automático | Se usa para medir el rendimiento de los anuncios. El número de instalación es un valor aleatorio que la app guarda en tu dispositivo; no es un identificador publicitario. |
 | Registros de uso del Servicio, hora de acceso, dirección IP | Automático | El servidor los registra automáticamente. Se usan para investigar errores y prevenir abusos. |
 
 El Operador no recopila números de identificación nacional (número de registro de residente), contactos ni datos de tarjetas de pago. Salvo en el caso de la tarjeta de presentación indicado arriba, no recopilamos números de teléfono. Los pagos los procesan Google Play y la App Store; el Operador no recibe información del medio de pago, solo la información del recibo necesaria para confirmar una transacción.
 
-El Servicio no incluye publicidad que use identificadores publicitarios ni herramientas de análisis de terceros. Las estadísticas de uso las recopila el propio Operador y no se envían a ninguna otra empresa.
+El Servicio no usa identificadores publicitarios (IDFA, ID de publicidad) y no te rastrea vinculando tu actividad con apps o sitios web de otras empresas. Las estadísticas de uso las recopila el propio Operador. Sin embargo, si se confirma que instalaste la app desde un anuncio de Meta, el Operador informa a Meta de la instalación, los días en que abres la app, el registro y el primer uso de funciones clave, junto con el número de instalación y la información del dispositivo, para medir el rendimiento de los anuncios (apartado 5).
 
 ## 2. Para qué usamos tu información
 
@@ -55,6 +56,7 @@ El Servicio no incluye publicidad que use identificadores publicitarios ni herra
 - Para ofrecer las funciones de pago y tramitar los reembolsos
 - Para tramitar denuncias, actuar contra los usuarios que incumplan los Términos del servicio y atender controversias
 - Para investigar errores y mejorar el Servicio (usando las estadísticas de uso y las fechas del primer uso de funciones clave para ver en qué punto la gente deja de usar el Servicio)
+- Para medir el rendimiento de los anuncios (desde qué anuncio o enlace instalaste la app)
 - Para enviar mensajes publicitarios (solo a los usuarios que lo hayan aceptado por separado)
 
 ## 3. Información que otros usuarios pueden ver
@@ -83,6 +85,7 @@ La información personal se elimina sin demora cuando eliminas tu cuenta. En los
 | Registros de reclamaciones de consumidores o de resolución de controversias | 3 años | Ley de Protección del Consumidor en el Comercio Electrónico |
 | Registros de acceso | 3 meses | Ley de Protección del Secreto de las Comunicaciones |
 | Estadísticas de uso, fechas del primer uso de funciones clave | 13 meses desde su registro | Mejorar el Servicio. Cuando eliminas tu cuenta, las fechas se desvinculan de ella y solo se mantienen como estadísticas que no se pueden asociar a nadie. |
+| Origen de la instalación | 13 meses desde su registro | Medir el rendimiento de los anuncios. Se elimina automáticamente después de este plazo. |
 
 La información eliminada se borra de la base de datos y del almacenamiento del servidor de forma que no se pueda recuperar.
 
@@ -104,6 +107,7 @@ El Operador encarga el tratamiento de la información personal a las siguientes 
 | Google LLC | Inicio de sesión con Google, envío de notificaciones push en Android (Firebase Cloud Messaging) | Identificador de la cuenta, token push, título y contenido de la notificación | Estados Unidos | Hasta la entrega, o según la política de Google |
 | Apple Inc. | Inicio de sesión con Apple, envío de notificaciones push en iOS (APNs) | Identificador de la cuenta, token push, título y contenido de la notificación | Estados Unidos | Hasta la entrega, o según la política de Apple |
 | Cloudflare, Inc. | Envío de los correos con el código de verificación de empresa o universidad | La dirección de correo que se verifica, el código de verificación | Estados Unidos | Hasta el envío, o según la política de Cloudflare |
+| Meta Platforms, Inc. | Medición del rendimiento de los anuncios (solo si instalaste desde un anuncio de Meta) | Número de instalación, información del dispositivo (versión del sistema operativo, modelo, idioma, zona horaria), instalación, días en que abres la app, registro, primer uso de funciones clave | Estados Unidos | Según la política de Meta |
 
 - Cuándo y cómo: se transfieren mediante conexiones cifradas (HTTPS) cada vez que usas el Servicio.
 - Si no quieres que tu información se transfiera al extranjero, puedes dejar de usar el Servicio y eliminar tu cuenta. En ese caso, no podrás usar el Servicio.
@@ -164,3 +168,4 @@ Anunciaremos los cambios en la app y en esta página.
 
 - 30 de noviembre de 2026: primera entrada en vigor (versión 1)
 - 11 de diciembre de 2026: se elevó la edad mínima de registro a 19 años (solo mayores de edad) y se añadió el número de teléfono (versión 2)
+- 14 de diciembre de 2026: se añadió la recopilación del origen de la instalación, la medición de anuncios de Meta y el registro de la fecha de registro (versión 3)
