@@ -1,0 +1,108 @@
+---
+lang: es
+title: Política de privacidad de Endless Return: Wuxia
+---
+
+# Política de privacidad de Endless Return: Wuxia
+
+DDD (el «Operador») valora la información personal de los usuarios de Endless Return: Wuxia (el «Servicio») y cumple la Ley de Protección de Información Personal de la República de Corea y demás leyes aplicables. Esta política explica qué información recoge el Operador y por qué, cómo la usa y cuándo la elimina.
+
+- Fecha de entrada en vigor: 25 de diciembre de 2026
+- Versión: 1
+
+[한국어](/wuxia/ko/privacy) · [English](/wuxia/privacy) · [日本語](/wuxia/ja/privacy) · [繁體中文](/wuxia/zh-Hant/privacy) · **Español** · [Português](/wuxia/pt-BR/privacy) · [Deutsch](/wuxia/de/privacy) · [Français](/wuxia/fr/privacy)
+
+Esta es una traducción del original en coreano. Si hay diferencias, prevalece la versión en coreano.
+
+## 1. Información que recogemos y cómo
+
+El Servicio crea una cuenta de invitado la primera vez que lo abres, sin registro. No te pide nombre, correo electrónico ni número de teléfono. El progreso del juego (personajes, artes marciales, moneda, conquista de sectas, registros del torneo, apodo) se guarda solo en tu dispositivo y no se envía al servidor.
+
+| Dato | Obligatorio | Descripción |
+|---|---|---|
+| Identificador de cuenta (un valor aleatorio) | Obligatorio (automático) | Se crea con la cuenta de invitado. Los registros de compra se vinculan a esta cuenta. |
+| Registros de compra (producto, número de transacción de la tienda, jade entregado, hora de compra, hora de recepción) | Si compras algo | Para aplicar en el juego los productos comprados, evitar que la misma compra se aplique dos veces y responder consultas de reembolso. |
+| Información de conexión del duelo amistoso (número de sala, señal de conexión, dirección IP) | Si juegas un duelo amistoso | Consulta la sección 3 de abajo. El Operador no guarda el contenido del duelo. |
+| Registros de uso del servicio, horas de acceso, dirección IP | Automático | El servidor los guarda automáticamente. Se usan para investigar errores y evitar abusos. |
+
+El Operador no recoge números de identificación nacional, datos de contacto, ubicación ni datos de medios de pago. Los pagos los gestionan Google Play y App Store; el Operador solo recibe la información del recibo necesaria para confirmar la transacción. El Servicio no tiene anuncios.
+
+## 2. Para qué usamos tu información
+
+- Para crear una cuenta de invitado y aplicar en el juego los productos comprados
+- Para confirmar las compras y responder consultas de restauración y reembolso
+- Para conectar dos dispositivos en un duelo amistoso
+- Para investigar errores, evitar abusos y mejorar el Servicio
+
+## 3. Información visible para otros usuarios
+
+- **Duelo amistoso**: si te enfrentas a otro usuario con un número de sala, los dos dispositivos se conectan directamente. Tu dirección IP puede ser visible para el dispositivo del otro jugador, y tu apodo, tu personaje principal con su atuendo y tu nivel aparecen en su pantalla. Si no es posible la conexión directa, se pasa por un servidor de retransmisión de Cloudflare. El Operador y el servidor de retransmisión no guardan el contenido del duelo.
+- **Torneo de Artes Marciales**: los rivales actuales del torneo son una IA creada a partir de los hábitos registrados de personas reales, y tu información no se muestra a otros usuarios.
+
+## 4. Conservación y eliminación
+
+Cuando eliminas tu cuenta en Ajustes > Eliminar cuenta, tu información personal se destruye sin demora. La siguiente información se conserva durante el plazo indicado y después se destruye.
+
+| Información conservada | Plazo | Fundamento |
+|---|---|---|
+| Registros de pago (producto, importe, número de transacción de la tienda, hora del pago) | 6 años desde el 1 de enero del año siguiente al pago | Ley de Protección del Consumidor en el Comercio Electrónico y Ley Marco de Impuestos Nacionales de Corea |
+| Registros de reclamaciones o resolución de conflictos | 3 años | Ley de Protección del Consumidor en el Comercio Electrónico de Corea |
+| Registros de acceso | 3 meses | Ley de Protección del Secreto de las Comunicaciones de Corea |
+
+Tras eliminar la cuenta, los registros de pago se desvinculan de ella y solo se conservan durante el plazo indicado de forma que no te identifican. El progreso del juego guardado en tu dispositivo se borra junto con la app cuando la desinstalas.
+
+La información eliminada se borra de la base de datos del servidor de forma que no se puede recuperar.
+
+## 5. Encargados del tratamiento y transferencia internacional
+
+El Operador encarga el tratamiento de información personal a las siguientes empresas para prestar el Servicio.
+
+| Destinatario | Finalidad | Datos transferidos | País | Conservación |
+|---|---|---|---|---|
+| Supabase, Inc. (infraestructura: Amazon Web Services) | Base de datos, inicio de sesión de invitado, funciones del servidor y señal de conexión del duelo amistoso | Datos de la sección 1 | República de Corea (región de AWS en Seúl). Personal en EE. UU. y Singapur puede acceder para tareas de soporte | Hasta eliminar la cuenta o terminar el contrato |
+| Cloudflare, Inc. | Retransmisión del duelo amistoso (solo cuando no es posible la conexión directa) | Dirección IP, datos intercambiados durante el duelo | País donde está el servidor de Cloudflare más cercano a ti (EE. UU., etc.) | No se guardan (solo durante la retransmisión) |
+
+- Cuándo y cómo: se transfieren por una conexión cifrada (HTTPS; DTLS en los duelos) cada vez que usas el Servicio.
+- Si no quieres que tu información se transfiera al extranjero, puedes no jugar duelos amistosos, o dejar de usar el Servicio y eliminar tu cuenta.
+
+## 6. Cesión a terceros
+
+El Operador no cede información personal salvo en los casos de la sección 5. No obstante, puede facilitarla cuando las autoridades de investigación la soliciten mediante los procedimientos previstos por la ley.
+
+## 7. Tus derechos y cómo ejercerlos
+
+Puedes pedir acceder a tu información personal, corregirla o eliminarla, o detener su tratamiento. En la app puedes hacerlo así:
+
+- **Eliminación (baja)**: en Ajustes > Eliminar cuenta puedes eliminar tu cuenta de invitado y tus registros de compra. Para eliminar todas las apps y cuentas del Operador, usa https://apps.dee3.me/account/.
+- **Acceso, corrección y detención del tratamiento**: envía tu solicitud al contacto de abajo.
+
+El Operador atenderá tu solicitud sin demora (en un plazo de 10 días). Un representante legal o una persona autorizada también puede hacer la solicitud.
+
+## 8. Información de menores
+
+El Servicio se puede usar con una cuenta de invitado sin dar nombre ni datos de contacto, y no pregunta la edad. Si sabemos que se recogió información personal de un menor de 14 años sin el consentimiento de su tutor legal, la eliminamos sin demora.
+
+## 9. Cómo protegemos tu información
+
+- Todas las comunicaciones están cifradas.
+- La base de datos está protegida con reglas de acceso por usuario, de modo que nadie más que tú puede leer ni cambiar tus registros.
+- El Operador no guarda contraseñas de usuarios (solo se usa el inicio de sesión de invitado).
+- Los permisos de administración del servidor se dan al menor número posible de personas, y las claves de administración no se incluyen en la app.
+
+## 10. Responsable de privacidad y contacto
+
+- Responsable de privacidad: Donghyun Kim (director)
+- Correo electrónico: contact@dee3.me
+- Teléfono: 050-5070-5030 (República de Corea)
+- Operador: DDD (502-1 Ho 37, 56 Yongho 1-ro, Gunpo-si, Gyeonggi-do, República de Corea (Dang-dong, Daelim Plaza))
+
+Si necesitas denunciar una vulneración de la privacidad o recibir asesoramiento al respecto, puedes comunicarte con los siguientes organismos coreanos:
+
+- Centro de Denuncias de Vulneración de Información Personal (개인정보침해신고센터): privacy.kisa.or.kr, 118 (en Corea)
+- Comité de Mediación de Disputas sobre Información Personal (개인정보분쟁조정위원회): www.kopico.go.kr, 1833-6972
+- División de Investigación Cibernética de la Fiscalía Suprema (대검찰청 사이버수사과): www.spo.go.kr, 1301 (en Corea)
+- Oficina Cibernética de la Agencia Nacional de Policía de Corea (경찰청 사이버수사국): ecrm.police.go.kr, 182 (en Corea)
+
+## 11. Cambios en esta política
+
+Si esta política cambia, los cambios y su fecha de entrada en vigor se publican en la app y en esta página antes de que se apliquen.

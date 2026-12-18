@@ -1,0 +1,45 @@
+---
+lang: fr
+title: Assistance Endless Return: Wuxia
+---
+
+# Assistance Endless Return: Wuxia
+
+[한국어](/wuxia/ko/support) · [English](/wuxia/support) · [日本語](/wuxia/ja/support) · [繁體中文](/wuxia/zh-Hant/support) · [Español](/wuxia/es/support) · [Português](/wuxia/pt-BR/support) · [Deutsch](/wuxia/de/support) · **Français**
+
+## Nous contacter
+
+- **E-mail :** contact@dee3.me
+- **Téléphone :** 050-5070-5030 (République de Corée)
+
+## Questions fréquentes
+
+**Puis-je continuer sur un autre appareil ?**
+La progression du jeu est enregistrée uniquement sur votre appareil. Si vous supprimez l’app ou changez d’appareil, vous ne pouvez pas continuer.
+
+**J’ai acheté des jades, mais je ne les ai pas reçus.**
+Rouvrez l’app avec une connexion internet. Les achats non reçus sont récupérés à nouveau au démarrage. Si cela ne suffit pas, contactez-nous en indiquant l’heure de l’achat et le numéro de commande du store.
+
+**J’ai réinstallé l’app et mon Fonds de croissance a disparu.**
+Sur un appareil connecté au compte du store (Google Play ou App Store) avec lequel vous avez acheté le Fonds de croissance, ouvrez l’app avec une connexion internet : il s’applique à nouveau. Les 1 000 jades donnés immédiatement à l’achat ne sont pas redonnés.
+
+**Les adversaires du Tournoi de Duels sont-ils de vraies personnes ?**
+Si personne n’est disponible pour un duel, vous pouvez être jumelé à une IA créée à partir des habitudes enregistrées de personnes réelles. Les adversaires IA apparaissent avec le même aspect et le même pseudo que les personnes.
+
+**Mon duel amical ne se connecte pas.**
+Vérifiez que les deux appareils sont connectés à internet et que vous avez saisi le même numéro de salle.
+
+**Je veux un remboursement.**
+Demandez le remboursement au store où vous avez payé (Google Play ou App Store).
+
+**Comment supprimer mon compte ?**
+Touchez Réglages > Supprimer le compte pour supprimer votre compte invité et vos données d’achat. Vous pouvez supprimer toutes les apps et tous les comptes de l’Opérateur dans [Supprimer tout le compte](/account/).
+
+## Règles
+
+- [Conditions d’utilisation](terms)
+- [Politique de confidentialité](privacy)
+
+## Développeur
+
+DDD · contact@dee3.me · 050-5070-5030

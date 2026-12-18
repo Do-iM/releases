@@ -1,0 +1,108 @@
+---
+lang: fr
+title: Politique de confidentialité de Endless Return: Wuxia
+---
+
+# Politique de confidentialité de Endless Return: Wuxia
+
+DDD (l’« Opérateur ») accorde de l’importance aux données personnelles des utilisateurs de Endless Return: Wuxia (le « Service ») et respecte la loi sur la protection des données personnelles de la République de Corée ainsi que les autres lois applicables. Cette politique explique quelles données l’Opérateur collecte et pourquoi, comment il les utilise et quand il les supprime.
+
+- Date d’entrée en vigueur : 25 décembre 2026
+- Version : 1
+
+[한국어](/wuxia/ko/privacy) · [English](/wuxia/privacy) · [日本語](/wuxia/ja/privacy) · [繁體中文](/wuxia/zh-Hant/privacy) · [Español](/wuxia/es/privacy) · [Português](/wuxia/pt-BR/privacy) · [Deutsch](/wuxia/de/privacy) · **Français**
+
+Ceci est une traduction de l’original coréen. En cas de différence, la version coréenne prévaut.
+
+## 1. Données collectées et mode de collecte
+
+Le Service crée un compte invité à la première ouverture, sans inscription. Il ne demande ni votre nom, ni votre adresse e-mail, ni votre numéro de téléphone. La progression du jeu (personnages, arts martiaux, monnaie, conquête des sectes, résultats du tournoi, pseudo) est enregistrée uniquement sur votre appareil et n’est pas envoyée au serveur.
+
+| Donnée | Obligatoire | Description |
+|---|---|---|
+| Identifiant de compte (une valeur aléatoire) | Obligatoire (automatique) | Créé avec le compte invité. Les données d’achat sont rattachées à ce compte. |
+| Données d’achat (produit, numéro de transaction du store, jades attribués, heure d’achat, heure de réception) | Si vous achetez quelque chose | Pour appliquer dans le jeu les produits achetés, éviter qu’un même achat soit appliqué deux fois et répondre aux demandes de remboursement. |
+| Informations de connexion des duels amicaux (numéro de salle, signal de connexion, adresse IP) | Si vous faites un duel amical | Voir la section 3 ci-dessous. L’Opérateur ne conserve pas le contenu des duels. |
+| Journaux d’utilisation, heures d’accès, adresse IP | Automatique | Enregistrés automatiquement par le serveur. Utilisés pour analyser les erreurs et prévenir les abus. |
+
+L’Opérateur ne collecte ni numéro d’identité, ni coordonnées, ni localisation, ni données de moyen de paiement. Les paiements sont traités par Google Play et l’App Store ; l’Opérateur ne reçoit que les informations de reçu nécessaires pour confirmer une transaction. Le Service ne contient aucune publicité.
+
+## 2. Pourquoi nous utilisons vos données
+
+- Pour créer un compte invité et appliquer dans le jeu les produits achetés
+- Pour confirmer les achats et répondre aux demandes de restauration et de remboursement
+- Pour relier deux appareils lors d’un duel amical
+- Pour analyser les erreurs, prévenir les abus et améliorer le Service
+
+## 3. Données visibles par les autres utilisateurs
+
+- **Duel amical** : lorsque vous affrontez un autre utilisateur avec un numéro de salle, les deux appareils se connectent directement. Votre adresse IP peut alors être visible par l’appareil de l’adversaire, et votre pseudo, votre personnage principal avec sa tenue et votre niveau s’affichent sur son écran. Si la connexion directe est impossible, elle passe par un serveur relais de Cloudflare. L’Opérateur et le serveur relais ne conservent pas le contenu des duels.
+- **Tournoi de Duels** : les adversaires actuels du tournoi sont une IA créée à partir des habitudes enregistrées de personnes réelles, et vos données ne sont pas affichées aux autres utilisateurs.
+
+## 4. Conservation et suppression
+
+Lorsque vous supprimez votre compte dans Réglages > Supprimer le compte, vos données personnelles sont détruites sans délai. Les données suivantes sont conservées pendant la durée indiquée, puis détruites.
+
+| Données conservées | Durée | Fondement |
+|---|---|---|
+| Données de paiement (produit, montant, numéro de transaction du store, heure du paiement) | 6 ans à compter du 1er janvier de l’année suivant le paiement | Loi coréenne sur la protection des consommateurs dans le commerce électronique et loi-cadre sur les impôts nationaux |
+| Données de réclamations ou de règlement des litiges | 3 ans | Loi coréenne sur la protection des consommateurs dans le commerce électronique |
+| Journaux d’accès | 3 mois | Loi coréenne sur la protection du secret des communications |
+
+Après la suppression du compte, les données de paiement en sont détachées et ne sont conservées que pendant la durée indiquée, sous une forme qui ne vous identifie pas. La progression du jeu enregistrée sur votre appareil est supprimée avec l’app lorsque vous la désinstallez.
+
+Les données supprimées sont effacées de la base de données du serveur de sorte qu’elles ne peuvent pas être restaurées.
+
+## 5. Sous-traitance et transfert international
+
+L’Opérateur confie le traitement de données personnelles aux sociétés suivantes pour faire fonctionner le Service.
+
+| Destinataire | Finalité | Données transférées | Pays | Conservation |
+|---|---|---|---|---|
+| Supabase, Inc. (infrastructure : Amazon Web Services) | Base de données, connexion invité, fonctions serveur et signal de connexion des duels amicaux | Données de la section 1 | République de Corée (région AWS de Séoul). Du personnel aux États-Unis et à Singapour peut y accéder pour le support | Jusqu’à la suppression du compte ou la fin du contrat |
+| Cloudflare, Inc. | Relais des duels amicaux (uniquement lorsque la connexion directe est impossible) | Adresse IP, données échangées pendant le duel | Pays où se trouve le serveur Cloudflare le plus proche de vous (États-Unis, etc.) | Non conservées (uniquement pendant le relais) |
+
+- Quand et comment : transférées via une connexion chiffrée (HTTPS ; DTLS pour les duels) à chaque utilisation du Service.
+- Si vous ne souhaitez pas que vos données soient transférées à l’étranger, vous pouvez ne pas faire de duels amicaux, ou cesser d’utiliser le Service et supprimer votre compte.
+
+## 6. Communication à des tiers
+
+L’Opérateur ne communique pas de données personnelles en dehors des cas décrits à la section 5. Il peut toutefois les fournir lorsque des autorités d’enquête les demandent selon les procédures prévues par la loi.
+
+## 7. Vos droits et comment les exercer
+
+Vous pouvez demander l’accès, la rectification ou la suppression de vos données personnelles, ou l’arrêt de leur traitement. Dans l’app, vous pouvez procéder ainsi :
+
+- **Suppression (résiliation)** : dans Réglages > Supprimer le compte, vous pouvez supprimer votre compte invité et vos données d’achat. Pour supprimer toutes les apps et tous les comptes de l’Opérateur, utilisez https://apps.dee3.me/account/.
+- **Accès, rectification, arrêt du traitement** : envoyez votre demande au contact ci-dessous.
+
+L’Opérateur traitera votre demande sans délai (sous 10 jours). Un représentant légal ou une personne mandatée peut aussi faire la demande.
+
+## 8. Données des enfants
+
+Le Service peut être utilisé avec un compte invité sans nom ni coordonnées, et ne demande pas l’âge. Si nous apprenons que des données personnelles d’un enfant de moins de 14 ans ont été collectées sans le consentement de son représentant légal, nous les supprimons sans délai.
+
+## 9. Comment nous protégeons vos données
+
+- Toutes les communications sont chiffrées.
+- La base de données est protégée par des règles d’accès par utilisateur, afin que personne d’autre que vous ne puisse lire ou modifier vos données.
+- L’Opérateur ne stocke pas de mots de passe (seule la connexion invité est utilisée).
+- Les droits d’administration du serveur sont donnés au plus petit nombre de personnes possible, et les clés d’administration ne sont pas incluses dans l’app.
+
+## 10. Responsable de la protection des données et contact
+
+- Responsable de la protection des données : Donghyun Kim (dirigeant)
+- E-mail : contact@dee3.me
+- Téléphone : 050-5070-5030 (République de Corée)
+- Opérateur : DDD (502-1 Ho 37, 56 Yongho 1-ro, Gunpo-si, Gyeonggi-do, République de Corée (Dang-dong, Daelim Plaza))
+
+Si vous souhaitez signaler une atteinte à la vie privée ou obtenir des conseils à ce sujet, vous pouvez contacter les organismes coréens suivants :
+
+- Centre de signalement des atteintes aux données personnelles (개인정보침해신고센터) : privacy.kisa.or.kr, 118 (depuis la Corée, sans indicatif)
+- Comité de médiation des litiges relatifs aux données personnelles (개인정보분쟁조정위원회) : www.kopico.go.kr, 1833-6972
+- Division des enquêtes cybernétiques du Parquet suprême (대검찰청 사이버수사과) : www.spo.go.kr, 1301 (depuis la Corée, sans indicatif)
+- Bureau de la cybercriminalité de l’Agence nationale de police coréenne (경찰청 사이버수사국) : ecrm.police.go.kr, 182 (depuis la Corée, sans indicatif)
+
+## 11. Modifications de cette politique
+
+Si cette politique change, les modifications et leur date d’entrée en vigueur sont publiées dans l’app et sur cette page avant leur application.

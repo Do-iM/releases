@@ -1,0 +1,108 @@
+---
+lang: de
+title: Endless Return: Wuxia Datenschutzerklärung
+---
+
+# Endless Return: Wuxia Datenschutzerklärung
+
+DDD (der „Betreiber“) schätzt die personenbezogenen Daten der Nutzer von Endless Return: Wuxia (der „Dienst“) und hält sich an das Gesetz zum Schutz personenbezogener Daten der Republik Korea und andere geltende Gesetze. Diese Erklärung beschreibt, welche Daten der Betreiber erhebt und warum, wie er sie nutzt und wann er sie löscht.
+
+- Gültig ab: 25. Dezember 2026
+- Version: 1
+
+[한국어](/wuxia/ko/privacy) · [English](/wuxia/privacy) · [日本語](/wuxia/ja/privacy) · [繁體中文](/wuxia/zh-Hant/privacy) · [Español](/wuxia/es/privacy) · [Português](/wuxia/pt-BR/privacy) · **Deutsch** · [Français](/wuxia/fr/privacy)
+
+Dies ist eine Übersetzung des koreanischen Originals. Bei Abweichungen gilt die koreanische Fassung.
+
+## 1. Welche Daten wir erheben und wie
+
+Der Dienst legt beim ersten Öffnen ohne Registrierung ein Gastkonto an. Er fragt nicht nach deinem Namen, deiner E-Mail-Adresse oder Telefonnummer. Der Spielfortschritt (Charaktere, Kampfkünste, Währung, Sekten-Eroberung, Turnierdaten, Spitzname) wird nur auf deinem Gerät gespeichert und nicht an den Server gesendet.
+
+| Daten | Erforderlich | Beschreibung |
+|---|---|---|
+| Kontokennung (ein zufälliger Wert) | Erforderlich (automatisch) | Wird mit dem Gastkonto erzeugt. Kaufdaten werden mit diesem Konto verknüpft. |
+| Kaufdaten (Produkt, Transaktionsnummer des Stores, vergebenes Jade, Kaufzeitpunkt, Zeitpunkt des Erhalts) | Wenn du etwas kaufst | Um gekaufte Produkte im Spiel anzuwenden, zu verhindern, dass derselbe Kauf zweimal angewendet wird, und Fragen zur Erstattung zu beantworten. |
+| Verbindungsdaten für Freundschaftsduelle (Raumnummer, Verbindungssignal, IP-Adresse) | Wenn du ein Freundschaftsduell spielst | Siehe Abschnitt 3 unten. Der Betreiber speichert den Inhalt des Duells nicht. |
+| Nutzungsprotokolle, Zugriffszeiten, IP-Adresse | Automatisch | Vom Server automatisch aufgezeichnet. Werden genutzt, um Fehler zu untersuchen und Missbrauch zu verhindern. |
+
+Der Betreiber erhebt keine Ausweisnummern, Kontaktdaten, Standortdaten oder Zahlungsmitteldaten. Zahlungen wickeln Google Play und der App Store ab; der Betreiber erhält nur die Belegdaten, die zur Bestätigung einer Transaktion nötig sind. Der Dienst enthält keine Werbung.
+
+## 2. Wofür wir deine Daten nutzen
+
+- Um ein Gastkonto anzulegen und gekaufte Produkte im Spiel anzuwenden
+- Um Käufe zu bestätigen und Fragen zu Wiederherstellung und Erstattung zu beantworten
+- Um in Freundschaftsduellen zwei Geräte zu verbinden
+- Um Fehler zu untersuchen, Missbrauch zu verhindern und den Dienst zu verbessern
+
+## 3. Für andere Nutzer sichtbare Daten
+
+- **Freundschaftsduell**: Wenn du mit einer Raumnummer gegen einen anderen Nutzer antrittst, verbinden sich die beiden Geräte direkt. Dabei kann deine IP-Adresse für das Gerät des Gegners sichtbar sein, und dein Spitzname, dein Hauptcharakter mit Outfit und dein Level erscheinen auf seinem Bildschirm. Ist keine direkte Verbindung möglich, läuft sie über einen Relay-Server von Cloudflare. Der Betreiber und der Relay-Server speichern den Inhalt des Duells nicht.
+- **Kampfkunstturnier**: Die Gegner im Turnier sind derzeit eine KI, die aus aufgezeichneten Gewohnheiten echter Menschen erstellt wurde; deine Daten werden anderen Nutzern nicht angezeigt.
+
+## 4. Aufbewahrung und Löschung
+
+Wenn du dein Konto unter Einstellungen > Konto löschen löschst, werden deine personenbezogenen Daten unverzüglich vernichtet. Die folgenden Daten werden für den angegebenen Zeitraum aufbewahrt und danach vernichtet.
+
+| Aufbewahrte Daten | Zeitraum | Grundlage |
+|---|---|---|
+| Zahlungsdaten (Produkt, Betrag, Transaktionsnummer des Stores, Zahlungszeitpunkt) | 6 Jahre ab dem 1. Januar des auf die Zahlung folgenden Jahres | Koreanisches Gesetz zum Verbraucherschutz im elektronischen Handel und Rahmengesetz über nationale Steuern |
+| Daten zu Verbraucherbeschwerden oder Streitbeilegung | 3 Jahre | Koreanisches Gesetz zum Verbraucherschutz im elektronischen Handel |
+| Zugriffsprotokolle | 3 Monate | Koreanisches Gesetz zum Schutz des Kommunikationsgeheimnisses |
+
+Nach der Kontolöschung werden die Zahlungsdaten vom Konto getrennt und nur für den oben genannten Zeitraum in einer Form aufbewahrt, die dich nicht erkennen lässt. Der auf deinem Gerät gespeicherte Spielfortschritt wird zusammen mit der App gelöscht, wenn du sie entfernst.
+
+Gelöschte Daten werden so aus der Serverdatenbank entfernt, dass sie nicht wiederhergestellt werden können.
+
+## 5. Auftragsverarbeitung und Übermittlung ins Ausland
+
+Der Betreiber beauftragt die folgenden Unternehmen mit der Verarbeitung personenbezogener Daten, um den Dienst zu betreiben.
+
+| Empfänger | Zweck | Übermittelte Daten | Land | Aufbewahrung |
+|---|---|---|---|---|
+| Supabase, Inc. (Infrastruktur: Amazon Web Services) | Datenbank, Gast-Anmeldung, Serverfunktionen und Verbindungssignal für Freundschaftsduelle | Daten aus Abschnitt 1 | Republik Korea (AWS-Region Seoul). Mitarbeitende in den USA und Singapur können für den Support zugreifen | Bis zur Kontolöschung oder zum Vertragsende |
+| Cloudflare, Inc. | Relay für Freundschaftsduelle (nur wenn keine direkte Verbindung möglich ist) | IP-Adresse, während des Duells ausgetauschte Daten | Das Land, in dem der dir nächste Cloudflare-Server steht (USA usw.) | Keine Speicherung (nur während der Weiterleitung) |
+
+- Wann und wie: bei jeder Nutzung des Dienstes über eine verschlüsselte Verbindung (HTTPS, bei Duellen DTLS).
+- Wenn du nicht möchtest, dass deine Daten ins Ausland übermittelt werden, kannst du auf Freundschaftsduelle verzichten oder den Dienst nicht mehr nutzen und dein Konto löschen.
+
+## 6. Weitergabe an Dritte
+
+Der Betreiber gibt personenbezogene Daten nur in den in Abschnitt 5 genannten Fällen weiter. Er kann sie jedoch herausgeben, wenn Ermittlungsbehörden sie in einem gesetzlich vorgesehenen Verfahren anfordern.
+
+## 7. Deine Rechte und wie du sie ausübst
+
+Du kannst Auskunft, Berichtigung oder Löschung deiner personenbezogenen Daten sowie die Einschränkung der Verarbeitung verlangen. In der App geht das so:
+
+- **Löschung (Kontolöschung)**: Unter Einstellungen > Konto löschen kannst du dein Gastkonto und deine Kaufdaten löschen. Um alle Apps und Konten des Betreibers zu löschen, nutze https://apps.dee3.me/account/.
+- **Auskunft, Berichtigung, Einschränkung der Verarbeitung**: Sende deine Anfrage an den Kontakt unten.
+
+Der Betreiber bearbeitet deine Anfrage unverzüglich (innerhalb von 10 Tagen). Auch ein gesetzlicher Vertreter oder eine bevollmächtigte Person kann die Anfrage stellen.
+
+## 8. Daten von Kindern
+
+Der Dienst kann mit einem Gastkonto ohne Namen oder Kontaktdaten genutzt werden und fragt nicht nach dem Alter. Erfahren wir, dass personenbezogene Daten eines Kindes unter 14 Jahren ohne Einwilligung des gesetzlichen Vertreters erhoben wurden, löschen wir sie unverzüglich.
+
+## 9. Wie wir deine Daten schützen
+
+- Die gesamte Kommunikation ist verschlüsselt.
+- Die Datenbank ist durch Zugriffsregeln pro Nutzer geschützt, sodass niemand außer dir deine Daten lesen oder ändern kann.
+- Der Betreiber speichert keine Passwörter (es gibt nur die Gast-Anmeldung).
+- Serververwaltungsrechte erhalten so wenige Personen wie möglich, und Verwaltungsschlüssel sind nicht in der App enthalten.
+
+## 10. Datenschutzbeauftragter und Kontakt
+
+- Datenschutzbeauftragter: Donghyun Kim (Geschäftsführer)
+- E-Mail: contact@dee3.me
+- Telefon: 050-5070-5030 (Republik Korea)
+- Betreiber: DDD (502-1 Ho 37, 56 Yongho 1-ro, Gunpo-si, Gyeonggi-do, Republik Korea (Dang-dong, Daelim Plaza))
+
+Wenn du eine Verletzung des Datenschutzes melden oder dich dazu beraten lassen möchtest, kannst du dich an die folgenden koreanischen Stellen wenden:
+
+- Meldezentrum für Datenschutzverletzungen (개인정보침해신고센터): privacy.kisa.or.kr, 118 (innerhalb Koreas, ohne Vorwahl)
+- Schlichtungsausschuss für Datenschutzstreitigkeiten (개인정보분쟁조정위원회): www.kopico.go.kr, 1833-6972
+- Abteilung für Cyberermittlungen der Obersten Staatsanwaltschaft (대검찰청 사이버수사과): www.spo.go.kr, 1301 (innerhalb Koreas, ohne Vorwahl)
+- Cyberbüro der Koreanischen Nationalpolizei (경찰청 사이버수사국): ecrm.police.go.kr, 182 (innerhalb Koreas, ohne Vorwahl)
+
+## 11. Änderungen dieser Erklärung
+
+Wenn sich diese Erklärung ändert, werden die Änderungen und ihr Gültigkeitsdatum vor dem Inkrafttreten in der App und auf dieser Seite veröffentlicht.
