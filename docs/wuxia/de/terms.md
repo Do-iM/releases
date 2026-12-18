@@ -1,9 +1,9 @@
 ---
 lang: de
-title: Nutzungsbedingungen von Endless Return: Wuxia
+title: Nutzungsbedingungen von Wulin Road
 ---
 
-# Nutzungsbedingungen von Endless Return: Wuxia
+# Nutzungsbedingungen von Wulin Road
 
 - Inkrafttreten: 25. Dezember 2026
 - Version: 1
@@ -12,11 +12,11 @@ title: Nutzungsbedingungen von Endless Return: Wuxia
 
 ## Artikel 1 (Zweck)
 
-Diese Bedingungen regeln die Rechte, Pflichten und Verantwortlichkeiten von DDD (der „Betreiber“) und den Nutzern bei der Nutzung von Endless Return: Wuxia (der „Dienst“).
+Diese Bedingungen regeln die Rechte, Pflichten und Verantwortlichkeiten von DDD (der „Betreiber“) und den Nutzern bei der Nutzung von Wulin Road (der „Dienst“).
 
 ## Artikel 2 (Begriffe)
 
-1. „Dienst“ bezeichnet Endless Return: Wuxia, eine Wuxia-Action-Spiel-App in Pixelgrafik, sowie die zugehörigen Funktionen.
+1. „Dienst“ bezeichnet Wulin Road, eine Wuxia-Action-Spiel-App in Pixelgrafik, sowie die zugehörigen Funktionen.
 2. „Nutzer“ bezeichnet eine Person, die den Dienst nach diesen Bedingungen nutzt.
 3. „Jade“ bezeichnet die kostenpflichtige Währung im Dienst.
 4. „Produkte“ bezeichnet die per In-App-Kauf im Dienst erworbenen Artikel: Jade-Pakete, Pakete, den Wachstumsfonds, den Monatssold und den Trainingspass.

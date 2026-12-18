@@ -1,9 +1,9 @@
 ---
 lang: de
-title: Endless Return: Wuxia Support
+title: Wulin Road Support
 ---
 
-# Endless Return: Wuxia Support
+# Wulin Road Support
 
 [한국어](/wuxia/ko/support) · [English](/wuxia/support) · [日本語](/wuxia/ja/support) · [繁體中文](/wuxia/zh-Hant/support) · [Español](/wuxia/es/support) · [Português](/wuxia/pt-BR/support) · **Deutsch** · [Français](/wuxia/fr/support)
 

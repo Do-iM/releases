@@ -1,9 +1,9 @@
 ---
 lang: es
-title: Términos del servicio de Endless Return: Wuxia
+title: Términos del servicio de Wulin Road
 ---
 
-# Términos del servicio de Endless Return: Wuxia
+# Términos del servicio de Wulin Road
 
 - Fecha de entrada en vigor: 25 de diciembre de 2026
 - Versión: 1
@@ -12,11 +12,11 @@ title: Términos del servicio de Endless Return: Wuxia
 
 ## Artículo 1 (Objeto)
 
-Estos Términos establecen los derechos, obligaciones y responsabilidades de DDD (el "Operador") y de los usuarios al usar Endless Return: Wuxia (el "Servicio").
+Estos Términos establecen los derechos, obligaciones y responsabilidades de DDD (el "Operador") y de los usuarios al usar Wulin Road (el "Servicio").
 
 ## Artículo 2 (Definiciones)
 
-1. "Servicio" significa Endless Return: Wuxia, una app de juego de acción wuxia con gráficos pixelados, y sus funciones relacionadas.
+1. "Servicio" significa Wulin Road, una app de juego de acción wuxia con gráficos pixelados, y sus funciones relacionadas.
 2. "Usuario" significa la persona que usa el Servicio conforme a estos Términos.
 3. "Jade" significa la moneda de pago usada dentro del Servicio.
 4. "Productos" significa lo que se compra con compras integradas en el Servicio: paquetes de jade, packs, el Fondo de crecimiento, el Estipendio mensual y el Pase de entrenamiento.

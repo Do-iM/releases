@@ -1,11 +1,11 @@
 ---
 lang: de
-title: Endless Return: Wuxia Datenschutzerklärung
+title: Wulin Road Datenschutzerklärung
 ---
 
-# Endless Return: Wuxia Datenschutzerklärung
+# Wulin Road Datenschutzerklärung
 
-DDD (der „Betreiber“) schätzt die personenbezogenen Daten der Nutzer von Endless Return: Wuxia (der „Dienst“) und hält sich an das Gesetz zum Schutz personenbezogener Daten der Republik Korea und andere geltende Gesetze. Diese Erklärung beschreibt, welche Daten der Betreiber erhebt und warum, wie er sie nutzt und wann er sie löscht.
+DDD (der „Betreiber“) schätzt die personenbezogenen Daten der Nutzer von Wulin Road (der „Dienst“) und hält sich an das Gesetz zum Schutz personenbezogener Daten der Republik Korea und andere geltende Gesetze. Diese Erklärung beschreibt, welche Daten der Betreiber erhebt und warum, wie er sie nutzt und wann er sie löscht.
 
 - Gültig ab: 25. Dezember 2026
 - Version: 1

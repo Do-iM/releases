@@ -1,11 +1,11 @@
 ---
 lang: pt-BR
-title: Política de privacidade do Endless Return: Wuxia
+title: Política de privacidade do Wulin Road
 ---
 
-# Política de privacidade do Endless Return: Wuxia
+# Política de privacidade do Wulin Road
 
-A DDD (o "Operador") valoriza as informações pessoais dos usuários do Endless Return: Wuxia (o "Serviço") e cumpre a Lei de Proteção de Informações Pessoais da República da Coreia e as demais leis aplicáveis. Esta política explica quais informações o Operador coleta e por quê, como as usa e quando as exclui.
+A DDD (o "Operador") valoriza as informações pessoais dos usuários do Wulin Road (o "Serviço") e cumpre a Lei de Proteção de Informações Pessoais da República da Coreia e as demais leis aplicáveis. Esta política explica quais informações o Operador coleta e por quê, como as usa e quando as exclui.
 
 - Data de vigência: 25 de dezembro de 2026
 - Versão: 1
