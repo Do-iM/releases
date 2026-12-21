@@ -1,9 +1,9 @@
 ---
 lang: en
-title: Wulin Road Terms of Service
+title: Peerless Wulin Road Terms of Service
 ---
 
-# Wulin Road Terms of Service
+# Peerless Wulin Road Terms of Service
 
 - Effective date: December 25, 2026
 - Version: 1
@@ -12,11 +12,11 @@ title: Wulin Road Terms of Service
 
 ## Article 1 (Purpose)
 
-These Terms set out the rights, obligations and responsibilities of DDD (the "Operator") and users when using Wulin Road (the "Service").
+These Terms set out the rights, obligations and responsibilities of DDD (the "Operator") and users when using Peerless Wulin Road (the "Service").
 
 ## Article 2 (Definitions)
 
-1. "Service" means Wulin Road, a pixel-art wuxia action game app, and its related features.
+1. "Service" means Peerless Wulin Road, a pixel-art wuxia action game app, and its related features.
 2. "User" means a person who uses the Service under these Terms.
 3. "Jade" means the paid currency used in the Service.
 4. "Products" means the items bought with in-app purchases in the Service: jade bundles, packs, the Growth Fund, the Monthly Stipend and the Training Pass.

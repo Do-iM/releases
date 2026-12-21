@@ -1,9 +1,9 @@
 ---
 lang: fr
-title: Conditions d’utilisation de Wulin Road
+title: Conditions d’utilisation de Peerless Wulin Road
 ---
 
-# Conditions d’utilisation de Wulin Road
+# Conditions d’utilisation de Peerless Wulin Road
 
 - Date d'entrée en vigueur : 25 décembre 2026
 - Version : 1
@@ -12,11 +12,11 @@ title: Conditions d’utilisation de Wulin Road
 
 ## Article 1 (Objet)
 
-Les présentes Conditions définissent les droits, obligations et responsabilités de DDD (l’« Opérateur ») et des utilisateurs lors de l’utilisation de Wulin Road (le « Service »).
+Les présentes Conditions définissent les droits, obligations et responsabilités de DDD (l’« Opérateur ») et des utilisateurs lors de l’utilisation de Peerless Wulin Road (le « Service »).
 
 ## Article 2 (Définitions)
 
-1. « Service » désigne Wulin Road, une application de jeu d’action wuxia en pixel art, ainsi que ses fonctions associées.
+1. « Service » désigne Peerless Wulin Road, une application de jeu d’action wuxia en pixel art, ainsi que ses fonctions associées.
 2. « Utilisateur » désigne la personne qui utilise le Service selon les présentes Conditions.
 3. « Jade » désigne la monnaie payante utilisée dans le Service.
 4. « Produits » désigne les articles achetés par achat intégré dans le Service : lots de jades, packs, le Fonds de croissance, la Solde mensuelle et le Passe d’entraînement.

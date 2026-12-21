@@ -1,9 +1,9 @@
 ---
 lang: ja
-title: 武林行 サポート
+title: 天下第一武林行 サポート
 ---
 
-# 武林行 サポート
+# 天下第一武林行 サポート
 
 [한국어](/wuxia/ko/support) · [English](/wuxia/support) · **日本語** · [繁體中文](/wuxia/zh-Hant/support) · [Español](/wuxia/es/support) · [Português](/wuxia/pt-BR/support) · [Deutsch](/wuxia/de/support) · [Français](/wuxia/fr/support)
 
