@@ -16,32 +16,38 @@ Esta es una traducción del original en coreano. Si hay diferencias, prevalece l
 
 ## 1. Información que recogemos y cómo
 
-El Servicio crea una cuenta de invitado la primera vez que lo abres, sin registro. No te pide nombre, correo electrónico ni número de teléfono. El progreso del juego (personajes, artes marciales, moneda, conquista de sectas, registros del torneo, apodo) se guarda solo en tu dispositivo y no se envía al servidor.
+El Servicio crea una cuenta de invitado la primera vez que lo abres, sin registro. No te pide nombre, correo electrónico ni número de teléfono. Para los invitados, el progreso del juego (personajes, artes marciales, moneda, conquista de sectas, registros del torneo, apodo) se guarda solo en tu dispositivo. Si vinculas una cuenta de Google o Apple en Ajustes, el progreso también se guarda en el servidor para que puedas seguir en otro dispositivo.
 
 | Dato | Obligatorio | Descripción |
 |---|---|---|
 | Identificador de cuenta (un valor aleatorio) | Obligatorio (automático) | Se crea con la cuenta de invitado. Los registros de compra se vinculan a esta cuenta. |
 | Registros de compra (producto, número de transacción de la tienda, jade entregado, hora de compra, hora de recepción) | Si compras algo | Para aplicar en el juego los productos comprados, evitar que la misma compra se aplique dos veces y responder consultas de reembolso. |
 | Información de conexión del duelo amistoso (número de sala, señal de conexión, dirección IP) | Si juegas un duelo amistoso | Consulta la sección 3 de abajo. El Operador no guarda el contenido del duelo. |
+| Información de la cuenta vinculada (identificador de cuenta, correo electrónico, nombre y dirección de la foto de perfil que facilita Google o Apple) | Si vinculas una cuenta | Para iniciar sesión con la cuenta vinculada. El correo, el nombre y la dirección de la foto solo se reciben cuando Google o Apple los facilita. |
+| Progreso del juego | Si vinculas una cuenta | Se guarda en el servidor para que puedas seguir en otro dispositivo. |
+| Chat (mensajes enviados, apodo, secta de tu personaje principal, idioma, hora de envío, registros de denuncias) | Si usas el chat | Para mostrar los mensajes en la sala, bloquear insultos y publicidad, y gestionar las denuncias. |
 | Registros de uso del servicio, horas de acceso, dirección IP | Automático | El servidor los guarda automáticamente. Se usan para investigar errores y evitar abusos. |
 
-El Operador no recoge números de identificación nacional, datos de contacto, ubicación ni datos de medios de pago. Los pagos los gestionan Google Play y App Store; el Operador solo recibe la información del recibo necesaria para confirmar la transacción. El Servicio no tiene anuncios.
+El Operador no recoge números de identificación nacional, números de teléfono, ubicación ni datos de medios de pago. Los pagos los gestionan Google Play y App Store; el Operador solo recibe la información del recibo necesaria para confirmar la transacción. El Servicio no tiene anuncios.
 
 ## 2. Para qué usamos tu información
 
 - Para crear una cuenta de invitado y aplicar en el juego los productos comprados
 - Para confirmar las compras y responder consultas de restauración y reembolso
 - Para conectar dos dispositivos en un duelo amistoso
+- Para iniciar sesión con una cuenta vinculada y que puedas seguir tu progreso en otro dispositivo
+- Para mostrar los mensajes del chat, bloquear insultos y publicidad, y gestionar las denuncias
 - Para investigar errores, evitar abusos y mejorar el Servicio
 
 ## 3. Información visible para otros usuarios
 
 - **Duelo amistoso**: si te enfrentas a otro usuario con un número de sala, los dos dispositivos se conectan directamente. Tu dirección IP puede ser visible para el dispositivo del otro jugador, y tu apodo, tu personaje principal con su atuendo y tu nivel aparecen en su pantalla. Si no es posible la conexión directa, se pasa por un servidor de retransmisión de Cloudflare. El Operador y el servidor de retransmisión no guardan el contenido del duelo.
 - **Torneo de Artes Marciales**: los rivales actuales del torneo son una IA creada a partir de los hábitos registrados de personas reales, y tu información no se muestra a otros usuarios.
+- **Chat**: los mensajes que envías, tu apodo, la secta de tu personaje principal y la hora de envío son visibles para todos los usuarios de la sala del mismo idioma. No escribas en el chat información personal como números de teléfono. Los mensajes denunciados por varios usuarios se ocultan.
 
 ## 4. Conservación y eliminación
 
-Cuando eliminas tu cuenta en Ajustes > Eliminar cuenta, tu información personal se destruye sin demora. La siguiente información se conserva durante el plazo indicado y después se destruye.
+Cuando eliminas tu cuenta en Ajustes > Eliminar cuenta, tu información personal se destruye sin demora. También se borran el progreso del juego guardado en el servidor y tus mensajes del chat. La siguiente información se conserva durante el plazo indicado y después se destruye.
 
 | Información conservada | Plazo | Fundamento |
 |---|---|---|
@@ -59,7 +65,7 @@ El Operador encarga el tratamiento de información personal a las siguientes emp
 
 | Destinatario | Finalidad | Datos transferidos | País | Conservación |
 |---|---|---|---|---|
-| Supabase, Inc. (infraestructura: Amazon Web Services) | Base de datos, inicio de sesión de invitado, funciones del servidor y señal de conexión del duelo amistoso | Datos de la sección 1 | República de Corea (región de AWS en Seúl). Personal en EE. UU. y Singapur puede acceder para tareas de soporte | Hasta eliminar la cuenta o terminar el contrato |
+| Supabase, Inc. (infraestructura: Amazon Web Services) | Base de datos, inicio de sesión, funciones del servidor, chat y señal de conexión del duelo amistoso | Datos de la sección 1 | República de Corea (región de AWS en Seúl). Personal en EE. UU. y Singapur puede acceder para tareas de soporte | Hasta eliminar la cuenta o terminar el contrato |
 | Cloudflare, Inc. | Retransmisión del duelo amistoso (solo cuando no es posible la conexión directa) | Dirección IP, datos intercambiados durante el duelo | País donde está el servidor de Cloudflare más cercano a ti (EE. UU., etc.) | No se guardan (solo durante la retransmisión) |
 
 - Cuándo y cómo: se transfieren por una conexión cifrada (HTTPS; DTLS en los duelos) cada vez que usas el Servicio.
@@ -73,7 +79,7 @@ El Operador no cede información personal salvo en los casos de la sección 5. N
 
 Puedes pedir acceder a tu información personal, corregirla o eliminarla, o detener su tratamiento. En la app puedes hacerlo así:
 
-- **Eliminación (baja)**: en Ajustes > Eliminar cuenta puedes eliminar tu cuenta de invitado y tus registros de compra. Para eliminar todas las apps y cuentas del Operador, usa https://apps.dee3.me/account/.
+- **Eliminación (baja)**: en Ajustes > Eliminar cuenta puedes eliminar tus registros de compra, el progreso del juego guardado en el servidor y tus mensajes del chat. Si usas una cuenta de invitado, también se elimina la cuenta. Para eliminar todas las apps y cuentas del Operador, usa https://apps.dee3.me/account/.
 - **Acceso, corrección y detención del tratamiento**: envía tu solicitud al contacto de abajo.
 
 El Operador atenderá tu solicitud sin demora (en un plazo de 10 días). Un representante legal o una persona autorizada también puede hacer la solicitud.
@@ -85,8 +91,8 @@ El Servicio se puede usar con una cuenta de invitado sin dar nombre ni datos de 
 ## 9. Cómo protegemos tu información
 
 - Todas las comunicaciones están cifradas.
-- La base de datos está protegida con reglas de acceso por usuario, de modo que nadie más que tú puede leer ni cambiar tus registros.
-- El Operador no guarda contraseñas de usuarios (solo se usa el inicio de sesión de invitado).
+- La base de datos está protegida con reglas de acceso por usuario, de modo que nadie más que tú puede leer ni cambiar tus registros. Los mensajes del chat son visibles para otros usuarios, como se indica en la sección 3.
+- El Operador no guarda contraseñas de usuarios (solo se usa el inicio de sesión de invitado, de Google y de Apple).
 - Los permisos de administración del servidor se dan al menor número posible de personas, y las claves de administración no se incluyen en la app.
 
 ## 10. Responsable de privacidad y contacto

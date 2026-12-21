@@ -30,15 +30,17 @@ Diese Bedingungen regeln die Rechte, Pflichten und Verantwortlichkeiten von DDD 
 ## Artikel 4 (Konto und Spielfortschritt)
 
 1. Beim ersten Öffnen des Dienstes wird ohne Registrierung ein Gastkonto erstellt.
-2. Der Spielfortschritt (Charaktere, Kampfkünste, Währung, Eroberungsdaten) wird nur auf dem Gerät des Nutzers gespeichert. Wenn du die App entfernst oder das Gerät wechselst, lässt sich der Fortschritt nicht wiederherstellen.
+2. Der Spielfortschritt eines Gastkontos (Charaktere, Kampfkünste, Währung, Eroberungsdaten) wird nur auf dem Gerät des Nutzers gespeichert. Wenn du die App entfernst oder das Gerät wechselst, lässt sich der Fortschritt nicht wiederherstellen.
+3. Wenn du in den Einstellungen ein Google- oder Apple-Konto verknüpfst, wird der Spielfortschritt auch auf dem Server gespeichert. Auf einem anderen Gerät kannst du weiterspielen, indem du dasselbe Konto verknüpfst.
 
 ## Artikel 5 (Der Dienst)
 
-1. Der Dienst bietet Sekten-Eroberung, Charakter- und Kampfkunst-Ziehungen, Training, das Kampfkunstturnier, Freundschaftsduelle und mehr. Für Käufe und Freundschaftsduelle ist eine Internetverbindung erforderlich.
+1. Der Dienst bietet Sekten-Eroberung, Charakter- und Kampfkunst-Ziehungen, Training, das Kampfkunstturnier, Freundschaftsduelle, Chat und mehr. Für Käufe, Freundschaftsduelle und den Chat ist eine Internetverbindung erforderlich.
 2. **Gegner im Kampfkunstturnier**: Wenn du im Turnier einen Gegner suchst und niemand zum Duell bereitsteht, kann dir eine KI zugeteilt werden, die aus aufgezeichneten Gewohnheiten echter Menschen erstellt wurde. KI-Gegner erscheinen mit demselben Aussehen und Spitznamen wie Menschen, und Punkte werden genauso vergeben wie bei Duellen gegen Menschen.
 3. **Freundschaftsduell**: Du duellierst dich in Echtzeit mit einem anderen Nutzer, der die Raumnummer kennt. Die beiden Geräte verbinden sich direkt; Einzelheiten regelt die Datenschutzerklärung.
-4. Der Betreiber kann Teile des Dienstes wie Sekten, Charaktere, Kampfkünste, Chancen und Turnierregeln ändern oder einstellen und kündigt Änderungen mit großer Auswirkung auf die Nutzer vorab an.
-5. Der Dienst kann wegen Wartung, Störungen oder Netzproblemen vorübergehend ausfallen.
+4. **Chat**: Nutzer derselben Sprache tauschen Nachrichten aus. Nachrichten mit Beleidigungen, Werbung oder Internetadressen können nicht gesendet werden. Nutzer können eine Nachricht melden oder ihren Verfasser blockieren. Nachrichten, die mehrere Nutzer gemeldet haben, werden ausgeblendet, und der Verfasser kann eine Zeit lang vom Chat ausgeschlossen werden.
+5. Der Betreiber kann Teile des Dienstes wie Sekten, Charaktere, Kampfkünste, Chancen und Turnierregeln ändern oder einstellen und kündigt Änderungen mit großer Auswirkung auf die Nutzer vorab an.
+6. Der Dienst kann wegen Wartung, Störungen oder Netzproblemen vorübergehend ausfallen.
 
 ## Artikel 6 (Ziehungen und Chancen)
 
@@ -51,9 +53,10 @@ Nutzer dürfen nicht:
 
 1. Schwachstellen ausnutzen, die App verändern oder automatisierte Mittel einsetzen, um Währung, Produkte oder Turnierpunkte zu erhalten
 2. in Freundschaftsduellen Gegner belästigen oder den normalen Betrieb des Dienstes stören
-3. Konten, Währung oder Produkte an andere verkaufen oder übertragen
+3. im Chat Beleidigungen, Diskriminierung, sexuelle Inhalte, Drohungen, Werbung, Betrug oder persönliche Daten anderer veröffentlichen oder andere Nutzer belästigen
+4. Konten, Währung oder Produkte an andere verkaufen oder übertragen
 
-Der Betreiber kann Nutzer, die gegen diese Regeln verstoßen, einschränken und unrechtmäßig erlangte Währung oder Produkte zurücknehmen.
+Der Betreiber duldet keine anstößigen Inhalte und keine Belästigung anderer Nutzer. Der Betreiber kann solche Inhalte ausblenden oder löschen, Nutzern, die gegen diese Regeln verstoßen, die Nutzung des Chats und des Dienstes einschränken und unrechtmäßig erlangte Währung oder Produkte zurücknehmen.
 
 ## Artikel 8 (Produkte und Zahlung)
 
@@ -69,7 +72,7 @@ Der Betreiber kann Nutzer, die gegen diese Regeln verstoßen, einschränken und 
 
 ## Artikel 9 (Kontolöschung)
 
-1. Nutzer können ihr Konto jederzeit unter Einstellungen > Konto löschen löschen. Das Gastkonto und die Kaufdaten auf dem Server werden gelöscht.
+1. Nutzer können ihr Konto jederzeit unter Einstellungen > Konto löschen löschen. Die Kaufdaten, der Spielfortschritt und die Chatnachrichten auf dem Server werden gelöscht. Bei einem Gastkonto wird auch das Konto gelöscht.
 2. Auch nach der Kontolöschung bleibt der auf dem Gerät gespeicherte Spielfortschritt erhalten und wird zusammen mit der App gelöscht, wenn du sie entfernst. Hast du erstattungsfähige Produkte, verlange die Erstattung vor dem Löschen. Einzelheiten zu Löschung und Aufbewahrung regelt die Datenschutzerklärung.
 
 ## Artikel 10 (Haftungsbeschränkung)

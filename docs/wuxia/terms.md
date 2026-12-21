@@ -30,15 +30,17 @@ These Terms set out the rights, obligations and responsibilities of DDD (the "Op
 ## Article 4 (Accounts and game progress)
 
 1. A guest account is created without sign-up when you first open the Service.
-2. Game progress (characters, martial arts, currency, conquest records) is stored only on the User's device. If you remove the app or change devices, your progress cannot be recovered.
+2. The game progress of a guest account (characters, martial arts, currency, conquest records) is stored only on the User's device. If you remove the app or change devices, your progress cannot be recovered.
+3. If you link a Google or Apple account in Settings, game progress is also stored on the server. You can continue on another device by linking the same account.
 
 ## Article 5 (The Service)
 
-1. The Service provides sect conquest, character and martial arts draws, training, the Martial Arts Tournament, friendly duels and more. Purchases and friendly duels require an internet connection.
+1. The Service provides sect conquest, character and martial arts draws, training, the Martial Arts Tournament, friendly duels, chat and more. Purchases, friendly duels and chat require an internet connection.
 2. **Opponents in the Martial Arts Tournament**: When you look for an opponent in the tournament and no one is available to duel, you may be paired with an AI built from recorded habits of real people. AI opponents appear with the same look and nickname as people, and scores are given exactly as in duels with people.
 3. **Friendly duel**: You duel in real time with another User who knows the room number. The two devices connect directly; details follow the Privacy Policy.
-4. The Operator may change or end parts of the Service, such as sects, characters, martial arts, chances and tournament rules, and announces changes that greatly affect Users in advance.
-5. The Service may pause temporarily for maintenance, outages or network problems.
+4. **Chat**: Users of the same language exchange messages. Messages containing abusive language, ads or web addresses cannot be sent. Users can report a message or block its author. Messages reported by several Users are hidden, and the author may be blocked from chat for a while.
+5. The Operator may change or end parts of the Service, such as sects, characters, martial arts, chances and tournament rules, and announces changes that greatly affect Users in advance.
+6. The Service may pause temporarily for maintenance, outages or network problems.
 
 ## Article 6 (Draws and chances)
 
@@ -51,9 +53,10 @@ Users must not:
 
 1. Exploit vulnerabilities, modify the app or use automated means to obtain currency, Products or tournament scores
 2. Harass opponents in friendly duels or interfere with the normal operation of the Service
-3. Sell or transfer accounts, currency or Products to others
+3. Post insults, discrimination, sexual content, threats, ads, scams or other people's personal information in chat, or harass other Users
+4. Sell or transfer accounts, currency or Products to others
 
-The Operator may restrict a User who breaks these rules and take back currency or Products obtained improperly.
+The Operator does not tolerate objectionable content or abusive Users. The Operator may hide or delete such content, restrict the chat and Service use of a User who breaks these rules, and take back currency or Products obtained improperly.
 
 ## Article 8 (Products and payment)
 
@@ -69,7 +72,7 @@ The Operator may restrict a User who breaks these rules and take back currency o
 
 ## Article 9 (Account deletion)
 
-1. Users may delete their account at any time in Settings > Delete account. Your guest account and the purchase records on the server are deleted.
+1. Users may delete their account at any time in Settings > Delete account. The purchase records, game progress and chat messages on the server are deleted. If you use a guest account, the account is deleted too.
 2. Even after account deletion, game progress stored on the device remains and is deleted along with the app when you remove it. If you have Products eligible for a refund, request it before deleting. Details of deletion and retention follow the Privacy Policy.
 
 ## Article 10 (Limitation of liability)

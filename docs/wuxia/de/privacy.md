@@ -16,32 +16,38 @@ Dies ist eine Übersetzung des koreanischen Originals. Bei Abweichungen gilt die
 
 ## 1. Welche Daten wir erheben und wie
 
-Der Dienst legt beim ersten Öffnen ohne Registrierung ein Gastkonto an. Er fragt nicht nach deinem Namen, deiner E-Mail-Adresse oder Telefonnummer. Der Spielfortschritt (Charaktere, Kampfkünste, Währung, Sekten-Eroberung, Turnierdaten, Spitzname) wird nur auf deinem Gerät gespeichert und nicht an den Server gesendet.
+Der Dienst legt beim ersten Öffnen ohne Registrierung ein Gastkonto an. Er fragt nicht nach deinem Namen, deiner E-Mail-Adresse oder Telefonnummer. Bei Gästen wird der Spielfortschritt (Charaktere, Kampfkünste, Währung, Sekten-Eroberung, Turnierdaten, Spitzname) nur auf deinem Gerät gespeichert. Wenn du in den Einstellungen ein Google- oder Apple-Konto verknüpfst, wird der Spielfortschritt auch auf dem Server gespeichert, damit du auf einem anderen Gerät weiterspielen kannst.
 
 | Daten | Erforderlich | Beschreibung |
 |---|---|---|
 | Kontokennung (ein zufälliger Wert) | Erforderlich (automatisch) | Wird mit dem Gastkonto erzeugt. Kaufdaten werden mit diesem Konto verknüpft. |
 | Kaufdaten (Produkt, Transaktionsnummer des Stores, vergebenes Jade, Kaufzeitpunkt, Zeitpunkt des Erhalts) | Wenn du etwas kaufst | Um gekaufte Produkte im Spiel anzuwenden, zu verhindern, dass derselbe Kauf zweimal angewendet wird, und Fragen zur Erstattung zu beantworten. |
 | Verbindungsdaten für Freundschaftsduelle (Raumnummer, Verbindungssignal, IP-Adresse) | Wenn du ein Freundschaftsduell spielst | Siehe Abschnitt 3 unten. Der Betreiber speichert den Inhalt des Duells nicht. |
+| Daten des verknüpften Kontos (Kontokennung, E-Mail-Adresse, Name und Adresse des Profilbilds, die Google oder Apple bereitstellt) | Wenn du ein Konto verknüpfst | Um dich mit dem verknüpften Konto anzumelden. E-Mail-Adresse, Name und Bildadresse erhalten wir nur, wenn Google oder Apple sie bereitstellt. |
+| Spielfortschritt | Wenn du ein Konto verknüpfst | Wird auf dem Server gespeichert, damit du auf einem anderen Gerät weiterspielen kannst. |
+| Chat (gesendete Nachrichten, Spitzname, Sekte deines Hauptcharakters, Sprache, Sendezeitpunkt, Meldungen) | Wenn du den Chat nutzt | Um Nachrichten im Chatraum anzuzeigen, Beleidigungen und Werbung zu blockieren und Meldungen zu bearbeiten. |
 | Nutzungsprotokolle, Zugriffszeiten, IP-Adresse | Automatisch | Vom Server automatisch aufgezeichnet. Werden genutzt, um Fehler zu untersuchen und Missbrauch zu verhindern. |
 
-Der Betreiber erhebt keine Ausweisnummern, Kontaktdaten, Standortdaten oder Zahlungsmitteldaten. Zahlungen wickeln Google Play und der App Store ab; der Betreiber erhält nur die Belegdaten, die zur Bestätigung einer Transaktion nötig sind. Der Dienst enthält keine Werbung.
+Der Betreiber erhebt keine Ausweisnummern, Telefonnummern, Standortdaten oder Zahlungsmitteldaten. Zahlungen wickeln Google Play und der App Store ab; der Betreiber erhält nur die Belegdaten, die zur Bestätigung einer Transaktion nötig sind. Der Dienst enthält keine Werbung.
 
 ## 2. Wofür wir deine Daten nutzen
 
 - Um ein Gastkonto anzulegen und gekaufte Produkte im Spiel anzuwenden
 - Um Käufe zu bestätigen und Fragen zu Wiederherstellung und Erstattung zu beantworten
 - Um in Freundschaftsduellen zwei Geräte zu verbinden
+- Um dich mit einem verknüpften Konto anzumelden und deinen Fortschritt auf einem anderen Gerät fortzusetzen
+- Um Chatnachrichten anzuzeigen, Beleidigungen und Werbung zu blockieren und Meldungen zu bearbeiten
 - Um Fehler zu untersuchen, Missbrauch zu verhindern und den Dienst zu verbessern
 
 ## 3. Für andere Nutzer sichtbare Daten
 
 - **Freundschaftsduell**: Wenn du mit einer Raumnummer gegen einen anderen Nutzer antrittst, verbinden sich die beiden Geräte direkt. Dabei kann deine IP-Adresse für das Gerät des Gegners sichtbar sein, und dein Spitzname, dein Hauptcharakter mit Outfit und dein Level erscheinen auf seinem Bildschirm. Ist keine direkte Verbindung möglich, läuft sie über einen Relay-Server von Cloudflare. Der Betreiber und der Relay-Server speichern den Inhalt des Duells nicht.
 - **Kampfkunstturnier**: Die Gegner im Turnier sind derzeit eine KI, die aus aufgezeichneten Gewohnheiten echter Menschen erstellt wurde; deine Daten werden anderen Nutzern nicht angezeigt.
+- **Chat**: Deine gesendeten Nachrichten, dein Spitzname, die Sekte deines Hauptcharakters und der Sendezeitpunkt sind für alle Nutzer im Chatraum derselben Sprache sichtbar. Schreibe keine persönlichen Daten wie Telefonnummern in den Chat. Nachrichten, die mehrere Nutzer gemeldet haben, werden ausgeblendet.
 
 ## 4. Aufbewahrung und Löschung
 
-Wenn du dein Konto unter Einstellungen > Konto löschen löschst, werden deine personenbezogenen Daten unverzüglich vernichtet. Die folgenden Daten werden für den angegebenen Zeitraum aufbewahrt und danach vernichtet.
+Wenn du dein Konto unter Einstellungen > Konto löschen löschst, werden deine personenbezogenen Daten unverzüglich vernichtet. Auch der auf dem Server gespeicherte Spielfortschritt und deine Chatnachrichten werden gelöscht. Die folgenden Daten werden für den angegebenen Zeitraum aufbewahrt und danach vernichtet.
 
 | Aufbewahrte Daten | Zeitraum | Grundlage |
 |---|---|---|
@@ -59,7 +65,7 @@ Der Betreiber beauftragt die folgenden Unternehmen mit der Verarbeitung personen
 
 | Empfänger | Zweck | Übermittelte Daten | Land | Aufbewahrung |
 |---|---|---|---|---|
-| Supabase, Inc. (Infrastruktur: Amazon Web Services) | Datenbank, Gast-Anmeldung, Serverfunktionen und Verbindungssignal für Freundschaftsduelle | Daten aus Abschnitt 1 | Republik Korea (AWS-Region Seoul). Mitarbeitende in den USA und Singapur können für den Support zugreifen | Bis zur Kontolöschung oder zum Vertragsende |
+| Supabase, Inc. (Infrastruktur: Amazon Web Services) | Datenbank, Anmeldung, Serverfunktionen, Chat und Verbindungssignal für Freundschaftsduelle | Daten aus Abschnitt 1 | Republik Korea (AWS-Region Seoul). Mitarbeitende in den USA und Singapur können für den Support zugreifen | Bis zur Kontolöschung oder zum Vertragsende |
 | Cloudflare, Inc. | Relay für Freundschaftsduelle (nur wenn keine direkte Verbindung möglich ist) | IP-Adresse, während des Duells ausgetauschte Daten | Das Land, in dem der dir nächste Cloudflare-Server steht (USA usw.) | Keine Speicherung (nur während der Weiterleitung) |
 
 - Wann und wie: bei jeder Nutzung des Dienstes über eine verschlüsselte Verbindung (HTTPS, bei Duellen DTLS).
@@ -73,7 +79,7 @@ Der Betreiber gibt personenbezogene Daten nur in den in Abschnitt 5 genannten F�
 
 Du kannst Auskunft, Berichtigung oder Löschung deiner personenbezogenen Daten sowie die Einschränkung der Verarbeitung verlangen. In der App geht das so:
 
-- **Löschung (Kontolöschung)**: Unter Einstellungen > Konto löschen kannst du dein Gastkonto und deine Kaufdaten löschen. Um alle Apps und Konten des Betreibers zu löschen, nutze https://apps.dee3.me/account/.
+- **Löschung (Kontolöschung)**: Unter Einstellungen > Konto löschen kannst du deine Kaufdaten, den auf dem Server gespeicherten Spielfortschritt und deine Chatnachrichten löschen. Bei einem Gastkonto wird auch das Konto gelöscht. Um alle Apps und Konten des Betreibers zu löschen, nutze https://apps.dee3.me/account/.
 - **Auskunft, Berichtigung, Einschränkung der Verarbeitung**: Sende deine Anfrage an den Kontakt unten.
 
 Der Betreiber bearbeitet deine Anfrage unverzüglich (innerhalb von 10 Tagen). Auch ein gesetzlicher Vertreter oder eine bevollmächtigte Person kann die Anfrage stellen.
@@ -85,8 +91,8 @@ Der Dienst kann mit einem Gastkonto ohne Namen oder Kontaktdaten genutzt werden 
 ## 9. Wie wir deine Daten schützen
 
 - Die gesamte Kommunikation ist verschlüsselt.
-- Die Datenbank ist durch Zugriffsregeln pro Nutzer geschützt, sodass niemand außer dir deine Daten lesen oder ändern kann.
-- Der Betreiber speichert keine Passwörter (es gibt nur die Gast-Anmeldung).
+- Die Datenbank ist durch Zugriffsregeln pro Nutzer geschützt, sodass niemand außer dir deine Daten lesen oder ändern kann. Chatnachrichten sind, wie in Abschnitt 3 beschrieben, für andere Nutzer sichtbar.
+- Der Betreiber speichert keine Passwörter (es gibt nur die Anmeldung als Gast, mit Google und mit Apple).
 - Serververwaltungsrechte erhalten so wenige Personen wie möglich, und Verwaltungsschlüssel sind nicht in der App enthalten.
 
 ## 10. Datenschutzbeauftragter und Kontakt

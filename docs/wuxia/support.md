@@ -15,7 +15,7 @@ title: Wulin Road Support
 ## FAQ
 
 **Can I continue on another device?**
-Game progress is stored only on your device. If you remove the app or change devices, you cannot continue.
+Yes, if you link a Google or Apple account in Settings > Account. Without a linked account, game progress is stored only on your device and cannot be recovered if you remove the app or change devices.
 
 **I bought jade but did not receive it.**
 Reopen the app while connected to the internet. Purchases that were not received are received again when the app starts. If that does not help, contact us with the time of purchase and the store order number.
@@ -29,11 +29,14 @@ If no one is available to duel, you may be paired with an AI built from recorded
 **My friendly duel will not connect.**
 Check that both devices are connected to the internet and that you entered the same room number.
 
+**I saw abusive language or ads in chat.**
+Tap the message to report it or block its author. Messages reported by several people are hidden. If there is more we should know, contact us using the details above.
+
 **I want a refund.**
 You can request a refund from the store where you paid (Google Play or App Store).
 
 **How do I delete my account?**
-Tap Settings > Delete account to delete your guest account and purchase records. You can delete all of the Operator's apps and accounts at [Delete entire account](../account/).
+Tap Settings > Delete account to delete your purchase records, the game progress stored on the server, and your chat messages. If you use a guest account, the account is deleted too. You can delete all of the Operator's apps and accounts at [Delete entire account](../account/).
 
 ## Policies
 

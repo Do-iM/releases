@@ -15,7 +15,7 @@ title: Assistance Wulin Road
 ## Questions fréquentes
 
 **Puis-je continuer sur un autre appareil ?**
-La progression du jeu est enregistrée uniquement sur votre appareil. Si vous supprimez l’app ou changez d’appareil, vous ne pouvez pas continuer.
+Oui, si vous associez un compte Google ou Apple dans Réglages > Compte. Sans compte associé, la progression est enregistrée uniquement sur votre appareil et ne peut pas être récupérée si vous supprimez l’app ou changez d’appareil.
 
 **J’ai acheté des jades, mais je ne les ai pas reçus.**
 Rouvrez l’app avec une connexion internet. Les achats non reçus sont récupérés à nouveau au démarrage. Si cela ne suffit pas, contactez-nous en indiquant l’heure de l’achat et le numéro de commande du store.
@@ -29,11 +29,14 @@ Si personne n’est disponible pour un duel, vous pouvez être jumelé à une IA
 **Mon duel amical ne se connecte pas.**
 Vérifiez que les deux appareils sont connectés à internet et que vous avez saisi le même numéro de salle.
 
+**J’ai vu des insultes ou de la publicité dans le chat.**
+Touchez le message pour le signaler ou bloquer son auteur. Les messages signalés par plusieurs personnes sont masqués. Pour nous en dire plus, utilisez le contact ci-dessus.
+
 **Je veux un remboursement.**
 Demandez le remboursement au store où vous avez payé (Google Play ou App Store).
 
 **Comment supprimer mon compte ?**
-Touchez Réglages > Supprimer le compte pour supprimer votre compte invité et vos données d’achat. Vous pouvez supprimer toutes les apps et tous les comptes de l’Opérateur dans [Supprimer tout le compte](/account/).
+Touchez Réglages > Supprimer le compte pour supprimer vos données d’achat, la progression du jeu enregistrée sur le serveur et vos messages du chat. Si vous utilisez un compte invité, le compte est aussi supprimé. Vous pouvez supprimer toutes les apps et tous les comptes de l’Opérateur dans [Supprimer tout le compte](/account/).
 
 ## Règles
 

@@ -15,7 +15,7 @@ title: Soporte de Wulin Road
 ## Preguntas frecuentes
 
 **¿Puedo seguir en otro dispositivo?**
-El progreso del juego se guarda solo en tu dispositivo. Si desinstalas la app o cambias de dispositivo, no podrás seguir.
+Sí, si vinculas una cuenta de Google o Apple en Ajustes > Cuenta. Si no la vinculas, el progreso se guarda solo en tu dispositivo y no se puede recuperar si desinstalas la app o cambias de dispositivo.
 
 **Compré jade, pero no lo recibí.**
 Vuelve a abrir la app con conexión a internet. Las compras que no se recibieron se vuelven a recibir al abrir la app. Si no se soluciona, escríbenos con la hora de la compra y el número de pedido de la tienda.
@@ -29,11 +29,14 @@ Si no hay nadie con quien duelar, puede emparejarte con una IA creada a partir d
 **Mi duelo amistoso no se conecta.**
 Comprueba que los dos dispositivos tengan conexión a internet y que hayas introducido el mismo número de sala.
 
+**He visto insultos o publicidad en el chat.**
+Toca el mensaje para denunciarlo o bloquear a su autor. Los mensajes denunciados por varias personas se ocultan. Si quieres contarnos algo más, escríbenos al contacto de arriba.
+
 **Quiero un reembolso.**
 Pide el reembolso en la tienda donde pagaste (Google Play o App Store).
 
 **¿Cómo elimino mi cuenta?**
-Toca Ajustes > Eliminar cuenta para eliminar tu cuenta de invitado y tus registros de compra. Puedes eliminar todas las apps y cuentas del Operador en [Eliminar cuenta completa](/account/).
+Toca Ajustes > Eliminar cuenta para eliminar tus registros de compra, el progreso del juego guardado en el servidor y tus mensajes del chat. Si usas una cuenta de invitado, también se elimina la cuenta. Puedes eliminar todas las apps y cuentas del Operador en [Eliminar cuenta completa](/account/).
 
 ## Políticas
 

@@ -15,7 +15,7 @@ title: Wulin Road Support
 ## Häufige Fragen
 
 **Kann ich auf einem anderen Gerät weiterspielen?**
-Der Spielfortschritt wird nur auf deinem Gerät gespeichert. Wenn du die App entfernst oder das Gerät wechselst, kannst du nicht weiterspielen.
+Ja, wenn du unter Einstellungen > Konto ein Google- oder Apple-Konto verknüpfst. Ohne verknüpftes Konto wird der Spielfortschritt nur auf deinem Gerät gespeichert und lässt sich nicht wiederherstellen, wenn du die App entfernst oder das Gerät wechselst.
 
 **Ich habe Jade gekauft, aber nicht erhalten.**
 Öffne die App erneut mit Internetverbindung. Nicht erhaltene Käufe werden beim Start erneut abgeholt. Hilft das nicht, schreib uns mit dem Kaufzeitpunkt und der Bestellnummer des Stores.
@@ -29,11 +29,14 @@ Steht niemand zum Duell bereit, kann dir eine KI zugeteilt werden, die aus aufge
 **Mein Freundschaftsduell verbindet nicht.**
 Prüfe, ob beide Geräte mit dem Internet verbunden sind und ob du dieselbe Raumnummer eingegeben hast.
 
+**Ich habe im Chat Beleidigungen oder Werbung gesehen.**
+Tippe auf die Nachricht, um sie zu melden oder den Verfasser zu blockieren. Nachrichten, die mehrere Personen gemeldet haben, werden ausgeblendet. Wenn du uns mehr mitteilen möchtest, nutze den Kontakt oben.
+
 **Ich möchte eine Erstattung.**
 Beantrage die Erstattung in dem Store, in dem du bezahlt hast (Google Play oder App Store).
 
 **Wie lösche ich mein Konto?**
-Tippe auf Einstellungen > Konto löschen, um dein Gastkonto und deine Kaufdaten zu löschen. Alle Apps und Konten des Betreibers kannst du unter [Gesamtes Konto löschen](/account/) löschen.
+Tippe auf Einstellungen > Konto löschen, um deine Kaufdaten, den auf dem Server gespeicherten Spielfortschritt und deine Chatnachrichten zu löschen. Bei einem Gastkonto wird auch das Konto gelöscht. Alle Apps und Konten des Betreibers kannst du unter [Gesamtes Konto löschen](/account/) löschen.
 
 ## Richtlinien
 

@@ -30,15 +30,17 @@ Estos Términos establecen los derechos, obligaciones y responsabilidades de DDD
 ## Artículo 4 (Cuentas y progreso del juego)
 
 1. Al abrir el Servicio por primera vez se crea una cuenta de invitado sin registro.
-2. El progreso del juego (personajes, artes marciales, moneda, registros de conquista) se guarda solo en el dispositivo del Usuario. Si desinstalas la app o cambias de dispositivo, no se puede recuperar el progreso.
+2. El progreso del juego de una cuenta de invitado (personajes, artes marciales, moneda, registros de conquista) se guarda solo en el dispositivo del Usuario. Si desinstalas la app o cambias de dispositivo, no se puede recuperar el progreso.
+3. Si vinculas una cuenta de Google o Apple en Ajustes, el progreso del juego también se guarda en el servidor. Puedes seguir en otro dispositivo vinculando la misma cuenta.
 
 ## Artículo 5 (El Servicio)
 
-1. El Servicio ofrece conquista de sectas, sorteos de personajes y de artes marciales, entrenamiento, el Torneo de Artes Marciales, duelos amistosos y más. Las compras y los duelos amistosos requieren conexión a internet.
+1. El Servicio ofrece conquista de sectas, sorteos de personajes y de artes marciales, entrenamiento, el Torneo de Artes Marciales, duelos amistosos, chat y más. Las compras, los duelos amistosos y el chat requieren conexión a internet.
 2. **Rivales del Torneo de Artes Marciales**: cuando buscas rival en el torneo y no hay nadie con quien duelar, puede emparejarte con una IA creada a partir de los hábitos registrados de personas reales. Los rivales de IA se muestran con el mismo aspecto y apodo que las personas, y la puntuación se otorga exactamente igual que en los duelos con personas.
 3. **Duelo amistoso**: te enfrentas en tiempo real a otro Usuario que conoce el número de sala. Los dos dispositivos se conectan directamente; los detalles siguen la Política de privacidad.
-4. El Operador puede cambiar o terminar partes del Servicio, como sectas, personajes, artes marciales, probabilidades y reglas del torneo, y anuncia con antelación los cambios que afecten mucho a los Usuarios.
-5. El Servicio puede detenerse temporalmente por mantenimiento, fallos o problemas de red.
+4. **Chat**: los Usuarios del mismo idioma intercambian mensajes. No se pueden enviar mensajes con insultos, publicidad o direcciones web. Los Usuarios pueden denunciar un mensaje o bloquear a su autor. Los mensajes denunciados por varios Usuarios se ocultan y es posible que su autor no pueda usar el chat durante un tiempo.
+5. El Operador puede cambiar o terminar partes del Servicio, como sectas, personajes, artes marciales, probabilidades y reglas del torneo, y anuncia con antelación los cambios que afecten mucho a los Usuarios.
+6. El Servicio puede detenerse temporalmente por mantenimiento, fallos o problemas de red.
 
 ## Artículo 6 (Sorteos y probabilidades)
 
@@ -51,9 +53,10 @@ Los Usuarios no deben:
 
 1. Aprovechar vulnerabilidades, modificar la app o usar medios automatizados para obtener moneda, Productos o puntuaciones del torneo
 2. Acosar al rival en los duelos amistosos o interferir en el funcionamiento normal del Servicio
-3. Vender o ceder cuentas, moneda o Productos a otras personas
+3. Publicar en el chat insultos, discriminación, contenido sexual, amenazas, publicidad, estafas o información personal de otras personas, o acosar a otros Usuarios
+4. Vender o ceder cuentas, moneda o Productos a otras personas
 
-El Operador puede restringir al Usuario que incumpla estas normas y retirar la moneda o los Productos obtenidos indebidamente.
+El Operador no tolera el contenido inapropiado ni el acoso a otros Usuarios. El Operador puede ocultar o borrar ese contenido, restringir el uso del chat y del Servicio al Usuario que incumpla estas normas y retirar la moneda o los Productos obtenidos indebidamente.
 
 ## Artículo 8 (Productos y pago)
 
@@ -69,7 +72,7 @@ El Operador puede restringir al Usuario que incumpla estas normas y retirar la m
 
 ## Artículo 9 (Eliminación de la cuenta)
 
-1. Los Usuarios pueden eliminar su cuenta en cualquier momento en Ajustes > Eliminar cuenta. Se eliminan la cuenta de invitado y los registros de compra del servidor.
+1. Los Usuarios pueden eliminar su cuenta en cualquier momento en Ajustes > Eliminar cuenta. Se eliminan los registros de compra, el progreso del juego y los mensajes del chat del servidor. Si usas una cuenta de invitado, también se elimina la cuenta.
 2. Aunque elimines la cuenta, el progreso del juego guardado en el dispositivo permanece y se borra junto con la app cuando la desinstalas. Si tienes Productos que se pueden reembolsar, pide el reembolso antes de eliminar la cuenta. Los detalles de eliminación y conservación siguen la Política de privacidad.
 
 ## Artículo 10 (Limitación de responsabilidad)

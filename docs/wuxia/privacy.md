@@ -16,32 +16,38 @@ This is an English translation of the Korean original. If the two differ, the Ko
 
 ## 1. Information we collect and how
 
-The Service creates a guest account the first time you open it, without signing up. It does not ask for your name, email address, or phone number. Game progress (characters, martial arts, currency, sect conquest, tournament records, nickname) is stored only on your device and is not sent to the server.
+The Service creates a guest account the first time you open it, without signing up. It does not ask for your name, email address, or phone number. For guests, game progress (characters, martial arts, currency, sect conquest, tournament records, nickname) is stored only on your device. If you link a Google or Apple account in Settings, game progress is also stored on the server so that you can continue on another device.
 
 | Item | Required | Description |
 |---|---|---|
 | Account identifier (a random value) | Required (automatic) | Created with the guest account. Purchase records are tied to this account. |
 | Purchase records (product, store transaction ID, jade granted, time of purchase, time received) | If you buy something | Used to apply purchased products in the game, to keep the same purchase from being applied twice, and to answer refund questions. |
 | Friendly duel connection information (room number, connection signal, IP address) | If you play a friendly duel | See section 3 below. The Operator does not store duel content. |
+| Linked account information (account identifier, email address, name, and profile picture URL provided by Google or Apple) | If you link an account | Used to sign you in with the linked account. The email address, name, and picture URL are received only when Google or Apple provides them. |
+| Game progress | If you link an account | Stored on the server so that you can continue on another device. |
+| Chat (messages you send, nickname, sect of your lead character, language, time sent, report records) | If you use chat | Used to show messages in the chat room, block abusive language and ads, and handle reports. |
 | Service usage logs, access times, IP address | Automatic | Recorded automatically by the server. Used to investigate errors and prevent abuse. |
 
-The Operator does not collect resident registration numbers, contact details, location, or payment method information. Payments are handled by Google Play and the App Store; the Operator receives only the receipt information needed to confirm a transaction. The Service has no ads.
+The Operator does not collect resident registration numbers, phone numbers, location, or payment method information. Payments are handled by Google Play and the App Store; the Operator receives only the receipt information needed to confirm a transaction. The Service has no ads.
 
 ## 2. Why we use your information
 
 - To create a guest account and apply purchased products in the game
 - To confirm purchases and answer restore and refund questions
 - To connect two devices in a friendly duel
+- To sign you in with a linked account and let you continue your progress on another device
+- To show chat messages, block abusive language and ads, and handle reports
 - To investigate errors, prevent abuse and improve the Service
 
 ## 3. Information visible to other users
 
 - **Friendly duel**: When you duel another user using a room number, the two devices connect directly. Your IP address may be visible to the other device, and your nickname, lead character and outfit, and level appear on the other player's screen. If a direct connection is not possible, the connection goes through a Cloudflare relay server. The Operator and the relay server do not store duel content.
 - **Martial Arts Tournament**: Your opponents in the tournament are currently AI built from recorded habits of real people, and your information is not shown to other users.
+- **Chat**: The messages you send, your nickname, the sect of your lead character, and the time sent are visible to every user in the chat room for the same language. Do not write personal information such as phone numbers in chat. Messages reported by several users are hidden.
 
 ## 4. Retention and deletion
 
-When you delete your account in Settings > Delete account, your personal information is destroyed without delay. The following information is kept for the stated period and then destroyed.
+When you delete your account in Settings > Delete account, your personal information is destroyed without delay. Game progress stored on the server and your chat messages are deleted as well. The following information is kept for the stated period and then destroyed.
 
 | Information kept | Period | Basis |
 |---|---|---|
@@ -59,7 +65,7 @@ The Operator entrusts the processing of personal information to the following co
 
 | Recipient | Purpose | Items transferred | Country | Retention |
 |---|---|---|---|---|
-| Supabase, Inc. (infrastructure: Amazon Web Services) | Database, guest sign-in, server functions, and friendly duel connection signals | Items in section 1 | Republic of Korea (AWS Seoul region). Staff in the US and Singapore may access it for support | Until account deletion or the end of the contract |
+| Supabase, Inc. (infrastructure: Amazon Web Services) | Database, sign-in, server functions, chat, and friendly duel connection signals | Items in section 1 | Republic of Korea (AWS Seoul region). Staff in the US and Singapore may access it for support | Until account deletion or the end of the contract |
 | Cloudflare, Inc. | Friendly duel relay (only when a direct connection is not possible) | IP address, data exchanged during the duel | The country where the Cloudflare server nearest to you is located (the US, etc.) | Not stored (only while relaying) |
 
 - When and how: transferred over an encrypted connection (HTTPS; DTLS for duels) each time you use the Service.
@@ -73,7 +79,7 @@ The Operator does not provide personal information to anyone except as described
 
 You can ask to access, correct or delete, or stop the processing of your personal information. In the app you can do so as follows.
 
-- **Deletion (account removal)**: In Settings > Delete account, you can delete your guest account and purchase records. To delete all of the Operator's apps and accounts, use https://apps.dee3.me/account/.
+- **Deletion (account removal)**: In Settings > Delete account, you can delete your purchase records, the game progress stored on the server, and your chat messages. If you use a guest account, the account is deleted too. To delete all of the Operator's apps and accounts, use https://apps.dee3.me/account/.
 - **Access, correction, stop of processing**: Send a request to the contact below.
 
 The Operator will handle your request without delay (within 10 days). A legal representative or authorized person may also make a request.
@@ -85,8 +91,8 @@ The Service can be used with a guest account without giving a name or contact de
 ## 9. How we protect your information
 
 - All communication is encrypted.
-- The database is protected by per-user access rules, so no one but you can read or change your records.
-- The Operator does not store user passwords (only guest sign-in is used).
+- The database is protected by per-user access rules, so no one but you can read or change your records. Chat messages are visible to other users as described in section 3.
+- The Operator does not store user passwords (only guest, Google, and Apple sign-in are used).
 - Server administration rights are given to as few people as possible, and administrative keys are not included in the app.
 
 ## 10. Privacy officer and contact

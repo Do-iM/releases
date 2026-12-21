@@ -16,32 +16,38 @@ Ceci est une traduction de l’original coréen. En cas de différence, la versi
 
 ## 1. Données collectées et mode de collecte
 
-Le Service crée un compte invité à la première ouverture, sans inscription. Il ne demande ni votre nom, ni votre adresse e-mail, ni votre numéro de téléphone. La progression du jeu (personnages, arts martiaux, monnaie, conquête des sectes, résultats du tournoi, pseudo) est enregistrée uniquement sur votre appareil et n’est pas envoyée au serveur.
+Le Service crée un compte invité à la première ouverture, sans inscription. Il ne demande ni votre nom, ni votre adresse e-mail, ni votre numéro de téléphone. Pour les invités, la progression du jeu (personnages, arts martiaux, monnaie, conquête des sectes, résultats du tournoi, pseudo) est enregistrée uniquement sur votre appareil. Si vous associez un compte Google ou Apple dans les Réglages, la progression est aussi enregistrée sur le serveur afin que vous puissiez continuer sur un autre appareil.
 
 | Donnée | Obligatoire | Description |
 |---|---|---|
 | Identifiant de compte (une valeur aléatoire) | Obligatoire (automatique) | Créé avec le compte invité. Les données d’achat sont rattachées à ce compte. |
 | Données d’achat (produit, numéro de transaction du store, jades attribués, heure d’achat, heure de réception) | Si vous achetez quelque chose | Pour appliquer dans le jeu les produits achetés, éviter qu’un même achat soit appliqué deux fois et répondre aux demandes de remboursement. |
 | Informations de connexion des duels amicaux (numéro de salle, signal de connexion, adresse IP) | Si vous faites un duel amical | Voir la section 3 ci-dessous. L’Opérateur ne conserve pas le contenu des duels. |
+| Informations du compte associé (identifiant de compte, adresse e-mail, nom et adresse de la photo de profil fournis par Google ou Apple) | Si vous associez un compte | Pour vous connecter avec le compte associé. L’adresse e-mail, le nom et l’adresse de la photo ne sont reçus que si Google ou Apple les fournit. |
+| Progression du jeu | Si vous associez un compte | Enregistrée sur le serveur afin que vous puissiez continuer sur un autre appareil. |
+| Chat (messages envoyés, pseudo, secte de votre personnage principal, langue, heure d’envoi, signalements) | Si vous utilisez le chat | Pour afficher les messages dans le salon, bloquer les insultes et la publicité, et traiter les signalements. |
 | Journaux d’utilisation, heures d’accès, adresse IP | Automatique | Enregistrés automatiquement par le serveur. Utilisés pour analyser les erreurs et prévenir les abus. |
 
-L’Opérateur ne collecte ni numéro d’identité, ni coordonnées, ni localisation, ni données de moyen de paiement. Les paiements sont traités par Google Play et l’App Store ; l’Opérateur ne reçoit que les informations de reçu nécessaires pour confirmer une transaction. Le Service ne contient aucune publicité.
+L’Opérateur ne collecte ni numéro d’identité, ni numéro de téléphone, ni localisation, ni données de moyen de paiement. Les paiements sont traités par Google Play et l’App Store ; l’Opérateur ne reçoit que les informations de reçu nécessaires pour confirmer une transaction. Le Service ne contient aucune publicité.
 
 ## 2. Pourquoi nous utilisons vos données
 
 - Pour créer un compte invité et appliquer dans le jeu les produits achetés
 - Pour confirmer les achats et répondre aux demandes de restauration et de remboursement
 - Pour relier deux appareils lors d’un duel amical
+- Pour vous connecter avec un compte associé et vous permettre de poursuivre votre progression sur un autre appareil
+- Pour afficher les messages du chat, bloquer les insultes et la publicité, et traiter les signalements
 - Pour analyser les erreurs, prévenir les abus et améliorer le Service
 
 ## 3. Données visibles par les autres utilisateurs
 
 - **Duel amical** : lorsque vous affrontez un autre utilisateur avec un numéro de salle, les deux appareils se connectent directement. Votre adresse IP peut alors être visible par l’appareil de l’adversaire, et votre pseudo, votre personnage principal avec sa tenue et votre niveau s’affichent sur son écran. Si la connexion directe est impossible, elle passe par un serveur relais de Cloudflare. L’Opérateur et le serveur relais ne conservent pas le contenu des duels.
 - **Tournoi de Duels** : les adversaires actuels du tournoi sont une IA créée à partir des habitudes enregistrées de personnes réelles, et vos données ne sont pas affichées aux autres utilisateurs.
+- **Chat** : les messages que vous envoyez, votre pseudo, la secte de votre personnage principal et l’heure d’envoi sont visibles par tous les utilisateurs du salon de la même langue. N’écrivez pas dans le chat d’informations personnelles comme un numéro de téléphone. Les messages signalés par plusieurs utilisateurs sont masqués.
 
 ## 4. Conservation et suppression
 
-Lorsque vous supprimez votre compte dans Réglages > Supprimer le compte, vos données personnelles sont détruites sans délai. Les données suivantes sont conservées pendant la durée indiquée, puis détruites.
+Lorsque vous supprimez votre compte dans Réglages > Supprimer le compte, vos données personnelles sont détruites sans délai. La progression du jeu enregistrée sur le serveur et vos messages du chat sont également supprimés. Les données suivantes sont conservées pendant la durée indiquée, puis détruites.
 
 | Données conservées | Durée | Fondement |
 |---|---|---|
@@ -59,7 +65,7 @@ L’Opérateur confie le traitement de données personnelles aux sociétés suiv
 
 | Destinataire | Finalité | Données transférées | Pays | Conservation |
 |---|---|---|---|---|
-| Supabase, Inc. (infrastructure : Amazon Web Services) | Base de données, connexion invité, fonctions serveur et signal de connexion des duels amicaux | Données de la section 1 | République de Corée (région AWS de Séoul). Du personnel aux États-Unis et à Singapour peut y accéder pour le support | Jusqu’à la suppression du compte ou la fin du contrat |
+| Supabase, Inc. (infrastructure : Amazon Web Services) | Base de données, connexion, fonctions serveur, chat et signal de connexion des duels amicaux | Données de la section 1 | République de Corée (région AWS de Séoul). Du personnel aux États-Unis et à Singapour peut y accéder pour le support | Jusqu’à la suppression du compte ou la fin du contrat |
 | Cloudflare, Inc. | Relais des duels amicaux (uniquement lorsque la connexion directe est impossible) | Adresse IP, données échangées pendant le duel | Pays où se trouve le serveur Cloudflare le plus proche de vous (États-Unis, etc.) | Non conservées (uniquement pendant le relais) |
 
 - Quand et comment : transférées via une connexion chiffrée (HTTPS ; DTLS pour les duels) à chaque utilisation du Service.
@@ -73,7 +79,7 @@ L’Opérateur ne communique pas de données personnelles en dehors des cas déc
 
 Vous pouvez demander l’accès, la rectification ou la suppression de vos données personnelles, ou l’arrêt de leur traitement. Dans l’app, vous pouvez procéder ainsi :
 
-- **Suppression (résiliation)** : dans Réglages > Supprimer le compte, vous pouvez supprimer votre compte invité et vos données d’achat. Pour supprimer toutes les apps et tous les comptes de l’Opérateur, utilisez https://apps.dee3.me/account/.
+- **Suppression (résiliation)** : dans Réglages > Supprimer le compte, vous pouvez supprimer vos données d’achat, la progression du jeu enregistrée sur le serveur et vos messages du chat. Si vous utilisez un compte invité, le compte est aussi supprimé. Pour supprimer toutes les apps et tous les comptes de l’Opérateur, utilisez https://apps.dee3.me/account/.
 - **Accès, rectification, arrêt du traitement** : envoyez votre demande au contact ci-dessous.
 
 L’Opérateur traitera votre demande sans délai (sous 10 jours). Un représentant légal ou une personne mandatée peut aussi faire la demande.
@@ -85,8 +91,8 @@ Le Service peut être utilisé avec un compte invité sans nom ni coordonnées, 
 ## 9. Comment nous protégeons vos données
 
 - Toutes les communications sont chiffrées.
-- La base de données est protégée par des règles d’accès par utilisateur, afin que personne d’autre que vous ne puisse lire ou modifier vos données.
-- L’Opérateur ne stocke pas de mots de passe (seule la connexion invité est utilisée).
+- La base de données est protégée par des règles d’accès par utilisateur, afin que personne d’autre que vous ne puisse lire ou modifier vos données. Les messages du chat sont visibles par les autres utilisateurs, comme indiqué à la section 3.
+- L’Opérateur ne stocke pas de mots de passe (seules les connexions invité, Google et Apple sont utilisées).
 - Les droits d’administration du serveur sont donnés au plus petit nombre de personnes possible, et les clés d’administration ne sont pas incluses dans l’app.
 
 ## 10. Responsable de la protection des données et contact

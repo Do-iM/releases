@@ -30,15 +30,17 @@ Les présentes Conditions définissent les droits, obligations et responsabilit�
 ## Article 4 (Comptes et progression du jeu)
 
 1. Un compte invité est créé sans inscription à la première ouverture du Service.
-2. La progression du jeu (personnages, arts martiaux, monnaie, données de conquête) est enregistrée uniquement sur l’appareil de l’Utilisateur. Si vous supprimez l’application ou changez d’appareil, la progression ne peut pas être récupérée.
+2. La progression du jeu d’un compte invité (personnages, arts martiaux, monnaie, données de conquête) est enregistrée uniquement sur l’appareil de l’Utilisateur. Si vous supprimez l’application ou changez d’appareil, la progression ne peut pas être récupérée.
+3. Si vous associez un compte Google ou Apple dans les Réglages, la progression du jeu est aussi enregistrée sur le serveur. Vous pouvez continuer sur un autre appareil en y associant le même compte.
 
 ## Article 5 (Le Service)
 
-1. Le Service propose la conquête des sectes, des tirages de personnages et d’arts martiaux, l’entraînement, le Tournoi de Duels, des duels amicaux, etc. Les achats et les duels amicaux nécessitent une connexion internet.
+1. Le Service propose la conquête des sectes, des tirages de personnages et d’arts martiaux, l’entraînement, le Tournoi de Duels, des duels amicaux, un chat, etc. Les achats, les duels amicaux et le chat nécessitent une connexion internet.
 2. **Adversaires du Tournoi de Duels** : lorsque vous cherchez un adversaire dans le tournoi et que personne n’est disponible pour un duel, vous pouvez être jumelé à une IA créée à partir des habitudes enregistrées de personnes réelles. Les adversaires IA apparaissent avec le même aspect et le même pseudo que les personnes, et les points sont attribués exactement comme dans les duels contre des personnes.
 3. **Duel amical** : vous affrontez en temps réel un autre Utilisateur qui connaît le numéro de salle. Les deux appareils se connectent directement ; les détails suivent la Politique de confidentialité.
-4. L’Opérateur peut modifier ou arrêter certaines parties du Service, comme les sectes, les personnages, les arts martiaux, les probabilités et les règles du tournoi, et annonce à l’avance les changements qui affectent fortement les Utilisateurs.
-5. Le Service peut s’interrompre temporairement pour maintenance, panne ou problème de réseau.
+4. **Chat** : les Utilisateurs de la même langue échangent des messages. Les messages contenant des insultes, de la publicité ou des adresses web ne peuvent pas être envoyés. L’Utilisateur peut signaler un message ou bloquer son auteur. Les messages signalés par plusieurs Utilisateurs sont masqués, et leur auteur peut être privé du chat pendant un certain temps.
+5. L’Opérateur peut modifier ou arrêter certaines parties du Service, comme les sectes, les personnages, les arts martiaux, les probabilités et les règles du tournoi, et annonce à l’avance les changements qui affectent fortement les Utilisateurs.
+6. Le Service peut s’interrompre temporairement pour maintenance, panne ou problème de réseau.
 
 ## Article 6 (Tirages et probabilités)
 
@@ -51,9 +53,10 @@ L’Utilisateur ne doit pas :
 
 1. exploiter des failles, modifier l’application ou utiliser des moyens automatisés pour obtenir de la monnaie, des Produits ou des points de tournoi ;
 2. harceler l’adversaire lors des duels amicaux ou perturber le fonctionnement normal du Service ;
-3. vendre ou céder des comptes, de la monnaie ou des Produits à d’autres personnes.
+3. publier dans le chat des insultes, des propos discriminatoires, des contenus sexuels, des menaces, de la publicité, des arnaques ou des informations personnelles d’autrui, ou harceler d’autres Utilisateurs ;
+4. vendre ou céder des comptes, de la monnaie ou des Produits à d’autres personnes.
 
-L’Opérateur peut restreindre l’Utilisateur qui enfreint ces règles et retirer la monnaie ou les Produits obtenus de façon irrégulière.
+L’Opérateur ne tolère ni les contenus inappropriés ni le harcèlement d’autres Utilisateurs. L’Opérateur peut masquer ou supprimer ces contenus, restreindre l’usage du chat et du Service par l’Utilisateur qui enfreint ces règles et retirer la monnaie ou les Produits obtenus de façon irrégulière.
 
 ## Article 8 (Produits et paiement)
 
@@ -69,7 +72,7 @@ L’Opérateur peut restreindre l’Utilisateur qui enfreint ces règles et reti
 
 ## Article 9 (Suppression du compte)
 
-1. L’Utilisateur peut supprimer son compte à tout moment dans Réglages > Supprimer le compte. Le compte invité et les données d’achat sur le serveur sont supprimés.
+1. L’Utilisateur peut supprimer son compte à tout moment dans Réglages > Supprimer le compte. Les données d’achat, la progression du jeu et les messages du chat sur le serveur sont supprimés. Si vous utilisez un compte invité, le compte est aussi supprimé.
 2. Même après la suppression du compte, la progression du jeu enregistrée sur l’appareil demeure et est supprimée avec l’application lorsque vous la désinstallez. Si vous avez des Produits remboursables, demandez le remboursement avant de supprimer le compte. Les détails de suppression et de conservation suivent la Politique de confidentialité.
 
 ## Article 10 (Limitation de responsabilité)
