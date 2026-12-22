@@ -24,7 +24,10 @@ Rouvrez l’app avec une connexion internet. Les achats non reçus sont récupé
 Sur un appareil connecté au compte du store (Google Play ou App Store) avec lequel vous avez acheté le Fonds de croissance, ouvrez l’app avec une connexion internet : il s’applique à nouveau. Les 1 000 jades donnés immédiatement à l’achat ne sont pas redonnés.
 
 **Les adversaires du Tournoi de Duels sont-ils de vraies personnes ?**
-Si personne n’est disponible pour un duel, vous pouvez être jumelé à une IA créée à partir des habitudes enregistrées de personnes réelles. Les adversaires IA apparaissent avec le même aspect et le même pseudo que les personnes.
+Le tournoi cherche d’abord un autre joueur. Si personne n’est disponible, vous affrontez un adversaire IA créé par le jeu. Les adversaires IA apparaissent avec le même aspect et le même pseudo que les personnes.
+
+**Que se passe-t-il si je perds la connexion pendant un duel du tournoi ?**
+Si vous revenez dans les 10 secondes, le duel continue. Au-delà, ou si vous fermez l’app, cela compte comme une défaite, même contre un adversaire IA.
 
 **Mon duel amical ne se connecte pas.**
 Vérifiez que les deux appareils sont connectés à internet et que vous avez saisi le même numéro de salle.

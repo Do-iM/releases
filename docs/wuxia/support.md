@@ -24,7 +24,10 @@ Reopen the app while connected to the internet. Purchases that were not received
 On a device signed in to the store account (Google Play or App Store) you bought the Growth Fund with, open the app while connected to the internet and it applies again. The 1,000 jade given immediately at purchase is not given again.
 
 **Are my opponents in the Martial Arts Tournament real people?**
-If no one is available to duel, you may be paired with an AI built from recorded habits of real people. AI opponents appear with the same look and nickname as people.
+The tournament first looks for another player. If no one is available, you face an AI opponent made by the game. AI opponents appear with the same look and nickname as people.
+
+**What happens if I lose connection during a tournament duel?**
+If you are back within 10 seconds, the duel continues. If it takes longer or you close the app, it counts as a loss, even against an AI opponent.
 
 **My friendly duel will not connect.**
 Check that both devices are connected to the internet and that you entered the same room number.

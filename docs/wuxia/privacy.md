@@ -16,13 +16,14 @@ This is an English translation of the Korean original. If the two differ, the Ko
 
 ## 1. Information we collect and how
 
-The Service creates a guest account the first time you open it, without signing up. It does not ask for your name, email address, or phone number. For guests, game progress (characters, martial arts, currency, sect conquest, tournament records, nickname) is stored only on your device. If you link a Google or Apple account in Settings, game progress is also stored on the server so that you can continue on another device.
+The Service creates a guest account the first time you open it, without signing up. It does not ask for your name, email address, or phone number. For guests, game progress (characters, martial arts, currency, sect conquest, tournament records, nickname) is stored only on your device. However, records of finding opponents and dueling other users in the tournament are kept on the server. If you link a Google or Apple account in Settings, game progress is also stored on the server so that you can continue on another device.
 
 | Item | Required | Description |
 |---|---|---|
 | Account identifier (a random value) | Required (automatic) | Created with the guest account. Purchase records are tied to this account. |
 | Purchase records (product, store transaction ID, jade granted, time of purchase, time received) | If you buy something | Used to apply purchased products in the game, to keep the same purchase from being applied twice, and to answer refund questions. |
-| Friendly duel connection information (room number, connection signal, IP address) | If you play a friendly duel | See section 3 below. The Operator does not store duel content. |
+| Real-time duel connection information (room or match number, connection signal, IP address) | If you play the tournament or a friendly duel | See section 3 below. The Operator does not store duel content. |
+| Tournament records (account identifier, nickname, skill rating, combat power, opponent, result, time of duel) | If you play the tournament | Used to find opponents of similar skill, compare the results from both players, and avoid pairing you with the same opponent repeatedly. |
 | Linked account information (account identifier, email address, name, and profile picture URL provided by Google or Apple) | If you link an account | Used to sign you in with the linked account. The email address, name, and picture URL are received only when Google or Apple provides them. |
 | Game progress | If you link an account | Stored on the server so that you can continue on another device. |
 | Chat (messages you send, nickname, sect of your lead character, language, time sent, report records) | If you use chat | Used to show messages in the chat room, block abusive language and ads, and handle reports. |
@@ -34,7 +35,7 @@ The Operator does not collect resident registration numbers, phone numbers, loca
 
 - To create a guest account and apply purchased products in the game
 - To confirm purchases and answer restore and refund questions
-- To connect two devices in a friendly duel
+- To find opponents and connect two devices in the tournament and friendly duels
 - To sign you in with a linked account and let you continue your progress on another device
 - To show chat messages, block abusive language and ads, and handle reports
 - To investigate errors, prevent abuse and improve the Service
@@ -42,12 +43,12 @@ The Operator does not collect resident registration numbers, phone numbers, loca
 ## 3. Information visible to other users
 
 - **Friendly duel**: When you duel another user using a room number, the two devices connect directly. Your IP address may be visible to the other device, and your nickname, lead character and outfit, and level appear on the other player's screen. If a direct connection is not possible, the connection goes through a Cloudflare relay server. The Operator and the relay server do not store duel content.
-- **Martial Arts Tournament**: Your opponents in the tournament are currently AI built from recorded habits of real people, and your information is not shown to other users.
+- **Martial Arts Tournament**: When you are paired with another user, the two devices connect directly. Your IP address may be visible to the other device, and your nickname, lead character and outfit, level, and rank appear on the other player's screen. If a direct connection is not possible, the connection goes through a Cloudflare relay server. Duel content is not stored; only the result is. If no one is available, you face an AI opponent made by the game, and your information is not shown to other users.
 - **Chat**: The messages you send, your nickname, the sect of your lead character, and the time sent are visible to every user in the chat room for the same language. Do not write personal information such as phone numbers in chat. Messages reported by several users are hidden.
 
 ## 4. Retention and deletion
 
-When you delete your account in Settings > Delete account, your personal information is destroyed without delay. Game progress stored on the server and your chat messages are deleted as well. The following information is kept for the stated period and then destroyed.
+When you delete your account in Settings > Delete account, your personal information is destroyed without delay. Game progress stored on the server, your tournament records, and your chat messages are deleted as well. The following information is kept for the stated period and then destroyed.
 
 | Information kept | Period | Basis |
 |---|---|---|
@@ -65,11 +66,11 @@ The Operator entrusts the processing of personal information to the following co
 
 | Recipient | Purpose | Items transferred | Country | Retention |
 |---|---|---|---|---|
-| Supabase, Inc. (infrastructure: Amazon Web Services) | Database, sign-in, server functions, chat, and friendly duel connection signals | Items in section 1 | Republic of Korea (AWS Seoul region). Staff in the US and Singapore may access it for support | Until account deletion or the end of the contract |
-| Cloudflare, Inc. | Friendly duel relay (only when a direct connection is not possible) | IP address, data exchanged during the duel | The country where the Cloudflare server nearest to you is located (the US, etc.) | Not stored (only while relaying) |
+| Supabase, Inc. (infrastructure: Amazon Web Services) | Database, sign-in, server functions, chat, tournament matchmaking and results, and real-time duel connection signals | Items in section 1 | Republic of Korea (AWS Seoul region). Staff in the US and Singapore may access it for support | Until account deletion or the end of the contract |
+| Cloudflare, Inc. | Tournament and friendly duel relay (only when a direct connection is not possible) | IP address, data exchanged during the duel | The country where the Cloudflare server nearest to you is located (the US, etc.) | Not stored (only while relaying) |
 
 - When and how: transferred over an encrypted connection (HTTPS; DTLS for duels) each time you use the Service.
-- If you do not want your information transferred abroad, you can avoid friendly duels, or stop using the Service and delete your account.
+- If you do not want your information transferred abroad, you can avoid the tournament and friendly duels, or stop using the Service and delete your account.
 
 ## 6. Provision to third parties
 

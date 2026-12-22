@@ -35,12 +35,13 @@ Estos Términos establecen los derechos, obligaciones y responsabilidades de DDD
 
 ## Artículo 5 (El Servicio)
 
-1. El Servicio ofrece conquista de sectas, sorteos de personajes y de artes marciales, entrenamiento, el Torneo de Artes Marciales, duelos amistosos, chat y más. Las compras, los duelos amistosos y el chat requieren conexión a internet.
-2. **Rivales del Torneo de Artes Marciales**: cuando buscas rival en el torneo y no hay nadie con quien duelar, puede emparejarte con una IA creada a partir de los hábitos registrados de personas reales. Los rivales de IA se muestran con el mismo aspecto y apodo que las personas, y la puntuación se otorga exactamente igual que en los duelos con personas.
-3. **Duelo amistoso**: te enfrentas en tiempo real a otro Usuario que conoce el número de sala. Los dos dispositivos se conectan directamente; los detalles siguen la Política de privacidad.
-4. **Chat**: los Usuarios del mismo idioma intercambian mensajes. No se pueden enviar mensajes con insultos, publicidad o direcciones web. Los Usuarios pueden denunciar un mensaje o bloquear a su autor. Los mensajes denunciados por varios Usuarios se ocultan y es posible que su autor no pueda usar el chat durante un tiempo.
-5. El Operador puede cambiar o terminar partes del Servicio, como sectas, personajes, artes marciales, probabilidades y reglas del torneo, y anuncia con antelación los cambios que afecten mucho a los Usuarios.
-6. El Servicio puede detenerse temporalmente por mantenimiento, fallos o problemas de red.
+1. El Servicio ofrece conquista de sectas, sorteos de personajes y de artes marciales, entrenamiento, el Torneo de Artes Marciales, duelos amistosos, chat y más. Las compras, el Torneo de Artes Marciales, los duelos amistosos y el chat requieren conexión a internet.
+2. **Rivales del Torneo de Artes Marciales**: el torneo busca primero a otro Usuario para que os enfrentéis en tiempo real. Si no hay nadie disponible, puede emparejarte con un rival de IA creado por el juego. Los rivales de IA se muestran con el mismo aspecto y apodo que las personas y no se indican como IA, y la puntuación se otorga exactamente igual que en los duelos con personas. En la clasificación también aparecen luchadores virtuales creados por el juego.
+3. **Desconexiones en el torneo**: si pierdes la conexión durante más de 10 segundos o cierras la app en un duelo del torneo, cuenta como derrota, aunque el rival sea una IA. Si los resultados de los dos Usuarios no coinciden, o no se puede determinar el resultado por un problema del servidor, el duelo puede anularse.
+4. **Duelo amistoso**: te enfrentas en tiempo real a otro Usuario que conoce el número de sala. Los dos dispositivos se conectan directamente; los detalles siguen la Política de privacidad.
+5. **Chat**: los Usuarios del mismo idioma intercambian mensajes. No se pueden enviar mensajes con insultos, publicidad o direcciones web. Los Usuarios pueden denunciar un mensaje o bloquear a su autor. Los mensajes denunciados por varios Usuarios se ocultan y es posible que su autor no pueda usar el chat durante un tiempo.
+6. El Operador puede cambiar o terminar partes del Servicio, como sectas, personajes, artes marciales, probabilidades y reglas del torneo, y anuncia con antelación los cambios que afecten mucho a los Usuarios.
+7. El Servicio puede detenerse temporalmente por mantenimiento, fallos o problemas de red.
 
 ## Artículo 6 (Sorteos y probabilidades)
 
@@ -52,7 +53,7 @@ Estos Términos establecen los derechos, obligaciones y responsabilidades de DDD
 Los Usuarios no deben:
 
 1. Aprovechar vulnerabilidades, modificar la app o usar medios automatizados para obtener moneda, Productos o puntuaciones del torneo
-2. Acosar al rival en los duelos amistosos o interferir en el funcionamiento normal del Servicio
+2. Acosar al rival en el torneo o en los duelos amistosos, manipular los resultados o interferir en el funcionamiento normal del Servicio
 3. Publicar en el chat insultos, discriminación, contenido sexual, amenazas, publicidad, estafas o información personal de otras personas, o acosar a otros Usuarios
 4. Vender o ceder cuentas, moneda o Productos a otras personas
 

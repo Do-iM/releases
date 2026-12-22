@@ -35,12 +35,13 @@ These Terms set out the rights, obligations and responsibilities of DDD (the "Op
 
 ## Article 5 (The Service)
 
-1. The Service provides sect conquest, character and martial arts draws, training, the Martial Arts Tournament, friendly duels, chat and more. Purchases, friendly duels and chat require an internet connection.
-2. **Opponents in the Martial Arts Tournament**: When you look for an opponent in the tournament and no one is available to duel, you may be paired with an AI built from recorded habits of real people. AI opponents appear with the same look and nickname as people, and scores are given exactly as in duels with people.
-3. **Friendly duel**: You duel in real time with another User who knows the room number. The two devices connect directly; details follow the Privacy Policy.
-4. **Chat**: Users of the same language exchange messages. Messages containing abusive language, ads or web addresses cannot be sent. Users can report a message or block its author. Messages reported by several Users are hidden, and the author may be blocked from chat for a while.
-5. The Operator may change or end parts of the Service, such as sects, characters, martial arts, chances and tournament rules, and announces changes that greatly affect Users in advance.
-6. The Service may pause temporarily for maintenance, outages or network problems.
+1. The Service provides sect conquest, character and martial arts draws, training, the Martial Arts Tournament, friendly duels, chat and more. Purchases, the Martial Arts Tournament, friendly duels and chat require an internet connection.
+2. **Opponents in the Martial Arts Tournament**: The tournament first looks for another User for you to duel in real time. If no one is available, you may be paired with an AI opponent made by the game. AI opponents appear with the same look and nickname as people and are not labeled as AI, and scores are given exactly as in duels with people. The rankings also include virtual fighters made by the game.
+3. **Disconnecting in the tournament**: If your connection is lost for more than 10 seconds or you close the app during a tournament duel, it counts as a loss, even against an AI opponent. If the results from the two Users do not match, or the outcome cannot be determined because of a server problem, the duel may be voided.
+4. **Friendly duel**: You duel in real time with another User who knows the room number. The two devices connect directly; details follow the Privacy Policy.
+5. **Chat**: Users of the same language exchange messages. Messages containing abusive language, ads or web addresses cannot be sent. Users can report a message or block its author. Messages reported by several Users are hidden, and the author may be blocked from chat for a while.
+6. The Operator may change or end parts of the Service, such as sects, characters, martial arts, chances and tournament rules, and announces changes that greatly affect Users in advance.
+7. The Service may pause temporarily for maintenance, outages or network problems.
 
 ## Article 6 (Draws and chances)
 
@@ -52,7 +53,7 @@ These Terms set out the rights, obligations and responsibilities of DDD (the "Op
 Users must not:
 
 1. Exploit vulnerabilities, modify the app or use automated means to obtain currency, Products or tournament scores
-2. Harass opponents in friendly duels or interfere with the normal operation of the Service
+2. Harass opponents in the tournament or friendly duels, manipulate results, or interfere with the normal operation of the Service
 3. Post insults, discrimination, sexual content, threats, ads, scams or other people's personal information in chat, or harass other Users
 4. Sell or transfer accounts, currency or Products to others
 

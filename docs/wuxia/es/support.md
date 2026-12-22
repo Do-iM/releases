@@ -24,7 +24,10 @@ Vuelve a abrir la app con conexión a internet. Las compras que no se recibieron
 En un dispositivo con la sesión iniciada en la cuenta de la tienda (Google Play o App Store) con la que compraste el Fondo de crecimiento, abre la app con conexión a internet y se volverá a aplicar. Los 1.000 de jade que se entregaron al instante en la compra no se entregan de nuevo.
 
 **¿Los rivales del Torneo de Artes Marciales son personas?**
-Si no hay nadie con quien duelar, puede emparejarte con una IA creada a partir de los hábitos registrados de personas reales. Los rivales de IA se muestran con el mismo aspecto y apodo que las personas.
+El torneo busca primero a otro jugador. Si no hay nadie disponible, te enfrentas a un rival de IA creado por el juego. Los rivales de IA se muestran con el mismo aspecto y apodo que las personas.
+
+**¿Qué pasa si pierdo la conexión durante un duelo del torneo?**
+Si vuelves en 10 segundos, el duelo continúa. Si tardas más o cierras la app, cuenta como derrota, aunque el rival sea una IA.
 
 **Mi duelo amistoso no se conecta.**
 Comprueba que los dos dispositivos tengan conexión a internet y que hayas introducido el mismo número de sala.

@@ -35,12 +35,13 @@ Estes Termos definem os direitos, deveres e responsabilidades da DDD (a "Operado
 
 ## Artigo 5 (O Serviço)
 
-1. O Serviço oferece conquista de seitas, sorteios de personagens e de artes marciais, treinamento, o Torneio de Artes Marciais, duelos amistosos, chat e mais. Compras, duelos amistosos e chat exigem conexão com a internet.
-2. **Oponentes do Torneio de Artes Marciais**: ao procurar um oponente no torneio, se não houver ninguém para duelar, você pode ser pareado com uma IA criada a partir dos hábitos registrados de pessoas reais. Os oponentes de IA aparecem com o mesmo visual e apelido das pessoas, e a pontuação é dada exatamente como nos duelos com pessoas.
-3. **Duelo Amistoso**: você duela em tempo real com outro Usuário que sabe o número da sala. Os dois aparelhos se conectam diretamente; os detalhes seguem a Política de Privacidade.
-4. **Chat**: Usuários do mesmo idioma trocam mensagens. Mensagens com ofensas, anúncios ou endereços da web não podem ser enviadas. O Usuário pode denunciar uma mensagem ou bloquear quem a escreveu. Mensagens denunciadas por vários Usuários são ocultadas, e quem as escreveu pode ficar um tempo sem usar o chat.
-5. A Operadora pode alterar ou encerrar partes do Serviço, como seitas, personagens, artes marciais, probabilidades e regras do torneio, e avisa com antecedência as mudanças que afetem muito os Usuários.
-6. O Serviço pode parar temporariamente por manutenção, falhas ou problemas de rede.
+1. O Serviço oferece conquista de seitas, sorteios de personagens e de artes marciais, treinamento, o Torneio de Artes Marciais, duelos amistosos, chat e mais. Compras, o Torneio de Artes Marciais, duelos amistosos e chat exigem conexão com a internet.
+2. **Oponentes do Torneio de Artes Marciais**: o torneio procura primeiro outro Usuário para duelar com você em tempo real. Se não houver ninguém disponível, você pode ser pareado com um oponente de IA criado pelo jogo. Os oponentes de IA aparecem com o mesmo visual e apelido das pessoas e não são indicados como IA, e a pontuação é dada exatamente como nos duelos com pessoas. A classificação também inclui lutadores virtuais criados pelo jogo.
+3. **Queda de conexão no torneio**: se a sua conexão cair por mais de 10 segundos ou você fechar o app durante um duelo do torneio, isso conta como derrota, mesmo contra um oponente de IA. Se os resultados dos dois Usuários não coincidirem, ou se não for possível definir o resultado por um problema no servidor, o duelo poderá ser anulado.
+4. **Duelo Amistoso**: você duela em tempo real com outro Usuário que sabe o número da sala. Os dois aparelhos se conectam diretamente; os detalhes seguem a Política de Privacidade.
+5. **Chat**: Usuários do mesmo idioma trocam mensagens. Mensagens com ofensas, anúncios ou endereços da web não podem ser enviadas. O Usuário pode denunciar uma mensagem ou bloquear quem a escreveu. Mensagens denunciadas por vários Usuários são ocultadas, e quem as escreveu pode ficar um tempo sem usar o chat.
+6. A Operadora pode alterar ou encerrar partes do Serviço, como seitas, personagens, artes marciais, probabilidades e regras do torneio, e avisa com antecedência as mudanças que afetem muito os Usuários.
+7. O Serviço pode parar temporariamente por manutenção, falhas ou problemas de rede.
 
 ## Artigo 6 (Sorteios e probabilidades)
 
@@ -52,7 +53,7 @@ Estes Termos definem os direitos, deveres e responsabilidades da DDD (a "Operado
 O Usuário não pode:
 
 1. Explorar falhas, modificar o app ou usar meios automatizados para obter moeda, Produtos ou pontuações do torneio
-2. Assediar o oponente nos duelos amistosos ou atrapalhar o funcionamento normal do Serviço
+2. Assediar o oponente no torneio ou nos duelos amistosos, manipular resultados ou atrapalhar o funcionamento normal do Serviço
 3. Publicar no chat ofensas, discriminação, conteúdo sexual, ameaças, anúncios, golpes ou informações pessoais de outras pessoas, ou assediar outros Usuários
 4. Vender ou transferir contas, moeda ou Produtos a outras pessoas
 

@@ -35,12 +35,13 @@ Diese Bedingungen regeln die Rechte, Pflichten und Verantwortlichkeiten von DDD 
 
 ## Artikel 5 (Der Dienst)
 
-1. Der Dienst bietet Sekten-Eroberung, Charakter- und Kampfkunst-Ziehungen, Training, das Kampfkunstturnier, Freundschaftsduelle, Chat und mehr. Für Käufe, Freundschaftsduelle und den Chat ist eine Internetverbindung erforderlich.
-2. **Gegner im Kampfkunstturnier**: Wenn du im Turnier einen Gegner suchst und niemand zum Duell bereitsteht, kann dir eine KI zugeteilt werden, die aus aufgezeichneten Gewohnheiten echter Menschen erstellt wurde. KI-Gegner erscheinen mit demselben Aussehen und Spitznamen wie Menschen, und Punkte werden genauso vergeben wie bei Duellen gegen Menschen.
-3. **Freundschaftsduell**: Du duellierst dich in Echtzeit mit einem anderen Nutzer, der die Raumnummer kennt. Die beiden Geräte verbinden sich direkt; Einzelheiten regelt die Datenschutzerklärung.
-4. **Chat**: Nutzer derselben Sprache tauschen Nachrichten aus. Nachrichten mit Beleidigungen, Werbung oder Internetadressen können nicht gesendet werden. Nutzer können eine Nachricht melden oder ihren Verfasser blockieren. Nachrichten, die mehrere Nutzer gemeldet haben, werden ausgeblendet, und der Verfasser kann eine Zeit lang vom Chat ausgeschlossen werden.
-5. Der Betreiber kann Teile des Dienstes wie Sekten, Charaktere, Kampfkünste, Chancen und Turnierregeln ändern oder einstellen und kündigt Änderungen mit großer Auswirkung auf die Nutzer vorab an.
-6. Der Dienst kann wegen Wartung, Störungen oder Netzproblemen vorübergehend ausfallen.
+1. Der Dienst bietet Sekten-Eroberung, Charakter- und Kampfkunst-Ziehungen, Training, das Kampfkunstturnier, Freundschaftsduelle, Chat und mehr. Für Käufe, das Kampfkunstturnier, Freundschaftsduelle und den Chat ist eine Internetverbindung erforderlich.
+2. **Gegner im Kampfkunstturnier**: Das Turnier sucht zuerst einen anderen Nutzer für ein Duell in Echtzeit. Ist niemand verfügbar, kann dir ein vom Spiel erstellter KI-Gegner zugeteilt werden. KI-Gegner erscheinen mit demselben Aussehen und Spitznamen wie Menschen und werden nicht als KI gekennzeichnet; Punkte werden genauso vergeben wie bei Duellen gegen Menschen. Auch in der Rangliste erscheinen vom Spiel erstellte virtuelle Kämpfer.
+3. **Verbindungsabbruch im Turnier**: Wenn deine Verbindung in einem Turnierduell länger als 10 Sekunden unterbrochen ist oder du die App schließt, gilt das als Niederlage, auch gegen einen KI-Gegner. Stimmen die Ergebnisse der beiden Nutzer nicht überein oder lässt sich das Ergebnis wegen eines Serverproblems nicht feststellen, kann das Duell für ungültig erklärt werden.
+4. **Freundschaftsduell**: Du duellierst dich in Echtzeit mit einem anderen Nutzer, der die Raumnummer kennt. Die beiden Geräte verbinden sich direkt; Einzelheiten regelt die Datenschutzerklärung.
+5. **Chat**: Nutzer derselben Sprache tauschen Nachrichten aus. Nachrichten mit Beleidigungen, Werbung oder Internetadressen können nicht gesendet werden. Nutzer können eine Nachricht melden oder ihren Verfasser blockieren. Nachrichten, die mehrere Nutzer gemeldet haben, werden ausgeblendet, und der Verfasser kann eine Zeit lang vom Chat ausgeschlossen werden.
+6. Der Betreiber kann Teile des Dienstes wie Sekten, Charaktere, Kampfkünste, Chancen und Turnierregeln ändern oder einstellen und kündigt Änderungen mit großer Auswirkung auf die Nutzer vorab an.
+7. Der Dienst kann wegen Wartung, Störungen oder Netzproblemen vorübergehend ausfallen.
 
 ## Artikel 6 (Ziehungen und Chancen)
 
@@ -52,7 +53,7 @@ Diese Bedingungen regeln die Rechte, Pflichten und Verantwortlichkeiten von DDD 
 Nutzer dürfen nicht:
 
 1. Schwachstellen ausnutzen, die App verändern oder automatisierte Mittel einsetzen, um Währung, Produkte oder Turnierpunkte zu erhalten
-2. in Freundschaftsduellen Gegner belästigen oder den normalen Betrieb des Dienstes stören
+2. im Turnier oder in Freundschaftsduellen Gegner belästigen, Ergebnisse manipulieren oder den normalen Betrieb des Dienstes stören
 3. im Chat Beleidigungen, Diskriminierung, sexuelle Inhalte, Drohungen, Werbung, Betrug oder persönliche Daten anderer veröffentlichen oder andere Nutzer belästigen
 4. Konten, Währung oder Produkte an andere verkaufen oder übertragen
 

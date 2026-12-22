@@ -16,13 +16,14 @@ Dies ist eine Übersetzung des koreanischen Originals. Bei Abweichungen gilt die
 
 ## 1. Welche Daten wir erheben und wie
 
-Der Dienst legt beim ersten Öffnen ohne Registrierung ein Gastkonto an. Er fragt nicht nach deinem Namen, deiner E-Mail-Adresse oder Telefonnummer. Bei Gästen wird der Spielfortschritt (Charaktere, Kampfkünste, Währung, Sekten-Eroberung, Turnierdaten, Spitzname) nur auf deinem Gerät gespeichert. Wenn du in den Einstellungen ein Google- oder Apple-Konto verknüpfst, wird der Spielfortschritt auch auf dem Server gespeichert, damit du auf einem anderen Gerät weiterspielen kannst.
+Der Dienst legt beim ersten Öffnen ohne Registrierung ein Gastkonto an. Er fragt nicht nach deinem Namen, deiner E-Mail-Adresse oder Telefonnummer. Bei Gästen wird der Spielfortschritt (Charaktere, Kampfkünste, Währung, Sekten-Eroberung, Turnierdaten, Spitzname) nur auf deinem Gerät gespeichert. Aufzeichnungen über die Gegnersuche und die Duelle gegen andere Nutzer im Turnier werden jedoch auf dem Server gespeichert. Wenn du in den Einstellungen ein Google- oder Apple-Konto verknüpfst, wird der Spielfortschritt auch auf dem Server gespeichert, damit du auf einem anderen Gerät weiterspielen kannst.
 
 | Daten | Erforderlich | Beschreibung |
 |---|---|---|
 | Kontokennung (ein zufälliger Wert) | Erforderlich (automatisch) | Wird mit dem Gastkonto erzeugt. Kaufdaten werden mit diesem Konto verknüpft. |
 | Kaufdaten (Produkt, Transaktionsnummer des Stores, vergebenes Jade, Kaufzeitpunkt, Zeitpunkt des Erhalts) | Wenn du etwas kaufst | Um gekaufte Produkte im Spiel anzuwenden, zu verhindern, dass derselbe Kauf zweimal angewendet wird, und Fragen zur Erstattung zu beantworten. |
-| Verbindungsdaten für Freundschaftsduelle (Raumnummer, Verbindungssignal, IP-Adresse) | Wenn du ein Freundschaftsduell spielst | Siehe Abschnitt 3 unten. Der Betreiber speichert den Inhalt des Duells nicht. |
+| Verbindungsdaten für Echtzeitduelle (Raum- oder Duellnummer, Verbindungssignal, IP-Adresse) | Wenn du das Turnier oder ein Freundschaftsduell spielst | Siehe Abschnitt 3 unten. Der Betreiber speichert den Inhalt des Duells nicht. |
+| Turnierdaten (Kontokennung, Spitzname, Spielstärke, Kampfkraft, Gegner, Ergebnis, Zeitpunkt des Duells) | Wenn du das Turnier spielst | Damit finden wir Gegner mit ähnlicher Spielstärke, gleichen die Ergebnisse beider Spieler ab und vermeiden, dass du immer wieder auf denselben Gegner triffst. |
 | Daten des verknüpften Kontos (Kontokennung, E-Mail-Adresse, Name und Adresse des Profilbilds, die Google oder Apple bereitstellt) | Wenn du ein Konto verknüpfst | Um dich mit dem verknüpften Konto anzumelden. E-Mail-Adresse, Name und Bildadresse erhalten wir nur, wenn Google oder Apple sie bereitstellt. |
 | Spielfortschritt | Wenn du ein Konto verknüpfst | Wird auf dem Server gespeichert, damit du auf einem anderen Gerät weiterspielen kannst. |
 | Chat (gesendete Nachrichten, Spitzname, Sekte deines Hauptcharakters, Sprache, Sendezeitpunkt, Meldungen) | Wenn du den Chat nutzt | Um Nachrichten im Chatraum anzuzeigen, Beleidigungen und Werbung zu blockieren und Meldungen zu bearbeiten. |
@@ -34,7 +35,7 @@ Der Betreiber erhebt keine Ausweisnummern, Telefonnummern, Standortdaten oder Za
 
 - Um ein Gastkonto anzulegen und gekaufte Produkte im Spiel anzuwenden
 - Um Käufe zu bestätigen und Fragen zu Wiederherstellung und Erstattung zu beantworten
-- Um in Freundschaftsduellen zwei Geräte zu verbinden
+- Um im Turnier und in Freundschaftsduellen Gegner zu finden und zwei Geräte zu verbinden
 - Um dich mit einem verknüpften Konto anzumelden und deinen Fortschritt auf einem anderen Gerät fortzusetzen
 - Um Chatnachrichten anzuzeigen, Beleidigungen und Werbung zu blockieren und Meldungen zu bearbeiten
 - Um Fehler zu untersuchen, Missbrauch zu verhindern und den Dienst zu verbessern
@@ -42,12 +43,12 @@ Der Betreiber erhebt keine Ausweisnummern, Telefonnummern, Standortdaten oder Za
 ## 3. Für andere Nutzer sichtbare Daten
 
 - **Freundschaftsduell**: Wenn du mit einer Raumnummer gegen einen anderen Nutzer antrittst, verbinden sich die beiden Geräte direkt. Dabei kann deine IP-Adresse für das Gerät des Gegners sichtbar sein, und dein Spitzname, dein Hauptcharakter mit Outfit und dein Level erscheinen auf seinem Bildschirm. Ist keine direkte Verbindung möglich, läuft sie über einen Relay-Server von Cloudflare. Der Betreiber und der Relay-Server speichern den Inhalt des Duells nicht.
-- **Kampfkunstturnier**: Die Gegner im Turnier sind derzeit eine KI, die aus aufgezeichneten Gewohnheiten echter Menschen erstellt wurde; deine Daten werden anderen Nutzern nicht angezeigt.
+- **Kampfkunstturnier**: Wirst du einem anderen Nutzer zugeteilt, verbinden sich die beiden Geräte direkt. Dabei kann deine IP-Adresse für das Gerät des Gegners sichtbar sein, und dein Spitzname, dein Hauptcharakter mit Outfit, dein Level und dein Rang erscheinen auf seinem Bildschirm. Ist keine direkte Verbindung möglich, läuft sie über einen Relay-Server von Cloudflare. Der Inhalt des Duells wird nicht gespeichert, nur das Ergebnis. Ist niemand verfügbar, trittst du gegen einen vom Spiel erstellten KI-Gegner an; deine Daten werden dann anderen Nutzern nicht angezeigt.
 - **Chat**: Deine gesendeten Nachrichten, dein Spitzname, die Sekte deines Hauptcharakters und der Sendezeitpunkt sind für alle Nutzer im Chatraum derselben Sprache sichtbar. Schreibe keine persönlichen Daten wie Telefonnummern in den Chat. Nachrichten, die mehrere Nutzer gemeldet haben, werden ausgeblendet.
 
 ## 4. Aufbewahrung und Löschung
 
-Wenn du dein Konto unter Einstellungen > Konto löschen löschst, werden deine personenbezogenen Daten unverzüglich vernichtet. Auch der auf dem Server gespeicherte Spielfortschritt und deine Chatnachrichten werden gelöscht. Die folgenden Daten werden für den angegebenen Zeitraum aufbewahrt und danach vernichtet.
+Wenn du dein Konto unter Einstellungen > Konto löschen löschst, werden deine personenbezogenen Daten unverzüglich vernichtet. Auch der auf dem Server gespeicherte Spielfortschritt, deine Turnierdaten und deine Chatnachrichten werden gelöscht. Die folgenden Daten werden für den angegebenen Zeitraum aufbewahrt und danach vernichtet.
 
 | Aufbewahrte Daten | Zeitraum | Grundlage |
 |---|---|---|
@@ -65,11 +66,11 @@ Der Betreiber beauftragt die folgenden Unternehmen mit der Verarbeitung personen
 
 | Empfänger | Zweck | Übermittelte Daten | Land | Aufbewahrung |
 |---|---|---|---|---|
-| Supabase, Inc. (Infrastruktur: Amazon Web Services) | Datenbank, Anmeldung, Serverfunktionen, Chat und Verbindungssignal für Freundschaftsduelle | Daten aus Abschnitt 1 | Republik Korea (AWS-Region Seoul). Mitarbeitende in den USA und Singapur können für den Support zugreifen | Bis zur Kontolöschung oder zum Vertragsende |
-| Cloudflare, Inc. | Relay für Freundschaftsduelle (nur wenn keine direkte Verbindung möglich ist) | IP-Adresse, während des Duells ausgetauschte Daten | Das Land, in dem der dir nächste Cloudflare-Server steht (USA usw.) | Keine Speicherung (nur während der Weiterleitung) |
+| Supabase, Inc. (Infrastruktur: Amazon Web Services) | Datenbank, Anmeldung, Serverfunktionen, Chat, Gegnersuche und Ergebnisse im Turnier sowie Verbindungssignal für Echtzeitduelle | Daten aus Abschnitt 1 | Republik Korea (AWS-Region Seoul). Mitarbeitende in den USA und Singapur können für den Support zugreifen | Bis zur Kontolöschung oder zum Vertragsende |
+| Cloudflare, Inc. | Relay für Turnier und Freundschaftsduelle (nur wenn keine direkte Verbindung möglich ist) | IP-Adresse, während des Duells ausgetauschte Daten | Das Land, in dem der dir nächste Cloudflare-Server steht (USA usw.) | Keine Speicherung (nur während der Weiterleitung) |
 
 - Wann und wie: bei jeder Nutzung des Dienstes über eine verschlüsselte Verbindung (HTTPS, bei Duellen DTLS).
-- Wenn du nicht möchtest, dass deine Daten ins Ausland übermittelt werden, kannst du auf Freundschaftsduelle verzichten oder den Dienst nicht mehr nutzen und dein Konto löschen.
+- Wenn du nicht möchtest, dass deine Daten ins Ausland übermittelt werden, kannst du auf das Turnier und Freundschaftsduelle verzichten oder den Dienst nicht mehr nutzen und dein Konto löschen.
 
 ## 6. Weitergabe an Dritte
 

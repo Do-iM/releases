@@ -24,7 +24,10 @@ Ja, wenn du unter Einstellungen > Konto ein Google- oder Apple-Konto verknüpfst
 Öffne die App mit Internetverbindung auf einem Gerät, das mit dem Store-Konto (Google Play oder App Store) angemeldet ist, mit dem du den Wachstumsfonds gekauft hast, dann gilt er wieder. Die 1.000 Jade, die beim Kauf sofort vergeben wurden, werden nicht noch einmal vergeben.
 
 **Sind die Gegner im Kampfkunstturnier echte Menschen?**
-Steht niemand zum Duell bereit, kann dir eine KI zugeteilt werden, die aus aufgezeichneten Gewohnheiten echter Menschen erstellt wurde. KI-Gegner erscheinen mit demselben Aussehen und Spitznamen wie Menschen.
+Das Turnier sucht zuerst einen anderen Spieler. Ist niemand verfügbar, trittst du gegen einen vom Spiel erstellten KI-Gegner an. KI-Gegner erscheinen mit demselben Aussehen und Spitznamen wie Menschen.
+
+**Was passiert, wenn während eines Turnierduells die Verbindung abbricht?**
+Bist du innerhalb von 10 Sekunden zurück, geht das Duell weiter. Dauert es länger oder schließt du die App, gilt das als Niederlage, auch gegen einen KI-Gegner.
 
 **Mein Freundschaftsduell verbindet nicht.**
 Prüfe, ob beide Geräte mit dem Internet verbunden sind und ob du dieselbe Raumnummer eingegeben hast.

@@ -16,13 +16,14 @@ Esta é uma tradução do original em coreano. Em caso de diferença, prevalece 
 
 ## 1. Informações que coletamos e como
 
-O Serviço cria uma conta de convidado na primeira vez que você o abre, sem cadastro. Ele não pede seu nome, e-mail nem telefone. Para convidados, o progresso do jogo (personagens, artes marciais, moeda, conquista de seitas, registros do torneio, apelido) fica só no seu aparelho. Se você vincular uma conta do Google ou da Apple em Configurações, o progresso também é guardado no servidor para que você possa continuar em outro aparelho.
+O Serviço cria uma conta de convidado na primeira vez que você o abre, sem cadastro. Ele não pede seu nome, e-mail nem telefone. Para convidados, o progresso do jogo (personagens, artes marciais, moeda, conquista de seitas, registros do torneio, apelido) fica só no seu aparelho. Porém, os registros da busca por oponentes e dos duelos com outros usuários no torneio ficam no servidor. Se você vincular uma conta do Google ou da Apple em Configurações, o progresso também é guardado no servidor para que você possa continuar em outro aparelho.
 
 | Item | Obrigatório | Descrição |
 |---|---|---|
 | Identificador da conta (um valor aleatório) | Obrigatório (automático) | Criado com a conta de convidado. Os registros de compra são vinculados a esta conta. |
 | Registros de compra (produto, número da transação na loja, jade entregue, hora da compra, hora do recebimento) | Se você comprar algo | Para aplicar no jogo os produtos comprados, evitar que a mesma compra seja aplicada duas vezes e responder pedidos de reembolso. |
-| Informações de conexão do Duelo Amistoso (número da sala, sinal de conexão, endereço IP) | Se você jogar um Duelo Amistoso | Veja a seção 3 abaixo. O Operador não guarda o conteúdo do duelo. |
+| Informações de conexão dos duelos em tempo real (número da sala ou do duelo, sinal de conexão, endereço IP) | Se você jogar o torneio ou um Duelo Amistoso | Veja a seção 3 abaixo. O Operador não guarda o conteúdo do duelo. |
+| Registros do torneio (identificador da conta, apelido, pontuação de habilidade, poder de combate, oponente, resultado, horário do duelo) | Se você jogar o torneio | Usados para encontrar oponentes de nível parecido, comparar os resultados dos dois jogadores e evitar que você enfrente o mesmo oponente repetidamente. |
 | Informações da conta vinculada (identificador da conta, e-mail, nome e endereço da foto de perfil fornecidos pelo Google ou pela Apple) | Se você vincular uma conta | Para entrar com a conta vinculada. O e-mail, o nome e o endereço da foto só são recebidos quando o Google ou a Apple os fornece. |
 | Progresso do jogo | Se você vincular uma conta | Guardado no servidor para que você possa continuar em outro aparelho. |
 | Chat (mensagens enviadas, apelido, seita do seu personagem principal, idioma, hora do envio, registros de denúncias) | Se você usar o chat | Para mostrar as mensagens na sala, bloquear ofensas e anúncios e tratar as denúncias. |
@@ -34,7 +35,7 @@ O Operador não coleta números de documentos de identidade, números de telefon
 
 - Para criar uma conta de convidado e aplicar no jogo os produtos comprados
 - Para confirmar compras e responder pedidos de restauração e reembolso
-- Para conectar dois aparelhos em um Duelo Amistoso
+- Para encontrar oponentes e conectar dois aparelhos no torneio e nos duelos amistosos
 - Para entrar com uma conta vinculada e permitir que você continue seu progresso em outro aparelho
 - Para mostrar as mensagens do chat, bloquear ofensas e anúncios e tratar as denúncias
 - Para investigar erros, evitar abusos e melhorar o Serviço
@@ -42,12 +43,12 @@ O Operador não coleta números de documentos de identidade, números de telefon
 ## 3. Informações visíveis para outros usuários
 
 - **Duelo Amistoso**: ao duelar com outro usuário usando um número de sala, os dois aparelhos se conectam diretamente. Seu endereço IP pode ficar visível para o aparelho do outro jogador, e seu apelido, seu personagem principal com o visual e seu nível aparecem na tela dele. Se a conexão direta não for possível, a conexão passa por um servidor de retransmissão da Cloudflare. O Operador e o servidor de retransmissão não guardam o conteúdo do duelo.
-- **Torneio de Artes Marciais**: os oponentes atuais do torneio são uma IA criada a partir dos hábitos registrados de pessoas reais, e suas informações não são mostradas a outros usuários.
+- **Torneio de Artes Marciais**: quando você é pareado com outro usuário, os dois aparelhos se conectam diretamente. Seu endereço IP pode ficar visível para o aparelho do outro jogador, e seu apelido, seu personagem principal com o visual, seu nível e sua classificação aparecem na tela dele. Se a conexão direta não for possível, a conexão passa por um servidor de retransmissão da Cloudflare. O conteúdo do duelo não é guardado; apenas o resultado é. Se não houver ninguém disponível, você enfrenta um oponente de IA criado pelo jogo, e suas informações não são mostradas a outros usuários.
 - **Chat**: as mensagens que você envia, seu apelido, a seita do seu personagem principal e a hora do envio ficam visíveis para todos os usuários da sala do mesmo idioma. Não escreva no chat informações pessoais como números de telefone. Mensagens denunciadas por vários usuários são ocultadas.
 
 ## 4. Retenção e exclusão
 
-Quando você exclui sua conta em Configurações > Excluir conta, suas informações pessoais são destruídas sem demora. O progresso do jogo guardado no servidor e suas mensagens do chat também são apagados. As informações abaixo são guardadas pelo prazo indicado e depois destruídas.
+Quando você exclui sua conta em Configurações > Excluir conta, suas informações pessoais são destruídas sem demora. O progresso do jogo guardado no servidor, seus registros do torneio e suas mensagens do chat também são apagados. As informações abaixo são guardadas pelo prazo indicado e depois destruídas.
 
 | Informação guardada | Prazo | Base |
 |---|---|---|
@@ -65,11 +66,11 @@ O Operador confia o tratamento de informações pessoais às seguintes empresas 
 
 | Destinatário | Finalidade | Itens transferidos | País | Retenção |
 |---|---|---|---|---|
-| Supabase, Inc. (infraestrutura: Amazon Web Services) | Banco de dados, login, funções do servidor, chat e sinal de conexão do Duelo Amistoso | Itens da seção 1 | República da Coreia (região da AWS em Seul). Funcionários nos EUA e em Singapura podem acessar para suporte | Até a exclusão da conta ou o fim do contrato |
-| Cloudflare, Inc. | Retransmissão do Duelo Amistoso (somente quando a conexão direta não é possível) | Endereço IP, dados trocados durante o duelo | País onde fica o servidor da Cloudflare mais próximo de você (EUA etc.) | Não são guardados (somente durante a retransmissão) |
+| Supabase, Inc. (infraestrutura: Amazon Web Services) | Banco de dados, login, funções do servidor, chat, busca de oponentes e resultados do torneio, e sinal de conexão dos duelos em tempo real | Itens da seção 1 | República da Coreia (região da AWS em Seul). Funcionários nos EUA e em Singapura podem acessar para suporte | Até a exclusão da conta ou o fim do contrato |
+| Cloudflare, Inc. | Retransmissão do torneio e do Duelo Amistoso (somente quando a conexão direta não é possível) | Endereço IP, dados trocados durante o duelo | País onde fica o servidor da Cloudflare mais próximo de você (EUA etc.) | Não são guardados (somente durante a retransmissão) |
 
 - Quando e como: transferidos por uma conexão criptografada (HTTPS; DTLS nos duelos) sempre que você usa o Serviço.
-- Se você não quiser que suas informações sejam transferidas para o exterior, pode não jogar duelos amistosos, ou parar de usar o Serviço e excluir sua conta.
+- Se você não quiser que suas informações sejam transferidas para o exterior, pode não jogar o torneio nem duelos amistosos, ou parar de usar o Serviço e excluir sua conta.
 
 ## 6. Compartilhamento com terceiros
 

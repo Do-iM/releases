@@ -16,13 +16,14 @@ Ceci est une traduction de l’original coréen. En cas de différence, la versi
 
 ## 1. Données collectées et mode de collecte
 
-Le Service crée un compte invité à la première ouverture, sans inscription. Il ne demande ni votre nom, ni votre adresse e-mail, ni votre numéro de téléphone. Pour les invités, la progression du jeu (personnages, arts martiaux, monnaie, conquête des sectes, résultats du tournoi, pseudo) est enregistrée uniquement sur votre appareil. Si vous associez un compte Google ou Apple dans les Réglages, la progression est aussi enregistrée sur le serveur afin que vous puissiez continuer sur un autre appareil.
+Le Service crée un compte invité à la première ouverture, sans inscription. Il ne demande ni votre nom, ni votre adresse e-mail, ni votre numéro de téléphone. Pour les invités, la progression du jeu (personnages, arts martiaux, monnaie, conquête des sectes, résultats du tournoi, pseudo) est enregistrée uniquement sur votre appareil. Toutefois, les données de recherche d’adversaire et des duels contre d’autres utilisateurs dans le tournoi sont conservées sur le serveur. Si vous associez un compte Google ou Apple dans les Réglages, la progression est aussi enregistrée sur le serveur afin que vous puissiez continuer sur un autre appareil.
 
 | Donnée | Obligatoire | Description |
 |---|---|---|
 | Identifiant de compte (une valeur aléatoire) | Obligatoire (automatique) | Créé avec le compte invité. Les données d’achat sont rattachées à ce compte. |
 | Données d’achat (produit, numéro de transaction du store, jades attribués, heure d’achat, heure de réception) | Si vous achetez quelque chose | Pour appliquer dans le jeu les produits achetés, éviter qu’un même achat soit appliqué deux fois et répondre aux demandes de remboursement. |
-| Informations de connexion des duels amicaux (numéro de salle, signal de connexion, adresse IP) | Si vous faites un duel amical | Voir la section 3 ci-dessous. L’Opérateur ne conserve pas le contenu des duels. |
+| Informations de connexion des duels en temps réel (numéro de salle ou de duel, signal de connexion, adresse IP) | Si vous jouez au tournoi ou faites un duel amical | Voir la section 3 ci-dessous. L’Opérateur ne conserve pas le contenu des duels. |
+| Données du tournoi (identifiant de compte, pseudo, score de niveau, puissance de combat, adversaire, résultat, heure du duel) | Si vous jouez au tournoi | Elles servent à trouver des adversaires de niveau proche, à comparer les résultats des deux joueurs et à éviter de vous opposer sans cesse au même adversaire. |
 | Informations du compte associé (identifiant de compte, adresse e-mail, nom et adresse de la photo de profil fournis par Google ou Apple) | Si vous associez un compte | Pour vous connecter avec le compte associé. L’adresse e-mail, le nom et l’adresse de la photo ne sont reçus que si Google ou Apple les fournit. |
 | Progression du jeu | Si vous associez un compte | Enregistrée sur le serveur afin que vous puissiez continuer sur un autre appareil. |
 | Chat (messages envoyés, pseudo, secte de votre personnage principal, langue, heure d’envoi, signalements) | Si vous utilisez le chat | Pour afficher les messages dans le salon, bloquer les insultes et la publicité, et traiter les signalements. |
@@ -34,7 +35,7 @@ L’Opérateur ne collecte ni numéro d’identité, ni numéro de téléphone, 
 
 - Pour créer un compte invité et appliquer dans le jeu les produits achetés
 - Pour confirmer les achats et répondre aux demandes de restauration et de remboursement
-- Pour relier deux appareils lors d’un duel amical
+- Pour trouver des adversaires et relier deux appareils lors du tournoi et des duels amicaux
 - Pour vous connecter avec un compte associé et vous permettre de poursuivre votre progression sur un autre appareil
 - Pour afficher les messages du chat, bloquer les insultes et la publicité, et traiter les signalements
 - Pour analyser les erreurs, prévenir les abus et améliorer le Service
@@ -42,12 +43,12 @@ L’Opérateur ne collecte ni numéro d’identité, ni numéro de téléphone, 
 ## 3. Données visibles par les autres utilisateurs
 
 - **Duel amical** : lorsque vous affrontez un autre utilisateur avec un numéro de salle, les deux appareils se connectent directement. Votre adresse IP peut alors être visible par l’appareil de l’adversaire, et votre pseudo, votre personnage principal avec sa tenue et votre niveau s’affichent sur son écran. Si la connexion directe est impossible, elle passe par un serveur relais de Cloudflare. L’Opérateur et le serveur relais ne conservent pas le contenu des duels.
-- **Tournoi de Duels** : les adversaires actuels du tournoi sont une IA créée à partir des habitudes enregistrées de personnes réelles, et vos données ne sont pas affichées aux autres utilisateurs.
+- **Tournoi de Duels** : lorsque vous êtes jumelé à un autre utilisateur, les deux appareils se connectent directement. Votre adresse IP peut alors être visible par l’appareil de l’adversaire, et votre pseudo, votre personnage principal avec sa tenue, votre niveau et votre rang s’affichent sur son écran. Si la connexion directe est impossible, elle passe par un serveur relais de Cloudflare. Le contenu des duels n’est pas conservé, seul le résultat l’est. Si personne n’est disponible, vous affrontez un adversaire IA créé par le jeu, et vos données ne sont pas affichées aux autres utilisateurs.
 - **Chat** : les messages que vous envoyez, votre pseudo, la secte de votre personnage principal et l’heure d’envoi sont visibles par tous les utilisateurs du salon de la même langue. N’écrivez pas dans le chat d’informations personnelles comme un numéro de téléphone. Les messages signalés par plusieurs utilisateurs sont masqués.
 
 ## 4. Conservation et suppression
 
-Lorsque vous supprimez votre compte dans Réglages > Supprimer le compte, vos données personnelles sont détruites sans délai. La progression du jeu enregistrée sur le serveur et vos messages du chat sont également supprimés. Les données suivantes sont conservées pendant la durée indiquée, puis détruites.
+Lorsque vous supprimez votre compte dans Réglages > Supprimer le compte, vos données personnelles sont détruites sans délai. La progression du jeu enregistrée sur le serveur, vos données du tournoi et vos messages du chat sont également supprimés. Les données suivantes sont conservées pendant la durée indiquée, puis détruites.
 
 | Données conservées | Durée | Fondement |
 |---|---|---|
@@ -65,11 +66,11 @@ L’Opérateur confie le traitement de données personnelles aux sociétés suiv
 
 | Destinataire | Finalité | Données transférées | Pays | Conservation |
 |---|---|---|---|---|
-| Supabase, Inc. (infrastructure : Amazon Web Services) | Base de données, connexion, fonctions serveur, chat et signal de connexion des duels amicaux | Données de la section 1 | République de Corée (région AWS de Séoul). Du personnel aux États-Unis et à Singapour peut y accéder pour le support | Jusqu’à la suppression du compte ou la fin du contrat |
-| Cloudflare, Inc. | Relais des duels amicaux (uniquement lorsque la connexion directe est impossible) | Adresse IP, données échangées pendant le duel | Pays où se trouve le serveur Cloudflare le plus proche de vous (États-Unis, etc.) | Non conservées (uniquement pendant le relais) |
+| Supabase, Inc. (infrastructure : Amazon Web Services) | Base de données, connexion, fonctions serveur, chat, recherche d’adversaires et résultats du tournoi, et signal de connexion des duels en temps réel | Données de la section 1 | République de Corée (région AWS de Séoul). Du personnel aux États-Unis et à Singapour peut y accéder pour le support | Jusqu’à la suppression du compte ou la fin du contrat |
+| Cloudflare, Inc. | Relais du tournoi et des duels amicaux (uniquement lorsque la connexion directe est impossible) | Adresse IP, données échangées pendant le duel | Pays où se trouve le serveur Cloudflare le plus proche de vous (États-Unis, etc.) | Non conservées (uniquement pendant le relais) |
 
 - Quand et comment : transférées via une connexion chiffrée (HTTPS ; DTLS pour les duels) à chaque utilisation du Service.
-- Si vous ne souhaitez pas que vos données soient transférées à l’étranger, vous pouvez ne pas faire de duels amicaux, ou cesser d’utiliser le Service et supprimer votre compte.
+- Si vous ne souhaitez pas que vos données soient transférées à l’étranger, vous pouvez ne pas jouer au tournoi ni faire de duels amicaux, ou cesser d’utiliser le Service et supprimer votre compte.
 
 ## 6. Communication à des tiers
 
