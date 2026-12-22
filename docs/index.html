@@ -33,6 +33,31 @@
         <span class="eyebrow">STUDIO</span>
         <h1>오늘도 뭔가 <em>만드는 중</em></h1>
         <p class="lead">뭐가 나올지는 저희도 몰라요.</p>
+        <script>
+          (() => {
+            const lines = [
+              "뭐가 나올지는 저희도 몰라요.",
+              "다음엔 또 다른 걸지도 몰라요.",
+              "만드는 게 재밌어서요.",
+              "다 되면 여기에 올려 둘게요.",
+              "어제도 그랬어요.",
+              "일단 만들고 생각해요.",
+              "하나만 더 만들고 잘게요.",
+              "이번엔 진짜 금방 끝나요.",
+              "심심할 틈이 없어요.",
+            ];
+            let last = null;
+            try {
+              last = localStorage.getItem("home.lead");
+            } catch {}
+            const rest = lines.filter((line) => line !== last);
+            const line = rest[Math.floor(Math.random() * rest.length)];
+            document.querySelector(".lead").textContent = line;
+            try {
+              localStorage.setItem("home.lead", line);
+            } catch {}
+          })();
+        </script>
         <div class="cta">
           <a class="btn primary" href="#apps">둘러보기</a>
           <a class="btn" href="mailto:contact@dee3.me">contact@dee3.me</a>
