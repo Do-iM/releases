@@ -7,8 +7,8 @@ title: Política de privacidade do Hue Grid
 
 A DDD (o "Operador") valoriza as informações pessoais dos usuários do Hue Grid (o "Serviço") e cumpre a Lei de Proteção de Informações Pessoais da República da Coreia e as demais leis aplicáveis. Esta política explica quais informações o Operador coleta e por quê, como as usa e quando as exclui.
 
-- Data de vigência: 11 de dezembro de 2026
-- Versão: 1
+- Data de vigência: 24 de dezembro de 2026
+- Versão: 2
 
 [한국어](/huegrid/ko/privacy) · [English](/huegrid/privacy) · [日本語](/huegrid/ja/privacy) · [繁體中文](/huegrid/zh-Hant/privacy) · [Español](/huegrid/es/privacy) · **Português** · [Deutsch](/huegrid/de/privacy) · [Français](/huegrid/fr/privacy)
 
@@ -27,6 +27,9 @@ O Serviço cria uma conta de convidado na primeira vez que você o abre, sem cad
 | Registros de compra (produto, número da transação na loja, hora da compra) | Se você comprar algo | Para aplicar 10 dicas, Remover anúncios e Dicas ilimitadas, e responder pedidos de restauração e reembolso. |
 | Registros de anúncios: número de anúncios em tela cheia vistos e a última vez, registros de recompensa de anúncios (número da transação do anúncio, hora) | Se você assistir anúncios | Para dar dicas como recompensa e evitar que os anúncios apareçam com frequência demais. |
 | Identificador de publicidade | Se anúncios forem exibidos (conforme as configurações do aparelho e o consentimento) | Coletado pelo Google AdMob, que exibe os anúncios. Veja a seção 5. |
+| Estatísticas de uso: telas vistas, fases concluídas pela primeira vez e fases deixadas sem terminar (treino ou desafio, número da fase, par de regras, etapas de dica abertas), versão do app, tipo de aparelho (Android, iOS), idioma | Automático | Não são guardadas com sua conta nem com seu endereço IP; são guardadas com o número de instalação abaixo. |
+| Data em que você usou os recursos importantes pela primeira vez: primeira fase de treino concluída, primeiro tabuleiro de desafio concluído, primeira dica aberta, primeira compra, vínculo com Google ou Apple | Automático | Registrada com sua conta e o número de instalação abaixo. Só a data é guardada, sem horário nem conteúdo. |
+| Informações de instalação: um número de instalação aleatório, como o app foi instalado (informações de instalação do Google Play, links criados pelo Operador), informações do dispositivo (versão do sistema, modelo, idioma, fuso horário), os dias em que você abre o app | Automático | Enviadas uma vez na primeira abertura e depois uma vez em cada dia em que você abre o app. Usadas para saber de onde vêm as instalações e se as pessoas voltam. O número de instalação é um valor aleatório que o app guarda no seu dispositivo e é apagado do dispositivo quando você exclui o app. O Operador não lê identificadores de publicidade (ID de publicidade do Android, IDFA do iOS). |
 | Registros de uso do serviço, horários de acesso, endereço IP | Automático | Registrados automaticamente pelo servidor. Usados para investigar erros e evitar abusos. |
 
 Configurações de tela, como se você já viu um tutorial, ficam só no seu aparelho e não são enviadas ao servidor. O Operador não coleta números de documentos de identidade, contatos, localização nem dados de meios de pagamento. Os pagamentos são processados pelo Google Play e pela App Store; o Operador recebe apenas as informações do recibo necessárias para confirmar a transação.
@@ -37,7 +40,8 @@ Configurações de tela, como se você já viu um tutorial, ficam só no seu apa
 - Para você continuar com os mesmos registros em outro aparelho (vínculo com Google ou Apple)
 - Para aplicar compras e responder pedidos de restauração e reembolso
 - Para exibir anúncios e dar recompensas por anúncios
-- Para investigar erros e melhorar o Serviço
+- Para investigar erros e melhorar o Serviço (usamos as estatísticas de uso e as datas em que os recursos importantes foram usados pela primeira vez para ver onde as pessoas param de jogar)
+- Para saber de onde vêm as instalações e se as pessoas voltam (informações de instalação)
 
 ## 3. Informações visíveis para outros usuários
 
@@ -52,8 +56,10 @@ Quando você exclui sua conta em Configurações > Excluir conta, suas informaç
 | Registros de pagamento (produto, valor, número da transação na loja, hora do pagamento) | 6 anos a partir de 1º de janeiro do ano seguinte ao pagamento | Lei de Proteção ao Consumidor no Comércio Eletrônico e Lei-Quadro de Tributos Nacionais da Coreia |
 | Registros de reclamações ou resolução de disputas | 3 anos | Lei de Proteção ao Consumidor no Comércio Eletrônico da Coreia |
 | Registros de acesso | 3 meses | Lei de Proteção do Sigilo das Comunicações da Coreia |
+| Estatísticas de uso, datas em que os recursos importantes foram usados pela primeira vez | 13 meses a partir do registro | Melhoria do Serviço. Quando você exclui sua conta, as datas são desvinculadas dela e permanecem apenas como estatísticas que não podem ser associadas a ninguém. |
+| Informações de instalação | 13 meses a partir do registro | Análise da origem das instalações e do retorno dos usuários. |
 
-Depois da exclusão da conta, os registros de pagamento são desvinculados dela e guardados apenas pelo prazo acima, de forma que não identifica você.
+Depois que você exclui sua conta, os registros de pagamento, as datas em que os recursos importantes foram usados pela primeira vez e as estatísticas de uso são desvinculados da sua conta e mantidos, como estatísticas não vinculadas a nenhuma conta, apenas pelos períodos acima. Somente o número de instalação aleatório permanece com eles.
 
 As informações excluídas são apagadas do banco de dados do servidor de forma que não podem ser recuperadas.
 
@@ -75,7 +81,7 @@ O Operador confia o tratamento de informações pessoais às seguintes empresas 
 O Serviço tem dois tipos de anúncios do Google AdMob: anúncios premiados, que você escolhe assistir quando ficam sem dicas, e anúncios em tela cheia, que às vezes aparecem entre as fases. Quem comprou Remover anúncios não vê anúncios em tela cheia. Ao carregar anúncios, seu aparelho se conecta diretamente ao Google, que coleta informações como o identificador de publicidade, endereço IP, dados do aparelho e interações com anúncios conforme a Política de Privacidade do Google (https://policies.google.com/privacy). Quando você termina um anúncio premiado, o Google envia uma confirmação ao servidor do Operador, junto com o identificador da sua conta. O Operador não envia seus registros de jogo ao Google.
 
 - Nas regiões em que o consentimento é exigido, o app pergunta se você aceita anúncios personalizados na primeira vez que prepara anúncios; se não aceitar, são exibidos anúncios não personalizados.
-- No iOS, aparece um aviso perguntando se você permite o rastreamento; se não permitir, o identificador de publicidade não é compartilhado.
+- A partir da versão 1.1.0, o app para iOS não pede permissão de rastreamento e não compartilha o identificador de publicidade (IDFA).
 - Você pode redefinir o identificador de publicidade ou desativar anúncios personalizados nas configurações do aparelho.
 
 ## 6. Compartilhamento com terceiros
@@ -113,3 +119,6 @@ O Serviço pode ser usado com uma conta de convidado sem informar nome nem conta
 ## 11. Alterações nesta política
 
 Se esta política mudar, as alterações e a data de vigência serão publicadas no app e nesta página antes de entrarem em vigor.
+
+- 11 de dezembro de 2026: primeira vigência ([versão 1](/huegrid/pt-BR/history/privacy/1))
+- 24 de dezembro de 2026: inclusão das estatísticas de uso, das datas em que os recursos importantes foram usados pela primeira vez e das informações de instalação, e correção da descrição do aviso de rastreamento do iOS (versão 2). As informações incluídas são coletadas a partir da versão 1.1.0 do app.

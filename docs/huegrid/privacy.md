@@ -7,8 +7,8 @@ title: Hue Grid Privacy Policy
 
 DDD (the "Operator") values the personal information of users of Hue Grid (the "Service") and complies with the Personal Information Protection Act of Korea and other applicable laws. This policy explains what information the Operator collects and why, how it is used, and when it is deleted.
 
-- Effective date: December 11, 2026
-- Version: 1
+- Effective date: December 24, 2026
+- Version: 2
 
 [한국어](/huegrid/ko/privacy) · **English** · [日本語](/huegrid/ja/privacy) · [繁體中文](/huegrid/zh-Hant/privacy) · [Español](/huegrid/es/privacy) · [Português](/huegrid/pt-BR/privacy) · [Deutsch](/huegrid/de/privacy) · [Français](/huegrid/fr/privacy)
 
@@ -27,6 +27,9 @@ The Service creates a guest account the first time you open it, without signing 
 | Purchase records (product, store transaction ID, time of purchase) | If you buy something | Used to apply 10 hints, Remove ads and Unlimited hints, and to answer restore and refund questions. |
 | Ad records: number of full-screen ads seen and the last time, rewarded ad reward records (ad transaction ID, time) | If you watch ads | Used to give hints as ad rewards and to keep ads from showing too often. |
 | Advertising identifier | If ads are shown (subject to device settings and consent) | Collected by Google AdMob, which shows the ads. See section 5. |
+| Usage statistics: screens viewed, stages cleared for the first time and stages left unfinished (practice or challenge, stage number, rule pair, hint steps opened), app version, device type (Android, iOS), language | Automatic | Not stored with your account or IP address; stored with the install number below. |
+| The date you first used key features: first practice stage cleared, first challenge board cleared, first hint opened, first purchase, linking Google or Apple | Automatic | Recorded with your account and the install number below. Only the date is kept, not the time or any content. |
+| Install information: a random install number, how the app was installed (Google Play install information, links made by the Operator), device information (OS version, model, language, time zone), the days you open the app | Automatic | Sent once at first launch and then once on each day you open the app. Used to see where installs come from and whether people come back. The install number is a random value the app stores on your device and is deleted from the device when you delete the app. The Operator does not read advertising identifiers (Android advertising ID, iOS IDFA). |
 | Service usage logs, access times, IP address | Automatic | Recorded automatically by the server. Used to investigate errors and prevent abuse. |
 
 Screen settings such as whether you have seen a tutorial are stored only on your device and are not sent to the server. The Operator does not collect resident registration numbers, contact details, location, or payment method information. Payments are handled by Google Play and the App Store; the Operator receives only the receipt information needed to confirm a transaction.
@@ -37,7 +40,8 @@ Screen settings such as whether you have seen a tutorial are stored only on your
 - To let you continue with the same records on another device (Google or Apple link)
 - To apply purchases and answer restore and refund questions
 - To show ads and give ad rewards
-- To investigate errors and improve the Service
+- To investigate errors and improve the Service (using usage statistics and the dates key features were first used to see where people stop playing)
+- To see where installs come from and whether people come back (install information)
 
 ## 3. Information visible to other users
 
@@ -52,8 +56,10 @@ When you delete your account in Settings > Delete account, your personal informa
 | Payment records (product, amount, store transaction ID, time of payment) | 6 years from January 1 of the year after payment | Act on the Consumer Protection in Electronic Commerce, Framework Act on National Taxes |
 | Records of consumer complaints or dispute resolution | 3 years | Act on the Consumer Protection in Electronic Commerce |
 | Access logs | 3 months | Protection of Communications Secrets Act |
+| Usage statistics, the dates key features were first used | 13 months from when they were recorded | Improving the Service. When you delete your account, the dates are unlinked from it and remain only as statistics that cannot be traced to anyone. |
+| Install information | 13 months from when it was recorded | Analyzing install sources and return visits. |
 
-After account deletion, payment records are disconnected from the account and kept only for the period above in a form that does not identify you.
+After you delete your account, payment records, the dates key features were first used, and usage statistics are unlinked from your account and kept, as statistics not linked to any account, only for the periods above. Only the random install number stays with them.
 
 Deleted information is erased from the server database so that it cannot be restored.
 
@@ -75,7 +81,7 @@ The Operator entrusts the processing of personal information to the following co
 The Service has two kinds of Google AdMob ads: rewarded ads, which you choose to watch when you run out of hints, and full-screen ads, which sometimes appear between stages. Users who bought Remove ads do not see full-screen ads. When ads load, your device connects directly to Google, and Google collects information such as the advertising identifier, IP address, device information, and interactions with ads under Google's Privacy Policy (https://policies.google.com/privacy). When you finish a rewarded ad, Google sends a reward confirmation to the Operator's server, including your account identifier. The Operator does not send your play records to Google.
 
 - In regions where consent is required, the app asks whether you agree to personalized ads when it first prepares ads; if you do not agree, non-personalized ads are shown.
-- On iOS, a prompt asks whether to allow tracking; if you do not allow it, the advertising identifier is not shared.
+- Starting with version 1.1.0, the iOS app does not ask to allow tracking and does not share the advertising identifier (IDFA).
 - You can reset the advertising identifier or turn off personalized ads in your device settings.
 
 ## 6. Provision to third parties
@@ -113,3 +119,6 @@ The Service can be used with a guest account without giving a name or contact de
 ## 11. Changes to this policy
 
 If this policy changes, the changes and their effective date are posted in the app and on this page before they take effect.
+
+- December 11, 2026: first effective ([version 1](/huegrid/history/privacy/1))
+- December 24, 2026: added usage statistics, the dates key features were first used, and install information, and corrected the description of the iOS tracking prompt (version 2). The added information is collected starting with app version 1.1.0.
