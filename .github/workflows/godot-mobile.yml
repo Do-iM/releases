@@ -1,5 +1,5 @@
 # Godot 게임 모바일 빌드 → Android 는 Play 내부 테스트, iOS 는 TestFlight. 비공개 쪽 godot-release.yml 이 실행한다.
-# 게임 폴더·패키지·버전 확인과 프리셋 값 쓰기는 소스의 scripts/release-prep.sh 가 한다. 엔진 버전은 scripts/godot-version.
+# 게임 폴더·패키지·버전 확인과 프리셋 값 쓰기는 소스의 scripts/release-prep.sh 가 한다. 엔진 버전은 games/<게임>/godot-version, 없으면 scripts/godot-version.
 # 설치 파일은 공개하지 않는다 (Play 업로드 실패 때만 AAB 를 산출물로 1일 보관).
 # Secrets: WORKSPACES_TOKEN, ANDROID_KEYSTORE(jks base64), ANDROID_KEYSTORE_PASSWORD, ANDROID_KEY_PASSWORD, PLAY_SERVICE_ACCOUNT_JSON, APPLE_API_KEY(.p8)
 # Variables: WORKSPACES_REPO, APPLE_TEAM_ID, APPLE_API_KEY_ID, APPLE_API_ISSUER
@@ -78,11 +78,15 @@ jobs:
 
       - name: Install Godot and export templates
         run: |
-          v=$(cat scripts/godot-version)                       # 예: 4.7.2-stable
+          # 게임 폴더에 godot-version 이 있으면 그것, 없으면 공용 버전 (예: 4.7.2-stable, 4.8-stable)
+          v=${GODOT_VERSION:-$(cat "games/$GAME/godot-version" 2>/dev/null || cat scripts/godot-version)}
+          echo "GODOT_VERSION=$v" >> "$GITHUB_ENV"
           base="https://github.com/godotengine/godot/releases/download/$v"
           tmp=$(mktemp -d)
           if [ "$RUNNER_OS" = macOS ]; then
-            curl -fsSL -o "$tmp/g.zip" "$base/Godot_v${v}_macos.universal.zip"
+            # 4.8 부터 맥 엔진은 칩마다 따로 나온다
+            curl -fsSL -o "$tmp/g.zip" "$base/Godot_v${v}_macos.universal.zip" ||
+              curl -fsSL -o "$tmp/g.zip" "$base/Godot_v${v}_macos.$(uname -m).zip"
             unzip -q "$tmp/g.zip" -d "$tmp"
             bin="$tmp/Godot.app/Contents/MacOS/Godot"
             tpl="$HOME/Library/Application Support/Godot/export_templates/${v/-/.}"
@@ -114,10 +118,9 @@ jobs:
           ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
           ANDROID_KEY_ALIAS: upload
         run: |
-          v=$(cat scripts/godot-version)
           mkdir -p ~/.config/godot
           printf '[gd_resource type="EditorSettings" format=3]\n\n[resource]\nexport/android/java_sdk_path = "%s"\nexport/android/android_sdk_path = "%s"\n' \
-            "$JAVA_HOME" "$ANDROID_HOME" > ~/.config/godot/"editor_settings-$(cut -d. -f1-2 <<<"$v").tres"
+            "$JAVA_HOME" "$ANDROID_HOME" > ~/.config/godot/"editor_settings-$(cut -d- -f1 <<<"$GODOT_VERSION" | cut -d. -f1-2).tres"
           jks="$RUNNER_TEMP/upload.jks"
           echo "$ANDROID_KEYSTORE" | base64 --decode > "$jks"
           # Godot 은 저장소·키 비밀번호를 하나만 받는다. 다르면 이 사본의 키 비밀번호를 저장소 것으로 맞춘다.
