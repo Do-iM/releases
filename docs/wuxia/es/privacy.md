@@ -28,6 +28,9 @@ El Servicio crea una cuenta de invitado la primera vez que lo abres, sin registr
 | Progreso del juego | Si vinculas una cuenta | Se guarda en el servidor para que puedas seguir en otro dispositivo. |
 | Chat (mensajes enviados, apodo, secta de tu personaje principal, idioma, hora de envío, registros de denuncias) | Si usas el chat | Para mostrar los mensajes en la sala, bloquear insultos y publicidad, y gestionar las denuncias. |
 | Registros de uso del servicio, horas de acceso, dirección IP | Automático | El servidor los guarda automáticamente. Se usan para investigar errores y evitar abusos. |
+| Estadísticas de uso: pantallas vistas, pasos de la guía inicial que superaste, resultados de los combates (secta, etapa, victoria o derrota, tiempo, si los dejaste a medias), resultados del torneo y de la Caza de Bestia Divina, número de invocaciones, resultado de la ventana de compra (producto, si se compró), versión de la app, tipo de dispositivo (Android, iOS), idioma | Automático | No se guardan junto con tu cuenta ni tu dirección IP; se guardan con el número de instalación indicado abajo. |
+| La fecha en que usaste por primera vez funciones clave: elegir tu nombre, terminar el tutorial, primera invocación de un personaje, primera etapa superada, primera secta superada por completo, primer combate del torneo, primera Caza de Bestia Divina, primer mensaje de chat, vinculación de Google o Apple, primera compra | Automático | Se registra con tu cuenta y con el número de instalación indicado abajo. Solo se guarda la fecha, no la hora ni ningún contenido. |
+| Información de instalación: un número de instalación aleatorio, cómo se instaló la app (información de instalación de Google Play, enlaces creados por el Operador), información del dispositivo (versión del sistema operativo, modelo, idioma, zona horaria), los días en que abres la app | Automático | Se envía una vez en el primer inicio y después una vez cada día que abres la app. Se usa para saber de dónde vienen las instalaciones y si las personas vuelven. El número de instalación es un valor aleatorio que la app guarda en tu dispositivo y se borra del dispositivo al eliminar la app. El Operador no lee identificadores publicitarios (ID de publicidad de Android, IDFA de iOS). |
 
 El Operador no recoge números de identificación nacional, números de teléfono, ubicación ni datos de medios de pago. Los pagos los gestionan Google Play y App Store; el Operador solo recibe la información del recibo necesaria para confirmar la transacción. El Servicio no tiene anuncios.
 
@@ -38,7 +41,7 @@ El Operador no recoge números de identificación nacional, números de teléfon
 - Para encontrar rivales y conectar dos dispositivos en el torneo y en los duelos amistosos
 - Para iniciar sesión con una cuenta vinculada y que puedas seguir tu progreso en otro dispositivo
 - Para mostrar los mensajes del chat, bloquear insultos y publicidad, y gestionar las denuncias
-- Para investigar errores, evitar abusos y mejorar el Servicio
+- Para investigar errores, evitar abusos y mejorar el Servicio (usamos las estadísticas de uso y las fechas en que se usaron por primera vez las funciones clave para ver dónde dejan de jugar las personas)
 
 ## 3. Información visible para otros usuarios
 
@@ -55,8 +58,10 @@ Cuando eliminas tu cuenta en Ajustes > Eliminar cuenta, tu información personal
 | Registros de pago (producto, importe, número de transacción de la tienda, hora del pago) | 6 años desde el 1 de enero del año siguiente al pago | Ley de Protección del Consumidor en el Comercio Electrónico y Ley Marco de Impuestos Nacionales de Corea |
 | Registros de reclamaciones o resolución de conflictos | 3 años | Ley de Protección del Consumidor en el Comercio Electrónico de Corea |
 | Registros de acceso | 3 meses | Ley de Protección del Secreto de las Comunicaciones de Corea |
+| Estadísticas de uso, fechas en que se usaron por primera vez las funciones clave | 13 meses desde su registro | Mejora del Servicio. Cuando eliminas tu cuenta, las fechas se desvinculan de ella y solo quedan como estadísticas que no se pueden asociar a nadie. |
+| Información de instalación | 13 meses desde su registro | Análisis del origen de las instalaciones y de las visitas repetidas. Se elimina automáticamente al terminar este plazo. |
 
-Tras eliminar la cuenta, los registros de pago se desvinculan de ella y solo se conservan durante el plazo indicado de forma que no te identifican. El progreso del juego guardado en tu dispositivo se borra junto con la app cuando la desinstalas.
+Tras eliminar la cuenta, los registros de pago, las fechas en que se usaron por primera vez las funciones clave y las estadísticas de uso se desvinculan de ella y solo se conservan durante los plazos indicados. Solo el número de instalación aleatorio se conserva con ellos. El progreso del juego guardado en tu dispositivo se borra junto con la app cuando la desinstalas.
 
 La información eliminada se borra de la base de datos del servidor de forma que no se puede recuperar.
 

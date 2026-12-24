@@ -28,6 +28,9 @@ Der Dienst legt beim ersten Öffnen ohne Registrierung ein Gastkonto an. Er frag
 | Spielfortschritt | Wenn du ein Konto verknüpfst | Wird auf dem Server gespeichert, damit du auf einem anderen Gerät weiterspielen kannst. |
 | Chat (gesendete Nachrichten, Spitzname, Sekte deines Hauptcharakters, Sprache, Sendezeitpunkt, Meldungen) | Wenn du den Chat nutzt | Um Nachrichten im Chatraum anzuzeigen, Beleidigungen und Werbung zu blockieren und Meldungen zu bearbeiten. |
 | Nutzungsprotokolle, Zugriffszeiten, IP-Adresse | Automatisch | Vom Server automatisch aufgezeichnet. Werden genutzt, um Fehler zu untersuchen und Missbrauch zu verhindern. |
+| Nutzungsstatistiken: angesehene Bildschirme, durchlaufene Schritte der Einführung, Kampfergebnisse (Sekte, Stufe, Sieg oder Niederlage, Dauer, ob du vorzeitig gegangen bist), Ergebnisse des Turniers und der Jagd auf Göttliche Biester, Anzahl der Beschwörungen, Ergebnis des Kauffensters (Produkt, ob gekauft wurde), App-Version, Gerätetyp (Android, iOS), Sprache | Automatisch | Werden nicht zusammen mit deinem Konto oder deiner IP-Adresse gespeichert, sondern mit der unten genannten Installationsnummer. |
+| Datum der ersten Nutzung wichtiger Funktionen: Namenswahl, Abschluss des Tutorials, erste Beschwörung einer Figur, erste geschaffte Stufe, erste vollständig geschaffte Sekte, erster Turnierkampf, erste Jagd auf Göttliche Biester, erste Chatnachricht, Verknüpfung mit Google oder Apple, erster Kauf | Automatisch | Wird mit deinem Konto und der unten genannten Installationsnummer gespeichert. Nur das Datum der ersten Nutzung wird festgehalten, weder Uhrzeit noch Inhalte. |
+| Installationsdaten: eine zufällige Installationsnummer, wie die App installiert wurde (Installationsdaten von Google Play, vom Betreiber erstellte Links), Geräteinformationen (Betriebssystemversion, Modell, Sprache, Zeitzone), die Tage, an denen du die App öffnest | Automatisch | Werden beim ersten Start einmal und danach an jedem Tag, an dem du die App öffnest, einmal gesendet. Damit sehen wir, woher Installationen kommen und ob Nutzer wiederkommen. Die Installationsnummer ist ein zufälliger Wert, den die App auf deinem Gerät speichert; sie wird vom Gerät gelöscht, wenn du die App löschst. Der Betreiber liest keine Werbe-IDs (Android-Werbe-ID, iOS-IDFA). |
 
 Der Betreiber erhebt keine Ausweisnummern, Telefonnummern, Standortdaten oder Zahlungsmitteldaten. Zahlungen wickeln Google Play und der App Store ab; der Betreiber erhält nur die Belegdaten, die zur Bestätigung einer Transaktion nötig sind. Der Dienst enthält keine Werbung.
 
@@ -38,7 +41,7 @@ Der Betreiber erhebt keine Ausweisnummern, Telefonnummern, Standortdaten oder Za
 - Um im Turnier und in Freundschaftsduellen Gegner zu finden und zwei Geräte zu verbinden
 - Um dich mit einem verknüpften Konto anzumelden und deinen Fortschritt auf einem anderen Gerät fortzusetzen
 - Um Chatnachrichten anzuzeigen, Beleidigungen und Werbung zu blockieren und Meldungen zu bearbeiten
-- Um Fehler zu untersuchen, Missbrauch zu verhindern und den Dienst zu verbessern
+- Um Fehler zu untersuchen, Missbrauch zu verhindern und den Dienst zu verbessern (anhand der Nutzungsstatistiken und der Daten der ersten Nutzung wichtiger Funktionen sehen wir, an welcher Stelle Nutzer aufhören)
 
 ## 3. Für andere Nutzer sichtbare Daten
 
@@ -55,8 +58,10 @@ Wenn du dein Konto unter Einstellungen > Konto löschen löschst, werden deine p
 | Zahlungsdaten (Produkt, Betrag, Transaktionsnummer des Stores, Zahlungszeitpunkt) | 6 Jahre ab dem 1. Januar des auf die Zahlung folgenden Jahres | Koreanisches Gesetz zum Verbraucherschutz im elektronischen Handel und Rahmengesetz über nationale Steuern |
 | Daten zu Verbraucherbeschwerden oder Streitbeilegung | 3 Jahre | Koreanisches Gesetz zum Verbraucherschutz im elektronischen Handel |
 | Zugriffsprotokolle | 3 Monate | Koreanisches Gesetz zum Schutz des Kommunikationsgeheimnisses |
+| Nutzungsstatistiken, Daten der ersten Nutzung wichtiger Funktionen | 13 Monate ab der Aufzeichnung | Verbesserung des Dienstes. Wenn du dein Konto löschst, wird die Verbindung der Daten zu deinem Konto getrennt, und sie bleiben nur als Statistik erhalten, die niemandem zugeordnet werden kann. |
+| Installationsdaten | 13 Monate ab der Aufzeichnung | Analyse der Installationsquellen und Wiederkehr. Werden nach Ablauf automatisch gelöscht. |
 
-Nach der Kontolöschung werden die Zahlungsdaten vom Konto getrennt und nur für den oben genannten Zeitraum in einer Form aufbewahrt, die dich nicht erkennen lässt. Der auf deinem Gerät gespeicherte Spielfortschritt wird zusammen mit der App gelöscht, wenn du sie entfernst.
+Nach der Kontolöschung werden die Zahlungsdaten, die Daten der ersten Nutzung wichtiger Funktionen und die Nutzungsstatistiken vom Konto getrennt und nur für die oben genannten Zeiträume aufbewahrt. Dabei bleibt nur die zufällige Installationsnummer erhalten. Der auf deinem Gerät gespeicherte Spielfortschritt wird zusammen mit der App gelöscht, wenn du sie entfernst.
 
 Gelöschte Daten werden so aus der Serverdatenbank entfernt, dass sie nicht wiederhergestellt werden können.
 

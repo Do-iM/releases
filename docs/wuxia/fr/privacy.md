@@ -28,6 +28,9 @@ Le Service crée un compte invité à la première ouverture, sans inscription. 
 | Progression du jeu | Si vous associez un compte | Enregistrée sur le serveur afin que vous puissiez continuer sur un autre appareil. |
 | Chat (messages envoyés, pseudo, secte de votre personnage principal, langue, heure d’envoi, signalements) | Si vous utilisez le chat | Pour afficher les messages dans le salon, bloquer les insultes et la publicité, et traiter les signalements. |
 | Journaux d’utilisation, heures d’accès, adresse IP | Automatique | Enregistrés automatiquement par le serveur. Utilisés pour analyser les erreurs et prévenir les abus. |
+| Statistiques d’utilisation : écrans consultés, étapes du guide de départ franchies, résultats des combats (secte, palier, victoire ou défaite, durée, abandon en cours), résultats du tournoi et de la Chasse à la Bête Divine, nombre d’invocations, résultat de la fenêtre d’achat (produit, achat effectué ou non), version de l’app, type d’appareil (Android, iOS), langue | Automatique | Elles ne sont pas enregistrées avec votre compte ni votre adresse IP, mais avec le numéro d’installation ci-dessous. |
+| Date de première utilisation des fonctions principales : choix du nom, fin du tutoriel, première invocation d’un personnage, premier palier franchi, première secte entièrement franchie, premier combat du tournoi, première Chasse à la Bête Divine, premier message dans le chat, association de Google ou Apple, premier achat | Automatique | Enregistrée avec votre compte et le numéro d’installation ci-dessous. Seule la date de première utilisation est conservée, sans l’heure ni aucun contenu. |
+| Informations d’installation : un numéro d’installation aléatoire, la façon dont l’app a été installée (informations d’installation de Google Play, liens créés par l’Opérateur), des informations sur l’appareil (version du système, modèle, langue, fuseau horaire), les jours où vous ouvrez l’app | Automatique | Envoyées une fois au premier lancement, puis une fois chaque jour où vous ouvrez l’app. Elles servent à savoir d’où viennent les installations et si les joueurs reviennent. Le numéro d’installation est une valeur aléatoire que l’app enregistre sur votre appareil ; il est supprimé de l’appareil lorsque vous supprimez l’app. L’Opérateur ne lit pas les identifiants publicitaires (identifiant publicitaire Android, IDFA iOS). |
 
 L’Opérateur ne collecte ni numéro d’identité, ni numéro de téléphone, ni localisation, ni données de moyen de paiement. Les paiements sont traités par Google Play et l’App Store ; l’Opérateur ne reçoit que les informations de reçu nécessaires pour confirmer une transaction. Le Service ne contient aucune publicité.
 
@@ -38,7 +41,7 @@ L’Opérateur ne collecte ni numéro d’identité, ni numéro de téléphone, 
 - Pour trouver des adversaires et relier deux appareils lors du tournoi et des duels amicaux
 - Pour vous connecter avec un compte associé et vous permettre de poursuivre votre progression sur un autre appareil
 - Pour afficher les messages du chat, bloquer les insultes et la publicité, et traiter les signalements
-- Pour analyser les erreurs, prévenir les abus et améliorer le Service
+- Pour analyser les erreurs, prévenir les abus et améliorer le Service (les statistiques d’utilisation et les dates de première utilisation des fonctions principales permettent de voir à quel moment les joueurs s’arrêtent)
 
 ## 3. Données visibles par les autres utilisateurs
 
@@ -55,8 +58,10 @@ Lorsque vous supprimez votre compte dans Réglages > Supprimer le compte, vos do
 | Données de paiement (produit, montant, numéro de transaction du store, heure du paiement) | 6 ans à compter du 1er janvier de l’année suivant le paiement | Loi coréenne sur la protection des consommateurs dans le commerce électronique et loi-cadre sur les impôts nationaux |
 | Données de réclamations ou de règlement des litiges | 3 ans | Loi coréenne sur la protection des consommateurs dans le commerce électronique |
 | Journaux d’accès | 3 mois | Loi coréenne sur la protection du secret des communications |
+| Statistiques d’utilisation, dates de première utilisation des fonctions principales | 13 mois à compter de leur enregistrement | Amélioration du Service. Lorsque vous supprimez votre compte, les dates sont dissociées de celui-ci et ne subsistent que sous forme de statistiques ne pouvant être rattachées à personne. |
+| Informations d’installation | 13 mois à compter de leur enregistrement | Analyse de l’origine des installations et des retours. Supprimées automatiquement à l’issue de ce délai. |
 
-Après la suppression du compte, les données de paiement en sont détachées et ne sont conservées que pendant la durée indiquée, sous une forme qui ne vous identifie pas. La progression du jeu enregistrée sur votre appareil est supprimée avec l’app lorsque vous la désinstallez.
+Après la suppression du compte, les données de paiement, les dates de première utilisation des fonctions principales et les statistiques d’utilisation en sont détachées et ne sont conservées que pendant les durées indiquées. Seul le numéro d’installation aléatoire est conservé avec elles. La progression du jeu enregistrée sur votre appareil est supprimée avec l’app lorsque vous la désinstallez.
 
 Les données supprimées sont effacées de la base de données du serveur de sorte qu’elles ne peuvent pas être restaurées.
 

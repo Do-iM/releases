@@ -28,6 +28,9 @@ O Serviço cria uma conta de convidado na primeira vez que você o abre, sem cad
 | Progresso do jogo | Se você vincular uma conta | Guardado no servidor para que você possa continuar em outro aparelho. |
 | Chat (mensagens enviadas, apelido, seita do seu personagem principal, idioma, hora do envio, registros de denúncias) | Se você usar o chat | Para mostrar as mensagens na sala, bloquear ofensas e anúncios e tratar as denúncias. |
 | Registros de uso do serviço, horários de acesso, endereço IP | Automático | Registrados automaticamente pelo servidor. Usados para investigar erros e evitar abusos. |
+| Estatísticas de uso: telas vistas, etapas do guia inicial que você passou, resultados das lutas (seita, estágio, vitória ou derrota, tempo, se você saiu no meio), resultados do torneio e da Caça à Besta Divina, número de invocações, resultado da janela de compra (produto, se foi comprado), versão do app, tipo de dispositivo (Android, iOS), idioma | Automático | Não são armazenadas com sua conta nem com seu endereço IP; são armazenadas com o número de instalação abaixo. |
+| A data em que você usou recursos importantes pela primeira vez: escolher seu nome, concluir o tutorial, primeira invocação de personagem, primeiro estágio vencido, primeira seita totalmente vencida, primeira luta do torneio, primeira Caça à Besta Divina, primeira mensagem no chat, vinculação com Google ou Apple, primeira compra | Automático | Registrada com sua conta e com o número de instalação abaixo. Apenas a data é mantida, não o horário nem qualquer conteúdo. |
+| Informações de instalação: um número de instalação aleatório, como o app foi instalado (informações de instalação do Google Play, links criados pelo Operador), informações do dispositivo (versão do sistema, modelo, idioma, fuso horário), os dias em que você abre o app | Automático | Enviadas uma vez na primeira abertura e depois uma vez em cada dia em que você abre o app. Usadas para saber de onde vêm as instalações e se as pessoas voltam. O número de instalação é um valor aleatório que o app guarda no seu dispositivo e é apagado do dispositivo quando você exclui o app. O Operador não lê identificadores de publicidade (ID de publicidade do Android, IDFA do iOS). |
 
 O Operador não coleta números de documentos de identidade, números de telefone, localização nem dados de meios de pagamento. Os pagamentos são processados pelo Google Play e pela App Store; o Operador recebe apenas as informações do recibo necessárias para confirmar a transação. O Serviço não tem anúncios.
 
@@ -38,7 +41,7 @@ O Operador não coleta números de documentos de identidade, números de telefon
 - Para encontrar oponentes e conectar dois aparelhos no torneio e nos duelos amistosos
 - Para entrar com uma conta vinculada e permitir que você continue seu progresso em outro aparelho
 - Para mostrar as mensagens do chat, bloquear ofensas e anúncios e tratar as denúncias
-- Para investigar erros, evitar abusos e melhorar o Serviço
+- Para investigar erros, evitar abusos e melhorar o Serviço (usando as estatísticas de uso e as datas em que os recursos importantes foram usados pela primeira vez para ver onde as pessoas param de jogar)
 
 ## 3. Informações visíveis para outros usuários
 
@@ -55,8 +58,10 @@ Quando você exclui sua conta em Configurações > Excluir conta, suas informaç
 | Registros de pagamento (produto, valor, número da transação na loja, hora do pagamento) | 6 anos a partir de 1º de janeiro do ano seguinte ao pagamento | Lei de Proteção ao Consumidor no Comércio Eletrônico e Lei-Quadro de Tributos Nacionais da Coreia |
 | Registros de reclamações ou resolução de disputas | 3 anos | Lei de Proteção ao Consumidor no Comércio Eletrônico da Coreia |
 | Registros de acesso | 3 meses | Lei de Proteção do Sigilo das Comunicações da Coreia |
+| Estatísticas de uso, datas em que os recursos importantes foram usados pela primeira vez | 13 meses a partir do registro | Melhoria do Serviço. Quando você exclui sua conta, as datas são desvinculadas dela e permanecem apenas como estatísticas que não podem ser associadas a ninguém. |
+| Informações de instalação | 13 meses a partir do registro | Análise da origem das instalações e do retorno dos usuários. Excluídas automaticamente após esse prazo. |
 
-Depois da exclusão da conta, os registros de pagamento são desvinculados dela e guardados apenas pelo prazo acima, de forma que não identifica você. O progresso do jogo guardado no seu aparelho é apagado junto com o app quando você o remove.
+Depois da exclusão da conta, os registros de pagamento, as datas em que os recursos importantes foram usados pela primeira vez e as estatísticas de uso são desvinculados dela e guardados apenas pelos prazos acima. Somente o número de instalação aleatório permanece com eles. O progresso do jogo guardado no seu aparelho é apagado junto com o app quando você o remove.
 
 As informações excluídas são apagadas do banco de dados do servidor de forma que não podem ser recuperadas.
 

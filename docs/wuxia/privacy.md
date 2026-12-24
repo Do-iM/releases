@@ -28,6 +28,9 @@ The Service creates a guest account the first time you open it, without signing 
 | Game progress | If you link an account | Stored on the server so that you can continue on another device. |
 | Chat (messages you send, nickname, sect of your lead character, language, time sent, report records) | If you use chat | Used to show messages in the chat room, block abusive language and ads, and handle reports. |
 | Service usage logs, access times, IP address | Automatic | Recorded automatically by the server. Used to investigate errors and prevent abuse. |
+| Usage statistics: screens viewed, the first-time guide steps you passed, battle results (sect, stage, win or loss, time taken, whether you left early), results of the tournament and the Divine Beast Hunt, number of draws, outcome of the purchase window (product, whether it was bought), app version, device type (Android, iOS), language | Automatic | Not stored with your account or IP address; stored with the install number below. |
+| The date you first used key features: choosing your name, finishing the tutorial, first hero draw, first stage cleared, first sect fully cleared, first tournament match, first Divine Beast Hunt, first chat message, linking Google or Apple, first purchase | Automatic | Recorded with your account and the install number below. Only the date is kept, not the time or any content. |
+| Install information: a random install number, how the app was installed (Google Play install information, links made by the Operator), device information (OS version, model, language, time zone), the days you open the app | Automatic | Sent once at first launch and then once on each day you open the app. Used to see where installs come from and whether people come back. The install number is a random value the app stores on your device and is deleted from the device when you delete the app. The Operator does not read advertising identifiers (Android advertising ID, iOS IDFA). |
 
 The Operator does not collect resident registration numbers, phone numbers, location, or payment method information. Payments are handled by Google Play and the App Store; the Operator receives only the receipt information needed to confirm a transaction. The Service has no ads.
 
@@ -38,7 +41,7 @@ The Operator does not collect resident registration numbers, phone numbers, loca
 - To find opponents and connect two devices in the tournament and friendly duels
 - To sign you in with a linked account and let you continue your progress on another device
 - To show chat messages, block abusive language and ads, and handle reports
-- To investigate errors, prevent abuse and improve the Service
+- To investigate errors, prevent abuse and improve the Service (using usage statistics and the dates key features were first used to see where people stop playing)
 
 ## 3. Information visible to other users
 
@@ -55,8 +58,10 @@ When you delete your account in Settings > Delete account, your personal informa
 | Payment records (product, amount, store transaction ID, time of payment) | 6 years from January 1 of the year after payment | Act on the Consumer Protection in Electronic Commerce, Framework Act on National Taxes |
 | Records of consumer complaints or dispute resolution | 3 years | Act on the Consumer Protection in Electronic Commerce |
 | Access logs | 3 months | Protection of Communications Secrets Act |
+| Usage statistics, the dates key features were first used | 13 months from when they were recorded | Improving the Service. When you delete your account, the dates are unlinked from it and remain only as statistics that cannot be traced to anyone. |
+| Install information | 13 months from when it was recorded | Analyzing install sources and return visits. Deleted automatically after this period. |
 
-After account deletion, payment records are disconnected from the account and kept only for the period above in a form that does not identify you. Game progress stored on your device is deleted along with the app when you remove it.
+After account deletion, payment records, the dates key features were first used and usage statistics are disconnected from the account and kept only for the periods above. Only the random install number stays with them. Game progress stored on your device is deleted along with the app when you remove it.
 
 Deleted information is erased from the server database so that it cannot be restored.
 
