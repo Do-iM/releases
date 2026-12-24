@@ -400,19 +400,34 @@ h2.gap {
   color: var(--text);
   border-color: var(--bg);
 }
-.more {
-  font-size: 15px;
-  font-weight: 600;
-}
-.app .state {
+.tags {
   display: flex;
   flex-wrap: wrap;
-  align-items: center;
-  gap: 8px 18px;
-  margin-bottom: 16px;
+  gap: 0 6px;
 }
-.app .soon {
-  margin: 0;
+.tag.new {
+  background: none;
+  box-shadow: inset 0 0 0 1px var(--accent);
+  color: var(--accent);
+  font-weight: 600;
+}
+.play {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 14px 22px;
+  border-radius: 14px;
+  background: var(--text);
+  color: var(--bg);
+  font-weight: 700;
+  text-decoration: none;
+}
+.play svg {
+  fill: var(--accent);
+}
+.play:hover {
+  opacity: 0.88;
 }
 .app .icon a,
 .app h3 a {
@@ -537,13 +552,10 @@ footer .row span + span::before {
         <div class="apps">
           <article class="app">
             <div class="icon"><a href="/abysssignal/id/" tabindex="-1" aria-hidden="true"><img src="/abysssignal/icon.png" width="72" height="72" alt="" /></a></div>
-            <span class="tag">Bertahan hidup · Eksplorasi</span>
+            <div class="tags"><span class="tag">Bertahan hidup · Eksplorasi</span> <span class="tag new">Segera hadir</span></div>
             <h3><a href="/abysssignal/id/">Abyss Signal</a></h3>
             <p>Bertahan hidup di lautan planet asing. Rakit perlengkapanmu, perbaiki stasiun yang terbengkalai, dan selami lebih dalam.</p>
-            <div class="state">
-              <span class="soon">Segera hadir</span>
-              <a class="more" href="/abysssignal/id/">Tonton trailer</a>
-            </div>
+            <a class="play" href="/abysssignal/id/"><svg viewBox="0 0 12 14" width="12" height="14" aria-hidden="true"><path d="M0 1.2v11.6c0 .9 1 1.5 1.8 1l9.5-5.8c.7-.5.7-1.5 0-2L1.8.2C1-.3 0 .3 0 1.2z" /></svg>Tonton trailer</a>
           </article>
 
           <article class="app">
