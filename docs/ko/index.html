@@ -1,0 +1,566 @@
+<!doctype html>
+<!-- 원본: sites/apps/home (빌드해서 releases/docs 로 낸다). 여기를 직접 고치지 않는다. -->
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>DDD - 오늘도 뭔가 만드는 중</title>
+    <meta name="description" content="뭐가 나올지는 저희도 몰라요." />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="DDD" />
+    <meta property="og:title" content="DDD - 오늘도 뭔가 만드는 중" />
+    <meta property="og:description" content="뭐가 나올지는 저희도 몰라요." />
+    <meta property="og:url" content="https://apps.dee3.me/ko/" />
+    <meta property="og:locale" content="ko_KR" />
+    <link rel="canonical" href="https://apps.dee3.me/ko/" />
+    <link rel="alternate" hreflang="en" href="https://apps.dee3.me/" />
+    <link rel="alternate" hreflang="ko" href="https://apps.dee3.me/ko/" />
+    <link rel="alternate" hreflang="ja" href="https://apps.dee3.me/ja/" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://apps.dee3.me/zh-Hant/" />
+    <link rel="alternate" hreflang="es" href="https://apps.dee3.me/es/" />
+    <link rel="alternate" hreflang="pt-BR" href="https://apps.dee3.me/pt-BR/" />
+    <link rel="alternate" hreflang="de" href="https://apps.dee3.me/de/" />
+    <link rel="alternate" hreflang="fr" href="https://apps.dee3.me/fr/" />
+    <link rel="alternate" hreflang="id" href="https://apps.dee3.me/id/" />
+    <link rel="alternate" hreflang="x-default" href="https://apps.dee3.me/" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <style>
+      :root {
+        color-scheme: light dark;
+        --bg: #f6f6f4;
+        --card: #ffffff;
+        --text: #1b1b1a;
+        --muted: #66655f;
+        --line: #e2e1dc;
+        --accent: #ff5a36;
+        --chip: #efeee9;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #121211;
+          --card: #1d1d1b;
+          --text: #ecebe6;
+          --muted: #a3a29b;
+          --line: #32312e;
+          --chip: #2a2a27;
+        }
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html {
+        scroll-behavior: smooth;
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--text);
+        font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Noto Sans KR", "Segoe UI", sans-serif;
+        word-break: keep-all;
+        overflow-wrap: anywhere;
+        -webkit-font-smoothing: antialiased;
+      }
+      :lang(ja),
+      :lang(zh-Hant) {
+        word-break: normal;
+        line-break: strict;
+      }
+      body:lang(ja) {
+        font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Noto Sans JP", "Yu Gothic", sans-serif;
+      }
+      body:lang(zh-Hant) {
+        font-family: -apple-system, BlinkMacSystemFont, "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+      }
+      a {
+        color: inherit;
+      }
+      .wrap {
+        max-width: 1040px;
+        margin: 0 auto;
+        padding: 0 24px;
+      }
+      header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        height: 72px;
+      }
+      .logo {
+        font-weight: 800;
+        font-size: 22px;
+        letter-spacing: -0.02em;
+        text-decoration: none;
+      }
+      .logo span {
+        color: var(--accent);
+      }
+      nav {
+        display: flex;
+        gap: 24px;
+        font-size: 15px;
+      }
+      nav a {
+        color: var(--muted);
+        text-decoration: none;
+      }
+      nav a:hover {
+        color: var(--text);
+      }
+      .langs {
+        position: relative;
+        color: var(--muted);
+      }
+      .langs summary {
+        cursor: pointer;
+        list-style: none;
+      }
+      .langs summary::-webkit-details-marker {
+        display: none;
+      }
+      .langs summary::after {
+        content: "▾";
+        margin-left: 4px;
+      }
+      .langs summary:hover {
+        color: var(--text);
+      }
+      .langs div {
+        position: absolute;
+        right: 0;
+        z-index: 1;
+        display: grid;
+        margin-top: 8px;
+        padding: 8px 0;
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: 14px;
+        white-space: nowrap;
+      }
+      .langs div a {
+        padding: 7px 18px;
+      }
+      .langs [aria-current] {
+        color: var(--text);
+        font-weight: 600;
+      }
+      .hero {
+        padding: 96px 0 112px;
+      }
+      .eyebrow {
+        display: inline-block;
+        margin-bottom: 20px;
+        padding: 4px 12px;
+        border: 1px solid var(--line);
+        border-radius: 999px;
+        color: var(--muted);
+        font-size: 13px;
+        letter-spacing: 0.04em;
+      }
+      h1 {
+        margin: 0 0 16px;
+        font-size: clamp(30px, 8.6vw, 76px);
+        line-height: 1.12;
+        letter-spacing: -0.035em;
+        font-weight: 800;
+      }
+      h1 em {
+        font-style: normal;
+        color: var(--accent);
+      }
+      .lead {
+        margin: 0 0 36px;
+        color: var(--muted);
+        font-size: clamp(20px, 3vw, 32px);
+        line-height: 1.45;
+        letter-spacing: -0.01em;
+        font-weight: 500;
+      }
+      .cta {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+      }
+      .btn {
+        display: inline-block;
+        padding: 12px 22px;
+        border-radius: 999px;
+        font-weight: 600;
+        font-size: 15px;
+        text-decoration: none;
+        border: 1px solid var(--line);
+      }
+      .btn.primary {
+        background: var(--text);
+        color: var(--bg);
+        border-color: var(--text);
+      }
+      section {
+        padding: 72px 0;
+        border-top: 1px solid var(--line);
+      }
+      h2 {
+        margin: 0 0 8px;
+        font-size: 32px;
+        letter-spacing: -0.02em;
+      }
+      .apps {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 20px;
+      }
+      .app {
+        display: flex;
+        flex-direction: column;
+        padding: 28px;
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: 20px;
+      }
+      .app .icon {
+        width: 72px;
+        height: 72px;
+        margin-bottom: 20px;
+        border-radius: 18px;
+        display: grid;
+        place-items: center;
+        overflow: hidden;
+      }
+      .app .icon img {
+        width: 100%;
+        height: 100%;
+      }
+      .app h3 {
+        margin: 0;
+        font-size: 22px;
+        letter-spacing: -0.01em;
+      }
+      .app p {
+        margin: 8px 0 20px;
+        color: var(--muted);
+        flex: 1;
+      }
+      .tag {
+        align-self: flex-start;
+        display: inline-block;
+        margin-bottom: 14px;
+        padding: 2px 10px;
+        border-radius: 999px;
+        background: var(--chip);
+        color: var(--muted);
+        font-size: 12px;
+      }
+      .soon {
+        align-self: flex-start;
+        margin-bottom: 16px;
+        padding: 6px 14px;
+        border: 1px solid var(--accent);
+        border-radius: 999px;
+        color: var(--accent);
+        font-size: 14px;
+        font-weight: 600;
+      }
+      .stores {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin-bottom: 16px;
+      }
+      .stores img {
+        display: block;
+        height: 36px;
+        width: auto;
+      }
+      .store {
+        padding: 6px 14px;
+        border-radius: 999px;
+        background: var(--text);
+        color: var(--bg);
+        font-size: 14px;
+        font-weight: 600;
+        text-decoration: none;
+      }
+      .links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px 14px;
+        padding-top: 16px;
+        border-top: 1px solid var(--line);
+        font-size: 14px;
+      }
+      .links a {
+        color: var(--muted);
+        text-decoration: none;
+      }
+      .links a:hover {
+        color: var(--text);
+        text-decoration: underline;
+      }
+      h2.gap {
+        margin-bottom: 32px;
+      }
+      /* 앞에 내세우지 않는 앱 (사용자 결정) */
+      .others {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+        gap: 12px;
+        margin: 20px 0 0;
+        padding: 0;
+        list-style: none;
+        font-size: 14px;
+      }
+      .others li {
+        display: grid;
+        grid-template-columns: 44px 1fr;
+        column-gap: 14px;
+        align-items: center;
+        padding: 14px 16px;
+        border: 1px solid var(--line);
+        border-radius: 16px;
+      }
+      .others img {
+        grid-row: span 2;
+        width: 44px;
+        height: 44px;
+        border-radius: 11px;
+      }
+      .others img.plain {
+        padding: 6px;
+        background: #fff;
+        border: 1px solid var(--line);
+      }
+      .others div {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0 12px;
+        font-size: 13px;
+      }
+      .others a,
+      .policies {
+        color: var(--muted);
+      }
+      .others a:not(:hover),
+      .policies a:not(:hover) {
+        text-decoration-color: var(--line);
+      }
+      .policies {
+        padding: 40px 0 0;
+        font-size: 13px;
+      }
+      .policies h2 {
+        margin-bottom: 12px;
+        font-size: 15px;
+        letter-spacing: 0;
+        color: var(--text);
+      }
+      .policies ul {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+      }
+      .policies li {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0 12px;
+        margin: 4px 0;
+      }
+      .policies li span {
+        color: var(--text);
+      }
+      .contact {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 24px;
+        padding: 40px;
+        background: var(--text);
+        color: var(--bg);
+        border-radius: 24px;
+      }
+      .contact h2 {
+        font-size: 28px;
+      }
+      .contact p {
+        margin: 0;
+        opacity: 0.7;
+      }
+      .contact .btn {
+        background: var(--bg);
+        color: var(--text);
+        border-color: var(--bg);
+      }
+      footer {
+        padding: 40px 0 56px;
+        color: var(--muted);
+        font-size: 13px;
+        line-height: 1.8;
+      }
+      footer .row span + span::before {
+        content: "·";
+        margin: 0 8px;
+        opacity: 0.6;
+      }
+      @media (max-width: 600px) {
+        nav {
+          gap: 16px;
+        }
+        nav .wide {
+          display: none;
+        }
+        .hero {
+          padding: 56px 0 72px;
+        }
+        section {
+          padding: 56px 0;
+        }
+        .policies {
+          padding: 32px 0 0;
+        }
+        .contact {
+          padding: 28px;
+        }
+        footer .row span {
+          display: block;
+        }
+        footer .row span + span::before {
+          content: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <header>
+        <a class="logo" href="./">DDD<span>.</span></a>
+        <nav>
+          <a class="wide" href="#apps">만든 것</a>
+          <a class="wide" href="#contact">문의</a>
+          <a class="wide" href="#policies">약관·정책</a>
+          <details class="langs">
+            <summary>한국어</summary>
+            <div>
+              <a href="/" lang="en" hreflang="en">English</a>
+<a href="/ko/" lang="ko" hreflang="ko" aria-current="page">한국어</a>
+<a href="/ja/" lang="ja" hreflang="ja">日本語</a>
+<a href="/zh-Hant/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a>
+<a href="/es/" lang="es" hreflang="es">Español</a>
+<a href="/pt-BR/" lang="pt-BR" hreflang="pt-BR">Português</a>
+<a href="/de/" lang="de" hreflang="de">Deutsch</a>
+<a href="/fr/" lang="fr" hreflang="fr">Français</a>
+<a href="/id/" lang="id" hreflang="id">Bahasa Indonesia</a>
+            </div>
+          </details>
+        </nav>
+      </header>
+
+      <div class="hero">
+        <span class="eyebrow">STUDIO</span>
+        <h1>오늘도 뭔가 <em>만드는 중</em></h1>
+        <p class="lead">뭐가 나올지는 저희도 몰라요.</p>
+        <script>
+          (() => {
+            const lines = ["뭐가 나올지는 저희도 몰라요.","다음엔 또 다른 걸지도 몰라요.","만드는 게 재밌어서요.","다 되면 여기에 올려 둘게요.","어제도 그랬어요.","일단 만들고 생각해요.","하나만 더 만들고 잘게요.","이번엔 진짜 금방 끝나요.","심심할 틈이 없어요."];
+            let last = null;
+            try {
+              last = localStorage.getItem("home.lead");
+            } catch {}
+            const rest = lines.filter((line) => line !== last);
+            const line = rest[Math.floor(Math.random() * rest.length)];
+            document.querySelector(".lead").textContent = line;
+            try {
+              localStorage.setItem("home.lead", line);
+            } catch {}
+          })();
+        </script>
+        <div class="cta">
+          <a class="btn primary" href="#apps">둘러보기</a>
+          <a class="btn" href="mailto:contact@dee3.me">contact@dee3.me</a>
+        </div>
+      </div>
+
+      <section id="apps">
+        <h2 class="gap">만든 것</h2>
+        <div class="apps">
+          <article class="app">
+            <div class="icon"><img src="/abysssignal/icon.png" width="72" height="72" alt="" /></div>
+            <span class="tag">게임 · 생존 탐험</span>
+            <h3>Abyss Signal</h3>
+            <p>낯선 행성의 바다에서 살아남는 수중 탐험 게임. 잠수 장비를 만들고, 방치된 연구거점을 복구하며 더 깊이 내려가요.</p>
+            <span class="soon">출시 전</span>
+          </article>
+
+          <article class="app">
+            <div class="icon"><img src="/huegrid/icon.png" width="72" height="72" alt="" /></div>
+            <span class="tag">게임 · 퍼즐</span>
+            <h3>Hue Grid</h3>
+            <p>칸을 누르면 규칙대로 색이 바뀌어요. 판 전체를 한 색으로 맞추는 퍼즐.</p>
+            <div class="stores">
+              <a href="https://apps.apple.com/app/id6840989476"><img src="/nawavara/badge-app-store.png" height="36" alt="App Store에서 다운로드" /></a>
+<a href="https://play.google.com/store/apps/details?id=me.dee3.huegrid&amp;referrer=utm_source%3Dweb"><img src="/nawavara/badge-google-play.png" height="36" alt="Google Play에서 다운로드" /></a>
+            </div>
+            <div class="links">
+              <a href="/huegrid/ko/terms">이용약관</a>
+<a href="/huegrid/ko/privacy">개인정보 처리방침</a>
+<a href="/huegrid/ko/support">고객 지원</a>
+            </div>
+          </article>
+        </div>
+        <ul class="others" aria-label="그 밖의 앱">
+          <li>
+            <img src="/applegame/icon.png" width="44" height="44" alt="" />
+            <strong>사과게임</strong>
+            <div><a href="https://apps.apple.com/app/id6743545518" aria-label="사과게임 App Store">App Store</a> <a href="https://play.google.com/store/apps/details?id=me.dee3.applegame&amp;referrer=utm_source%3Dweb" aria-label="사과게임 Google Play">Google Play</a></div>
+          </li>
+<li>
+            <img src="/nawavara/icon.png" width="44" height="44" alt="" />
+            <strong>나와바라</strong>
+            <div><a href="https://apps.apple.com/app/apple-store/id6833378263?pt=126696895&amp;ct=web&amp;mt=8" aria-label="나와바라 App Store">App Store</a> <a href="https://play.google.com/store/apps/details?id=me.dee3.nawavara&amp;referrer=utm_source%3Dweb" aria-label="나와바라 Google Play">Google Play</a></div>
+          </li>
+<li>
+            <img class="plain" src="/intervi/icon.png" width="44" height="44" alt="" />
+            <strong>면저비</strong>
+            <div><a href="https://apps.apple.com/app/id6746072638" aria-label="면저비 App Store">App Store</a> <a href="https://play.google.com/store/apps/details?id=me.dee3.intervi&amp;referrer=utm_source%3Dweb" aria-label="면저비 Google Play">Google Play</a></div>
+          </li>
+        </ul>
+      </section>
+
+      <section id="contact">
+        <div class="contact">
+          <div>
+            <h2>문의</h2>
+            <p>이용 문의, 제휴, 그 밖의 무엇이든 메일로 보내 주세요.</p>
+          </div>
+          <a class="btn" href="mailto:contact@dee3.me">contact@dee3.me</a>
+        </div>
+      </section>
+
+      <section id="policies" class="policies">
+        <h2>약관·정책</h2>
+        <ul>
+          <li><span>Hue Grid</span> <a href="/huegrid/ko/terms">이용약관</a>
+<a href="/huegrid/ko/privacy">개인정보 처리방침</a>
+<a href="/huegrid/ko/support">고객 지원</a></li>
+<li><span>사과게임</span> <a href="/applegame/ko/privacy">개인정보 처리방침</a>
+<a href="/applegame/ko/support">고객 지원</a></li>
+<li><span>나와바라</span> <a href="/nawavara/ko/terms">이용약관</a>
+<a href="/nawavara/ko/privacy">개인정보 처리방침</a>
+<a href="/nawavara/ko/location">위치기반서비스 이용약관</a>
+<a href="/nawavara/ko/child-safety">아동 안전 표준</a>
+<a href="/nawavara/ko/support">고객 지원</a></li>
+<li><span>면저비</span> <a href="/intervi/ko/terms">이용약관</a>
+<a href="/intervi/ko/privacy">개인정보 처리방침</a>
+<a href="/intervi/ko/support">고객 지원</a></li>
+          <li><span>계정</span> <a href="/account/?lang=ko">계정 삭제</a> 모든 앱의 데이터와 로그인 계정을 지웁니다.</li>
+        </ul>
+      </section>
+
+      <footer>
+        <div class="row"><span>상호 DDD</span><span>대표 김동현</span><span>사업자등록번호 762-50-01062</span></div>
+        <div class="row"><span>통신판매업 신고번호 2025-경기군포-0276</span><span>경기도 군포시 용호1로 56, 502-1호 37(당동, 대림프라자)</span></div>
+        <div class="row"><span>contact@dee3.me</span><span>© 2026 DDD</span></div>
+      </footer>
+    </div>
+  </body>
+</html>

@@ -1,206 +1,148 @@
 <!doctype html>
-<!-- 원본: web/apps/home (빌드해서 releases/docs 로 낸다). 여기를 직접 고치지 않는다. -->
-<html lang="ko">
+<!-- 원본: sites/apps/home (빌드해서 releases/docs 로 낸다). 여기를 직접 고치지 않는다. -->
+<html lang="en">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>DDD - 오늘도 뭔가 만드는 중</title>
-    <meta name="description" content="뭐가 나올지는 저희도 몰라요." />
+    <title>DDD - games you didn't see coming</title>
+    <meta name="description" content="Neither did we." />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="DDD" />
-    <meta property="og:title" content="DDD - 오늘도 뭔가 만드는 중" />
-    <meta property="og:description" content="뭐가 나올지는 저희도 몰라요." />
+    <meta property="og:title" content="DDD - games you didn't see coming" />
+    <meta property="og:description" content="Neither did we." />
     <meta property="og:url" content="https://apps.dee3.me/" />
-    <meta property="og:locale" content="ko_KR" />
+    <meta property="og:locale" content="en_US" />
     <link rel="canonical" href="https://apps.dee3.me/" />
-    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
-    <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32" />
-    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
-    <style>:root{--lightningcss-light:initial;--lightningcss-dark: ;color-scheme:light dark;--bg:#f6f6f4;--card:#fff;--text:#1b1b1a;--muted:#66655f;--line:#e2e1dc;--accent:#ff5a36;--chip:#efeee9}@media (prefers-color-scheme:dark){:root{--lightningcss-light: ;--lightningcss-dark:initial;--bg:#121211;--card:#1d1d1b;--text:#ecebe6;--muted:#a3a29b;--line:#32312e;--chip:#2a2a27}}*{box-sizing:border-box}html{scroll-behavior:smooth}body{background:var(--bg);color:var(--text);word-break:keep-all;overflow-wrap:anywhere;-webkit-font-smoothing:antialiased;margin:0;font:16px/1.65 -apple-system,BlinkMacSystemFont,Apple SD Gothic Neo,Pretendard,Noto Sans KR,Segoe UI,sans-serif}a{color:inherit}.wrap{max-width:1040px;margin:0 auto;padding:0 24px}header{justify-content:space-between;align-items:center;height:72px;display:flex}.logo{letter-spacing:-.02em;font-size:22px;font-weight:800;text-decoration:none}.logo span{color:var(--accent)}nav{gap:24px;font-size:15px;display:flex}nav a{color:var(--muted);text-decoration:none}nav a:hover{color:var(--text)}.hero{padding:96px 0 112px}.eyebrow{border:1px solid var(--line);color:var(--muted);letter-spacing:.04em;border-radius:999px;margin-bottom:20px;padding:4px 12px;font-size:13px;display:inline-block}h1{letter-spacing:-.035em;margin:0 0 16px;font-size:clamp(30px,8.6vw,76px);font-weight:800;line-height:1.12}h1 em{color:var(--accent);font-style:normal}.lead{color:var(--muted);letter-spacing:-.01em;margin:0 0 36px;font-size:clamp(20px,3vw,32px);font-weight:500;line-height:1.45}.cta{flex-wrap:wrap;gap:12px;display:flex}.btn{border:1px solid var(--line);border-radius:999px;padding:12px 22px;font-size:15px;font-weight:600;text-decoration:none;display:inline-block}.btn.primary{background:var(--text);color:var(--bg);border-color:var(--text)}section{border-top:1px solid var(--line);padding:72px 0}h2{letter-spacing:-.02em;margin:0 0 8px;font-size:32px}.sub{color:var(--muted);margin:0 0 40px}.apps{grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;display:grid}.app{background:var(--card);border:1px solid var(--line);border-radius:20px;flex-direction:column;padding:28px;display:flex}.app .icon{border-radius:18px;place-items:center;width:72px;height:72px;margin-bottom:20px;display:grid;overflow:hidden}.app .icon.plain{border:1px solid var(--line);background:#fff;padding:10px}.app .icon img{width:100%;height:100%}.app h3{letter-spacing:-.01em;margin:0;font-size:22px}.app .en{color:var(--muted);margin-left:6px;font-size:14px;font-weight:500}.app p{color:var(--muted);flex:1;margin:8px 0 20px}.tag{background:var(--chip);color:var(--muted);border-radius:999px;align-self:flex-start;margin-bottom:14px;padding:2px 10px;font-size:12px;display:inline-block}.soon{border:1px solid var(--accent);color:var(--accent);border-radius:999px;align-self:flex-start;margin-bottom:16px;padding:6px 14px;font-size:14px;font-weight:600}.stores{flex-wrap:wrap;gap:8px;margin-bottom:16px;display:flex}.stores img{width:auto;height:36px;display:block}.links{border-top:1px solid var(--line);flex-wrap:wrap;gap:6px 14px;padding-top:16px;font-size:14px;display:flex}.links a{color:var(--muted);text-decoration:none}.links a:hover{color:var(--text);text-decoration:underline}.policies{grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:32px;display:grid}.policies h3{margin:0 0 12px;font-size:16px}.policies ul{margin:0;padding:0;font-size:15px;list-style:none}.policies li{color:var(--muted);margin:6px 0}.policies li a{color:var(--text)}.policies .alt{color:var(--muted);font-size:13px}.contact{background:var(--text);color:var(--bg);border-radius:24px;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:24px;padding:40px;display:flex}.contact h2{font-size:28px}.contact p{opacity:.7;margin:0}.contact .btn{background:var(--bg);color:var(--text);border-color:var(--bg)}footer{color:var(--muted);padding:40px 0 56px;font-size:13px;line-height:1.8}footer .row span+span:before{content:"·";opacity:.6;margin:0 8px}@media (width<=600px){nav{gap:16px}.hero{padding:56px 0 72px}section{padding:56px 0}.contact{padding:28px}}</style>
+    <link rel="alternate" hreflang="en" href="https://apps.dee3.me/" />
+    <link rel="alternate" hreflang="ko" href="https://apps.dee3.me/ko/" />
+    <link rel="alternate" hreflang="ja" href="https://apps.dee3.me/ja/" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://apps.dee3.me/zh-Hant/" />
+    <link rel="alternate" hreflang="es" href="https://apps.dee3.me/es/" />
+    <link rel="alternate" hreflang="pt-BR" href="https://apps.dee3.me/pt-BR/" />
+    <link rel="alternate" hreflang="de" href="https://apps.dee3.me/de/" />
+    <link rel="alternate" hreflang="fr" href="https://apps.dee3.me/fr/" />
+    <link rel="alternate" hreflang="id" href="https://apps.dee3.me/id/" />
+    <link rel="alternate" hreflang="x-default" href="https://apps.dee3.me/" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <style>:root{--lightningcss-light:initial;--lightningcss-dark: ;color-scheme:light dark;--bg:#f6f6f4;--card:#fff;--text:#1b1b1a;--muted:#66655f;--line:#e2e1dc;--accent:#ff5a36;--chip:#efeee9}@media (prefers-color-scheme:dark){:root{--lightningcss-light: ;--lightningcss-dark:initial;--bg:#121211;--card:#1d1d1b;--text:#ecebe6;--muted:#a3a29b;--line:#32312e;--chip:#2a2a27}}*{box-sizing:border-box}html{scroll-behavior:smooth}body{background:var(--bg);color:var(--text);word-break:keep-all;overflow-wrap:anywhere;-webkit-font-smoothing:antialiased;margin:0;font:16px/1.65 -apple-system,BlinkMacSystemFont,Apple SD Gothic Neo,Pretendard,Noto Sans KR,Segoe UI,sans-serif}:lang(ja),:lang(zh-Hant){word-break:normal;line-break:strict}body:lang(ja){font-family:-apple-system,BlinkMacSystemFont,Hiragino Sans,Noto Sans JP,Yu Gothic,sans-serif}body:lang(zh-Hant){font-family:-apple-system,BlinkMacSystemFont,PingFang TC,Noto Sans TC,Microsoft JhengHei,sans-serif}a{color:inherit}.wrap{max-width:1040px;margin:0 auto;padding:0 24px}header{justify-content:space-between;align-items:center;height:72px;display:flex}.logo{letter-spacing:-.02em;font-size:22px;font-weight:800;text-decoration:none}.logo span{color:var(--accent)}nav{gap:24px;font-size:15px;display:flex}nav a{color:var(--muted);text-decoration:none}nav a:hover{color:var(--text)}.langs{color:var(--muted);position:relative}.langs summary{cursor:pointer;list-style:none}.langs summary::-webkit-details-marker{display:none}.langs summary:after{content:"▾";margin-left:4px}.langs summary:hover{color:var(--text)}.langs div{z-index:1;background:var(--card);border:1px solid var(--line);white-space:nowrap;border-radius:14px;margin-top:8px;padding:8px 0;display:grid;position:absolute;right:0}.langs div a{padding:7px 18px}.langs [aria-current]{color:var(--text);font-weight:600}.hero{padding:96px 0 112px}.eyebrow{border:1px solid var(--line);color:var(--muted);letter-spacing:.04em;border-radius:999px;margin-bottom:20px;padding:4px 12px;font-size:13px;display:inline-block}h1{letter-spacing:-.035em;margin:0 0 16px;font-size:clamp(30px,8.6vw,76px);font-weight:800;line-height:1.12}h1 em{color:var(--accent);font-style:normal}.lead{color:var(--muted);letter-spacing:-.01em;margin:0 0 36px;font-size:clamp(20px,3vw,32px);font-weight:500;line-height:1.45}.cta{flex-wrap:wrap;gap:12px;display:flex}.btn{border:1px solid var(--line);border-radius:999px;padding:12px 22px;font-size:15px;font-weight:600;text-decoration:none;display:inline-block}.btn.primary{background:var(--text);color:var(--bg);border-color:var(--text)}section{border-top:1px solid var(--line);padding:72px 0}h2{letter-spacing:-.02em;margin:0 0 8px;font-size:32px}.apps{grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;display:grid}.app{background:var(--card);border:1px solid var(--line);border-radius:20px;flex-direction:column;padding:28px;display:flex}.app .icon{border-radius:18px;place-items:center;width:72px;height:72px;margin-bottom:20px;display:grid;overflow:hidden}.app .icon img{width:100%;height:100%}.app h3{letter-spacing:-.01em;margin:0;font-size:22px}.app p{color:var(--muted);flex:1;margin:8px 0 20px}.tag{background:var(--chip);color:var(--muted);border-radius:999px;align-self:flex-start;margin-bottom:14px;padding:2px 10px;font-size:12px;display:inline-block}.soon{border:1px solid var(--accent);color:var(--accent);border-radius:999px;align-self:flex-start;margin-bottom:16px;padding:6px 14px;font-size:14px;font-weight:600}.stores{flex-wrap:wrap;gap:8px;margin-bottom:16px;display:flex}.stores img{width:auto;height:36px;display:block}.store{background:var(--text);color:var(--bg);border-radius:999px;padding:6px 14px;font-size:14px;font-weight:600;text-decoration:none}.links{border-top:1px solid var(--line);flex-wrap:wrap;gap:6px 14px;padding-top:16px;font-size:14px;display:flex}.links a{color:var(--muted);text-decoration:none}.links a:hover{color:var(--text);text-decoration:underline}h2.gap{margin-bottom:32px}.others{grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin:20px 0 0;padding:0;font-size:14px;list-style:none;display:grid}.others li{border:1px solid var(--line);border-radius:16px;grid-template-columns:44px 1fr;align-items:center;column-gap:14px;padding:14px 16px;display:grid}.others img{border-radius:11px;grid-row:span 2;width:44px;height:44px}.others img.plain{border:1px solid var(--line);background:#fff;padding:6px}.others div{flex-wrap:wrap;gap:0 12px;font-size:13px;display:flex}.others a,.policies{color:var(--muted)}.others a:not(:hover),.policies a:not(:hover){-webkit-text-decoration-color:var(--line);text-decoration-color:var(--line)}.policies{padding:40px 0 0;font-size:13px}.policies h2{letter-spacing:0;color:var(--text);margin-bottom:12px;font-size:15px}.policies ul{margin:0;padding:0;list-style:none}.policies li{flex-wrap:wrap;gap:0 12px;margin:4px 0;display:flex}.policies li span{color:var(--text)}.contact{background:var(--text);color:var(--bg);border-radius:24px;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:24px;padding:40px;display:flex}.contact h2{font-size:28px}.contact p{opacity:.7;margin:0}.contact .btn{background:var(--bg);color:var(--text);border-color:var(--bg)}footer{color:var(--muted);padding:40px 0 56px;font-size:13px;line-height:1.8}footer .row span+span:before{content:"·";opacity:.6;margin:0 8px}@media (width<=600px){nav{gap:16px}nav .wide{display:none}.hero{padding:56px 0 72px}section{padding:56px 0}.policies{padding:32px 0 0}.contact{padding:28px}footer .row span{display:block}footer .row span+span:before{content:none}}</style>
   </head>
   <body>
     <div class="wrap">
       <header>
         <a class="logo" href="./">DDD<span>.</span></a>
         <nav>
-          <a href="#apps">만든 것</a>
-          <a href="#policies">약관·정책</a>
-          <a href="#contact">문의</a>
+          <a class="wide" href="#apps">Games</a>
+          <a class="wide" href="#contact">Contact</a>
+          <a class="wide" href="#policies">Policies</a>
+          <details class="langs">
+            <summary>English</summary>
+            <div>
+              <a href="/" lang="en" hreflang="en" aria-current="page">English</a>
+<a href="/ko/" lang="ko" hreflang="ko">한국어</a>
+<a href="/ja/" lang="ja" hreflang="ja">日本語</a>
+<a href="/zh-Hant/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a>
+<a href="/es/" lang="es" hreflang="es">Español</a>
+<a href="/pt-BR/" lang="pt-BR" hreflang="pt-BR">Português</a>
+<a href="/de/" lang="de" hreflang="de">Deutsch</a>
+<a href="/fr/" lang="fr" hreflang="fr">Français</a>
+<a href="/id/" lang="id" hreflang="id">Bahasa Indonesia</a>
+            </div>
+          </details>
         </nav>
       </header>
 
       <div class="hero">
         <span class="eyebrow">STUDIO</span>
-        <h1>오늘도 뭔가 <em>만드는 중</em></h1>
-        <p class="lead">뭐가 나올지는 저희도 몰라요.</p>
-        <script>
-          (() => {
-            const lines = [
-              "뭐가 나올지는 저희도 몰라요.",
-              "다음엔 또 다른 걸지도 몰라요.",
-              "만드는 게 재밌어서요.",
-              "다 되면 여기에 올려 둘게요.",
-              "어제도 그랬어요.",
-              "일단 만들고 생각해요.",
-              "하나만 더 만들고 잘게요.",
-              "이번엔 진짜 금방 끝나요.",
-              "심심할 틈이 없어요.",
-            ];
-            let last = null;
-            try {
-              last = localStorage.getItem("home.lead");
-            } catch {}
-            const rest = lines.filter((line) => line !== last);
-            const line = rest[Math.floor(Math.random() * rest.length)];
-            document.querySelector(".lead").textContent = line;
-            try {
-              localStorage.setItem("home.lead", line);
-            } catch {}
-          })();
-        </script>
+        <h1>games you didn't <em>see&nbsp;coming</em></h1>
+        <p class="lead">Neither did we.</p>
+        
         <div class="cta">
-          <a class="btn primary" href="#apps">둘러보기</a>
+          <a class="btn primary" href="#apps">Take a look</a>
           <a class="btn" href="mailto:contact@dee3.me">contact@dee3.me</a>
         </div>
       </div>
 
       <section id="apps">
-        <h2>만든 것</h2>
-        <p class="sub">iOS와 Android에서 쓸 수 있습니다.</p>
+        <h2 class="gap">Games</h2>
         <div class="apps">
           <article class="app">
-            <div class="icon"><img src="nawavara/icon.png" width="72" height="72" alt="" /></div>
-            <span class="tag">소셜 · 지역</span>
-            <h3>나와바라<span class="en">Nawavara</span></h3>
-            <p>지도에서 찾는 우리 동네 모임. 내 동네에서 모이고, 이야기하고, 만나요.</p>
-            <div class="stores">
-              <a href="https://apps.apple.com/app/apple-store/id6833378263?pt=126696895&amp;ct=web&amp;mt=8"><img src="nawavara/badge-app-store.png" width="130" height="40" alt="App Store에서 다운로드" /></a>
-              <a href="https://play.google.com/store/apps/details?id=me.dee3.nawavara&amp;referrer=utm_source%3Dweb"><img src="nawavara/badge-google-play.png" width="135" height="40" alt="Google Play에서 다운로드" /></a>
-            </div>
-            <div class="links">
-              <a href="nawavara/ko/support">고객 지원</a>
-              <a href="nawavara/ko/privacy">개인정보 처리방침</a>
-              <a href="nawavara/ko/terms">이용약관</a>
-            </div>
-          </article>
-
-          <article class="app">
-            <div class="icon plain"><img src="intervi/icon.png" width="72" height="72" alt="" /></div>
-            <span class="tag">취업 · AI</span>
-            <h3>면저비<span class="en">Intervi</span></h3>
-            <p>AI 면접관과 하는 모의 면접. 이력서와 채용 공고에 맞춘 질문과 자기소개서까지 한곳에서 준비해요.</p>
-            <div class="stores">
-              <a href="https://apps.apple.com/app/id6746072638"><img src="nawavara/badge-app-store.png" width="130" height="40" alt="App Store에서 다운로드" /></a>
-              <a href="https://play.google.com/store/apps/details?id=me.dee3.intervi&amp;referrer=utm_source%3Dweb"><img src="nawavara/badge-google-play.png" width="135" height="40" alt="Google Play에서 다운로드" /></a>
-            </div>
-            <div class="links">
-              <a href="intervi/ko/support">고객 지원</a>
-              <a href="intervi/ko/privacy">개인정보 처리방침</a>
-              <a href="intervi/ko/terms">이용약관</a>
-            </div>
-          </article>
-
-          <article class="app">
-            <div class="icon"><img src="applegame/icon.png" width="72" height="72" alt="" /></div>
-            <span class="tag">게임 · 퍼즐</span>
-            <h3>사과게임<span class="en">Apple Game</span></h3>
-            <p>합이 10이 되게 사과를 묶어 지우는 덧셈 퍼즐. 가입 없이 바로 시작하고, 친구와 순위를 겨뤄요.</p>
-            <div class="stores">
-              <a href="https://apps.apple.com/app/id6743545518"><img src="nawavara/badge-app-store.png" width="130" height="40" alt="App Store에서 다운로드" /></a>
-              <a href="https://play.google.com/store/apps/details?id=me.dee3.applegame&amp;referrer=utm_source%3Dweb"><img src="nawavara/badge-google-play.png" width="135" height="40" alt="Google Play에서 다운로드" /></a>
-            </div>
-            <div class="links">
-              <a href="applegame/ko/support">고객 지원</a>
-              <a href="applegame/ko/privacy">개인정보 처리방침</a>
-            </div>
-          </article>
-
-          <article class="app">
-            <div class="icon"><img src="huegrid/icon.png" width="72" height="72" alt="" /></div>
-            <span class="tag">게임 · 퍼즐</span>
-            <h3>Hue Grid</h3>
-            <p>칸을 누르면 규칙대로 색이 바뀌어요. 판 전체를 한 색으로 맞추는 퍼즐.</p>
-            <div class="stores">
-              <a href="https://apps.apple.com/app/id6840989476"><img src="nawavara/badge-app-store.png" width="130" height="40" alt="App Store에서 다운로드" /></a>
-              <a href="https://play.google.com/store/apps/details?id=me.dee3.huegrid&amp;referrer=utm_source%3Dweb"><img src="nawavara/badge-google-play.png" width="135" height="40" alt="Google Play에서 다운로드" /></a>
-            </div>
-            <div class="links">
-              <a href="huegrid/ko/support">고객 지원</a>
-              <a href="huegrid/ko/privacy">개인정보 처리방침</a>
-              <a href="huegrid/ko/terms">이용약관</a>
-            </div>
-          </article>
-
-          <article class="app">
-            <div class="icon"><img src="abysssignal/icon.png" width="72" height="72" alt="" /></div>
-            <span class="tag">게임 · 생존 탐험</span>
+            <div class="icon"><img src="/abysssignal/icon.png" width="72" height="72" alt="" /></div>
+            <span class="tag">Survival · Exploration</span>
             <h3>Abyss Signal</h3>
-            <p>낯선 행성의 바다에서 살아남는 수중 탐험 게임. 잠수 장비를 만들고, 방치된 연구거점을 복구하며 더 깊이 내려가요.</p>
-            <span class="soon">출시 전</span>
+            <p>Survive the seas of an unknown planet. Build your gear, bring abandoned stations back to life, and go deeper.</p>
+            <span class="soon">Coming soon</span>
+          </article>
+
+          <article class="app">
+            <div class="icon"><img src="/huegrid/icon.png" width="72" height="72" alt="" /></div>
+            <span class="tag">Puzzle</span>
+            <h3>Hue Grid</h3>
+            <p>Tap a cell, colors flip by the rule. Turn the whole board into one color.</p>
+            <div class="stores">
+              <a class="store" href="https://apps.apple.com/app/id6840989476">App Store</a>
+<a class="store" href="https://play.google.com/store/apps/details?id=me.dee3.huegrid&amp;referrer=utm_source%3Dweb">Google Play</a>
+            </div>
+            <div class="links">
+              <a href="/huegrid/terms">Terms of Service</a>
+<a href="/huegrid/privacy">Privacy Policy</a>
+<a href="/huegrid/support">Support</a>
+            </div>
           </article>
         </div>
-      </section>
-
-      <section id="policies">
-        <h2>약관·정책</h2>
-        <p class="sub">Terms and Policies</p>
-        <div class="policies">
-          <div>
-            <h3>나와바라 · Nawavara</h3>
-            <ul>
-              <li><a href="nawavara/ko/terms">이용약관</a> <span class="alt">· <a href="nawavara/terms">EN</a></span></li>
-              <li><a href="nawavara/ko/privacy">개인정보 처리방침</a> <span class="alt">· <a href="nawavara/privacy">EN</a></span></li>
-              <li><a href="nawavara/ko/location">위치기반서비스 이용약관</a> <span class="alt">· <a href="nawavara/location">EN</a></span></li>
-              <li><a href="nawavara/ko/child-safety">아동 안전 표준</a> <span class="alt">· <a href="nawavara/child-safety">EN</a></span></li>
-              <li><a href="nawavara/ko/support">고객 지원</a> <span class="alt">· <a href="nawavara/support">EN</a></span></li>
-            </ul>
-          </div>
-          <div>
-            <h3>면저비 · Intervi</h3>
-            <ul>
-              <li><a href="intervi/ko/terms">이용약관</a> <span class="alt">· <a href="intervi/terms">EN</a></span></li>
-              <li><a href="intervi/ko/privacy">개인정보 처리방침</a> <span class="alt">· <a href="intervi/privacy">EN</a></span></li>
-              <li><a href="intervi/ko/support">고객 지원</a> <span class="alt">· <a href="intervi/support">EN</a></span></li>
-            </ul>
-          </div>
-          <div>
-            <h3>사과게임 · Apple Game</h3>
-            <ul>
-              <li><a href="applegame/ko/privacy">개인정보 처리방침</a> <span class="alt">· <a href="applegame/privacy">EN</a></span></li>
-              <li><a href="applegame/ko/support">고객 지원</a> <span class="alt">· <a href="applegame/support">EN</a></span></li>
-            </ul>
-          </div>
-          <div>
-            <h3>Hue Grid</h3>
-            <ul>
-              <li><a href="huegrid/ko/terms">이용약관</a> <span class="alt">· <a href="huegrid/terms">EN</a></span></li>
-              <li><a href="huegrid/ko/privacy">개인정보 처리방침</a> <span class="alt">· <a href="huegrid/privacy">EN</a></span></li>
-              <li><a href="huegrid/ko/support">고객 지원</a> <span class="alt">· <a href="huegrid/support">EN</a></span></li>
-            </ul>
-          </div>
-          <div>
-            <h3>계정 · Account</h3>
-            <ul>
-              <li><a href="account/">계정 삭제</a> <span class="alt">· Delete account</span></li>
-              <li>모든 앱의 데이터와 로그인 계정을 지웁니다.</li>
-            </ul>
-          </div>
-        </div>
+        <ul class="others" aria-label="Our other apps">
+          <li>
+            <img src="/applegame/icon.png" width="44" height="44" alt="" />
+            <strong>Apple Game</strong>
+            <div><a href="https://apps.apple.com/app/id6743545518" aria-label="Apple Game App Store">App Store</a> <a href="https://play.google.com/store/apps/details?id=me.dee3.applegame&amp;referrer=utm_source%3Dweb" aria-label="Apple Game Google Play">Google Play</a></div>
+          </li>
+<li>
+            <img src="/nawavara/icon.png" width="44" height="44" alt="" />
+            <strong>Nawavara</strong>
+            <div><a href="https://apps.apple.com/app/apple-store/id6833378263?pt=126696895&amp;ct=web&amp;mt=8" aria-label="Nawavara App Store">App Store</a> <a href="https://play.google.com/store/apps/details?id=me.dee3.nawavara&amp;referrer=utm_source%3Dweb" aria-label="Nawavara Google Play">Google Play</a></div>
+          </li>
+<li>
+            <img class="plain" src="/intervi/icon.png" width="44" height="44" alt="" />
+            <strong>Intervi</strong>
+            <div><a href="https://apps.apple.com/app/id6746072638" aria-label="Intervi App Store">App Store</a> <a href="https://play.google.com/store/apps/details?id=me.dee3.intervi&amp;referrer=utm_source%3Dweb" aria-label="Intervi Google Play">Google Play</a></div>
+          </li>
+        </ul>
       </section>
 
       <section id="contact">
         <div class="contact">
           <div>
-            <h2>문의</h2>
-            <p>이용 문의, 제휴, 그 밖의 무엇이든 메일로 보내 주세요.</p>
+            <h2>Contact</h2>
+            <p>Questions, partnerships, anything else. Just email us.</p>
           </div>
           <a class="btn" href="mailto:contact@dee3.me">contact@dee3.me</a>
         </div>
       </section>
 
+      <section id="policies" class="policies">
+        <h2>Policies</h2>
+        <ul>
+          <li><span>Hue Grid</span> <a href="/huegrid/terms">Terms of Service</a>
+<a href="/huegrid/privacy">Privacy Policy</a>
+<a href="/huegrid/support">Support</a></li>
+<li><span>Apple Game</span> <a href="/applegame/privacy">Privacy Policy</a>
+<a href="/applegame/support">Support</a></li>
+<li><span>Nawavara</span> <a href="/nawavara/terms">Terms of Service</a>
+<a href="/nawavara/privacy">Privacy Policy</a>
+<a href="/nawavara/location">Location-Based Services Terms</a>
+<a href="/nawavara/child-safety">Child Safety Standards</a>
+<a href="/nawavara/support">Support</a></li>
+<li><span>Intervi</span> <a href="/intervi/terms">Terms of Service</a>
+<a href="/intervi/privacy">Privacy Policy</a>
+<a href="/intervi/support">Support</a></li>
+          <li><span>Account</span> <a href="/account/?lang=en">Delete account</a> Deletes your sign-in account and your data in all our apps.</li>
+        </ul>
+      </section>
+
       <footer>
-        <div class="row"><span>상호 DDD</span><span>대표 김동현</span><span>사업자등록번호 762-50-01062</span></div>
-        <div class="row"><span>통신판매업 신고번호 2025-경기군포-0276</span><span>경기도 군포시 용호1로 56, 502-1호 37(당동, 대림프라자)</span></div>
+        <div class="row"><span>Business name: DDD</span><span>Representative: Kim Donghyeon</span><span>Business registration number: 762-50-01062</span></div>
+        <div class="row"><span>Mail-order business report number: 2025-경기군포-0276</span><span>502-1 37, Daelim Plaza, 56 Yongho 1-ro, Gunpo-si, Gyeonggi-do (Dang-dong), Republic of Korea</span></div>
         <div class="row"><span>contact@dee3.me</span><span>© 2026 DDD</span></div>
       </footer>
     </div>
