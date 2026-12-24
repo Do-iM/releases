@@ -1,0 +1,46 @@
+# iOS 빌드가 맥을 배정받지 못해 시작도 못 하고 끝나면 30분 뒤 그 작업만 다시 돌린다 (여섯 번째 시도까지).
+# GitHub 이 "The job was not acquired by Runner of type hosted" 로 취소하는 때다. 이때 실행은 failure, 작업은 스텝 0개로 끝난다.
+# 스텝이 하나라도 돌았거나 사람이 취소한 것(실행이 cancelled)은 건드리지 않는다. 성공한 Android 도 다시 올리지 않는다.
+# GITHUB_TOKEN 으로 다시 돌린 실행은 이 워크플로를 또 부르지 않을 수 있어, 한 번 시작하면 끝날 때까지 지켜본다.
+name: retry-no-runner
+
+on:
+  workflow_run:
+    workflows: [tauri-mobile, godot-mobile]
+    types: [completed]
+
+permissions:
+  actions: write
+
+concurrency:
+  group: retry-${{ github.event.workflow_run.id }}
+
+jobs:
+  retry:
+    if: github.event.workflow_run.conclusion == 'failure'
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - name: Re-run the job that never got a runner
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          RUN: ${{ github.event.workflow_run.id }}
+        run: |
+          state() { gh api "repos/$GH_REPO/actions/runs/$RUN" --jq '"\(.status) \(.conclusion) \(.run_attempt)"'; }
+          while true; do
+            read -r status conclusion attempt <<<"$(state)"
+            if [ "$status" != completed ]; then sleep 120; continue; fi
+            if [ "$conclusion" != failure ]; then echo "끝: $conclusion (시도 $attempt)"; exit 0; fi
+            if [ "$attempt" -ge 6 ]; then echo "::warning::여섯 번 모두 맥을 배정받지 못했다."; exit 0; fi
+            job=$(gh api "repos/$GH_REPO/actions/runs/$RUN/attempts/$attempt/jobs?per_page=100" --jq '
+              [.jobs[] | select(.conclusion != "success" and .conclusion != "skipped")]
+              | if length == 1 and (.[0].steps | length) == 0 and (.[0].runner_name // "") == "" then .[0].id else empty end')
+            if [ -z "$job" ]; then echo "배정 실패가 아니다. 다시 돌리지 않는다."; exit 0; fi
+            sleep 1800
+            # 그사이 사람이 다시 돌렸으면 그 결과를 본다
+            if [ "$(state)" != "$status $conclusion $attempt" ]; then continue; fi
+            gh run rerun --job "$job"
+            echo "::notice::맥을 배정받지 못한 작업 $job 을 다시 돌렸다 (시도 $((attempt + 1)))."
+            sleep 60
+          done
