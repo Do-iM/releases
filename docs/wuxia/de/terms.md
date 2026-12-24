@@ -99,4 +99,4 @@ Der Betreiber duldet keine anstößigen Inhalte und keine Belästigung anderer N
 
 ## Änderungsverlauf
 
-- 25. Dezember 2026: erste Fassung (Version 1)
+- 25\. Dezember 2026: erste Fassung (Version 1)
