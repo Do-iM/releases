@@ -216,7 +216,7 @@ h2 {
 }
 .apps {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr));
   gap: 20px;
 }
 .app {
@@ -249,6 +249,11 @@ h2 {
   margin: 8px 0 20px;
   color: var(--muted);
   flex: 1;
+}
+.app p small {
+  display: block;
+  margin-top: 6px;
+  font-size: 13px;
 }
 .tag {
   align-self: flex-start;
@@ -551,6 +556,28 @@ footer .row span + span::before {
         <h2 class="gap">Game</h2>
         <div class="apps">
           <article class="app">
+            <div class="icon"><img src="/wuxia/icon.png" width="72" height="72" alt="" /></div>
+            <span class="tag">RPG aksi · Wuxia</span>
+            <h3>Peerless Wulin Road</h3>
+            <p>Hadapi 27 sekte bela diri dalam pertarungan pixel art yang kamu kendalikan sendiri. Kumpulkan 164 tokoh dan ganti jurusnya.</p>
+            <div class="stores">
+              <a class="store" href="https://play.google.com/store/apps/details?id=me.dee3.wuxia&amp;referrer=utm_source%3Dlink%26utm_campaign%3Dweb-home">Google Play</a>
+            </div>
+            <div class="links">
+              <a href="/wuxia/terms">Ketentuan Layanan</a>
+<a href="/wuxia/privacy">Kebijakan Privasi</a>
+<a href="/wuxia/support">Bantuan</a>
+            </div>
+          </article>
+
+          <article class="app">
+            <div class="icon"><img src="/spinroar/icon.png" width="72" height="72" alt="" /></div>
+            <div class="tags"><span class="tag">Aksi · Duel</span> <span class="tag new">Segera hadir</span></div>
+            <h3>Spinroar</h3>
+            <p>Rakit gasingmu dari berbagai komponen, luncurkan, lalu dorong lawan keluar arena.</p>
+          </article>
+
+          <article class="app">
             <div class="icon"><a href="/abysssignal/id/" tabindex="-1" aria-hidden="true"><img src="/abysssignal/icon.png" width="72" height="72" alt="" /></a></div>
             <div class="tags"><span class="tag">Bertahan hidup · Eksplorasi</span> <span class="tag new">Segera hadir</span></div>
             <h3><a href="/abysssignal/id/">Abyss Signal</a></h3>
@@ -606,7 +633,10 @@ footer .row span + span::before {
       <section id="policies" class="policies">
         <h2>Kebijakan</h2>
         <ul>
-          <li><span>Hue Grid</span> <a href="/huegrid/terms">Ketentuan Layanan</a>
+          <li><span>Peerless Wulin Road</span> <a href="/wuxia/terms">Ketentuan Layanan</a>
+<a href="/wuxia/privacy">Kebijakan Privasi</a>
+<a href="/wuxia/support">Bantuan</a></li>
+<li><span>Hue Grid</span> <a href="/huegrid/terms">Ketentuan Layanan</a>
 <a href="/huegrid/privacy">Kebijakan Privasi</a>
 <a href="/huegrid/support">Bantuan</a></li>
 <li><span>Apple Game</span> <a href="/applegame/privacy">Kebijakan Privasi</a>

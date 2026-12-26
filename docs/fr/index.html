@@ -216,7 +216,7 @@ h2 {
 }
 .apps {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr));
   gap: 20px;
 }
 .app {
@@ -249,6 +249,11 @@ h2 {
   margin: 8px 0 20px;
   color: var(--muted);
   flex: 1;
+}
+.app p small {
+  display: block;
+  margin-top: 6px;
+  font-size: 13px;
 }
 .tag {
   align-self: flex-start;
@@ -551,6 +556,28 @@ footer .row span + span::before {
         <h2 class="gap">Jeux</h2>
         <div class="apps">
           <article class="app">
+            <div class="icon"><img src="/wuxia/icon.png" width="72" height="72" alt="" /></div>
+            <span class="tag">Action-RPG · Wuxia</span>
+            <h3>Peerless Wulin Road</h3>
+            <p>Affrontez 27 sectes d'arts martiaux dans des combats en pixel art que vous contrôlez vous-même. Réunissez 164 personnages et changez leurs techniques.</p>
+            <div class="stores">
+              <a class="store" href="https://play.google.com/store/apps/details?id=me.dee3.wuxia&amp;referrer=utm_source%3Dlink%26utm_campaign%3Dweb-home">Google Play</a>
+            </div>
+            <div class="links">
+              <a href="/wuxia/fr/terms">Conditions d'utilisation</a>
+<a href="/wuxia/fr/privacy">Politique de confidentialité</a>
+<a href="/wuxia/fr/support">Assistance</a>
+            </div>
+          </article>
+
+          <article class="app">
+            <div class="icon"><img src="/spinroar/icon.png" width="72" height="72" alt="" /></div>
+            <div class="tags"><span class="tag">Action · Duels</span> <span class="tag new">Bientôt disponible</span></div>
+            <h3>Spinroar</h3>
+            <p>Assemblez votre toupie pièce par pièce, lancez-la et éjectez vos rivaux de l'arène.</p>
+          </article>
+
+          <article class="app">
             <div class="icon"><a href="/abysssignal/fr/" tabindex="-1" aria-hidden="true"><img src="/abysssignal/icon.png" width="72" height="72" alt="" /></a></div>
             <div class="tags"><span class="tag">Survie · Exploration</span> <span class="tag new">Bientôt disponible</span></div>
             <h3><a href="/abysssignal/fr/">Abyss Signal</a></h3>
@@ -606,7 +633,10 @@ footer .row span + span::before {
       <section id="policies" class="policies">
         <h2>Conditions</h2>
         <ul>
-          <li><span>Hue Grid</span> <a href="/huegrid/fr/terms">Conditions d'utilisation</a>
+          <li><span>Peerless Wulin Road</span> <a href="/wuxia/fr/terms">Conditions d'utilisation</a>
+<a href="/wuxia/fr/privacy">Politique de confidentialité</a>
+<a href="/wuxia/fr/support">Assistance</a></li>
+<li><span>Hue Grid</span> <a href="/huegrid/fr/terms">Conditions d'utilisation</a>
 <a href="/huegrid/fr/privacy">Politique de confidentialité</a>
 <a href="/huegrid/fr/support">Assistance</a></li>
 <li><span>Apple Game</span> <a href="/applegame/fr/privacy">Politique de confidentialité</a>
