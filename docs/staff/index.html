@@ -1,15 +1,12 @@
 <!doctype html>
-<html lang="ko" class="staff">
+<!-- 주소가 /dev/ 로 바뀌었다. 예전 주소로 온 사람을 보낸다. -->
+<html lang="ko">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <!-- 공개 주소에 올라가지만 검색에는 나오지 않게 한다. -->
     <meta name="robots" content="noindex" />
-    <title>게임 현황</title>
-    <script type="module" crossorigin src="/staff/assets/app-CexFiiXO.js"></script>
-    <link rel="stylesheet" crossorigin href="/staff/assets/a-B0-3MqZF.css">
+    <title>개발자 페이지</title>
+    <script>location.replace("/dev/" + location.hash);</script>
+    <noscript><meta http-equiv="refresh" content="0; url=/dev/" /></noscript>
   </head>
-  <body>
-    <div id="root"></div>
-  </body>
+  <body><a href="/dev/">개발자 페이지로 가기</a></body>
 </html>
