@@ -1,0 +1,204 @@
+<!doctype html>
+<!-- 원본: sites/apps/home (빌드해서 releases/docs 로 낸다). 여기를 직접 고치지 않는다. -->
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Intervi - DDD</title>
+    <meta name="description" content="Treine com entrevistadores de IA que perguntam com base na vaga e na sua carta de apresentação, e veja o que melhorar." />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="DDD" />
+    <meta property="og:title" content="Intervi" />
+    <meta property="og:description" content="Treine com entrevistadores de IA que perguntam com base na vaga e na sua carta de apresentação, e veja o que melhorar." />
+    <meta property="og:url" content="https://apps.dee3.me/intervi/pt-BR/" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:image" content="https://apps.dee3.me/intervi/share-pt-BR.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Intervi" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="canonical" href="https://apps.dee3.me/intervi/pt-BR/" />
+    <link rel="alternate" hreflang="en" href="https://apps.dee3.me/intervi/" />
+    <link rel="alternate" hreflang="ko" href="https://apps.dee3.me/intervi/ko/" />
+    <link rel="alternate" hreflang="ja" href="https://apps.dee3.me/intervi/ja/" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://apps.dee3.me/intervi/zh-Hant/" />
+    <link rel="alternate" hreflang="es" href="https://apps.dee3.me/intervi/es/" />
+    <link rel="alternate" hreflang="pt-BR" href="https://apps.dee3.me/intervi/pt-BR/" />
+    <link rel="alternate" hreflang="de" href="https://apps.dee3.me/intervi/de/" />
+    <link rel="alternate" hreflang="fr" href="https://apps.dee3.me/intervi/fr/" />
+    <link rel="alternate" hreflang="id" href="https://apps.dee3.me/intervi/id/" />
+    <link rel="alternate" hreflang="x-default" href="https://apps.dee3.me/intervi/" />
+    <link rel="icon" href="/intervi/icon.png" type="image/png" />
+    <link rel="apple-touch-icon" href="/intervi/icon.png" />
+    <meta name="theme-color" content="#111111" />
+    <style>
+      * { box-sizing: border-box; }
+      body { margin: 0; font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Hiragino Sans", "PingFang TC", "Noto Sans KR", "Segoe UI", sans-serif; word-break: keep-all; overflow-wrap: anywhere; -webkit-font-smoothing: antialiased; }
+      :lang(ja), :lang(zh-Hant) { word-break: normal; }
+      a { color: inherit; }
+      button { font: inherit; color: inherit; cursor: pointer; }
+      small { display: block; margin-top: 4px; font-size: 13px; font-weight: 400; opacity: 0.75; }
+      .bar { display: flex; justify-content: space-between; align-items: center; padding: 20px clamp(20px, 4vw, 56px); font-size: 15px; font-weight: 600; }
+      .bar > a { font-weight: 800; font-size: 20px; text-decoration: none; }
+      .langs { position: relative; }
+      .langs summary { cursor: pointer; list-style: none; }
+      .langs summary::-webkit-details-marker { display: none; }
+      .langs summary::after { content: "▾"; margin-left: 4px; }
+      .langs div { position: absolute; right: 0; z-index: 9; display: grid; margin-top: 8px; padding: 8px 0; background: #17151f; color: #fff; border-radius: 14px; white-space: nowrap; }
+      .langs div a { padding: 7px 18px; text-decoration: none; opacity: 0.75; }
+      .langs [aria-current], .langs div a:hover { opacity: 1; }
+      .stores { display: flex; flex-wrap: wrap; gap: 10px; }
+      .stores img { display: block; height: 46px; }
+      .store { padding: 10px 22px; background: var(--store, #17151f); color: var(--store-text, #fff); border-radius: 999px; font-weight: 700; text-decoration: none; }
+      footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 24px; padding: 18px clamp(20px, 4vw, 56px) 24px; font-size: 13px; }
+      .links { display: flex; flex-wrap: wrap; gap: 4px 16px; }
+      .links a { text-decoration: none; }
+      .links a:hover { text-decoration: underline; }
+      html { background: #111; color-scheme: dark; }
+      body { min-height: 100vh; min-height: 100svh; display: flex; flex-direction: column; color: #f2f2f2; --store: #2b2b2e; }
+      main { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; width: 100%; max-width: 900px; margin: 0 auto; padding: 8px 20px 24px; }
+      .panel { display: flex; justify-content: center; gap: clamp(10px, 4vw, 52px); width: 100%; }
+      .panel button { flex: 0 1 220px; padding: 0; border: 0; background: none; opacity: 0.4; transition: opacity 0.35s, transform 0.35s; transform: scale(0.92); transform-origin: 50% 100%; }
+      .panel button:hover { opacity: 0.75; }
+      .panel button[aria-pressed="true"] { opacity: 1; transform: none; }
+      .panel img { display: block; width: 100%; height: auto; }
+      .panel span { position: relative; display: block; width: fit-content; margin: -14px auto 0; padding: 5px 16px; border: 3px solid #111; border-radius: 999px; background: #555; font-size: clamp(13px, 1.7vw, 17px); font-weight: 700; white-space: nowrap; }
+      .panel [aria-pressed="true"] span { border-color: #ff7043; }
+      .ask { position: relative; width: 100%; min-height: 118px; margin-top: 22px; padding: 24px 28px; border-radius: 28px; background: #607d8b; font-size: clamp(19px, 2.7vw, 27px); line-height: 1.4; font-weight: 600; }
+      .ask::before { content: ""; position: absolute; top: -9px; left: var(--at, 50%); width: 22px; height: 22px; background: inherit; transform: translateX(-50%) rotate(45deg); transition: left 0.3s; }
+      .mine { align-self: flex-end; max-width: 85%; margin: 12px 0 0; padding: 11px 18px; border-radius: 20px 20px 4px; background: #ff7043; color: #1a0d07; font-weight: 600; }
+      .mine:empty { display: none; }
+      form { display: flex; gap: 10px; width: 100%; margin-top: 14px; }
+      form[hidden] { display: none; }
+      input { flex: 1; min-width: 0; padding: 14px 18px; border: 1px solid #444; border-radius: 16px; background: #1d1d1f; color: inherit; font: inherit; }
+      form button { width: 56px; border: 0; border-radius: 16px; background: #ff7043; color: #fff; font-size: 24px; font-weight: 800; }
+      .hush { width: 100%; margin: 8px 0 0; font-size: 13px; color: #9a9a9f; }
+      .again { margin-top: 14px; padding: 12px 24px; border: 0; border-radius: 999px; background: #ff7043; color: #1a0d07; font-weight: 800; }
+      .again[hidden] { display: none; }
+      .intro { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 14px 28px; width: 100%; margin-top: clamp(24px, 5vh, 44px); padding-top: 22px; border-top: 1px solid #2c2c2f; }
+      h1 { margin: 0; font-size: clamp(38px, 5vw, 56px); line-height: 1; font-weight: 900; letter-spacing: -0.05em; color: #ff7043; }
+      .intro p { margin: 0; font-size: 16px; line-height: 1.5; }
+      footer { color: #9a9a9f; }
+      :focus-visible { outline: 3px solid #ff7043; outline-offset: 3px; border-radius: 16px; }
+      @media (max-width: 760px) { .intro { grid-template-columns: 1fr; } .ask { padding: 18px 20px; min-height: 104px; } }
+      @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+    </style>
+  </head>
+  <body>
+    <header class="bar">
+      <a href="/pt-BR/">DDD.</a>
+      <details class="langs"><summary>Português</summary><div><a href="/intervi/" lang="en" hreflang="en">English</a>
+<a href="/intervi/ko/" lang="ko" hreflang="ko">한국어</a>
+<a href="/intervi/ja/" lang="ja" hreflang="ja">日本語</a>
+<a href="/intervi/zh-Hant/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a>
+<a href="/intervi/es/" lang="es" hreflang="es">Español</a>
+<a href="/intervi/pt-BR/" lang="pt-BR" hreflang="pt-BR" aria-current="page">Português</a>
+<a href="/intervi/de/" lang="de" hreflang="de">Deutsch</a>
+<a href="/intervi/fr/" lang="fr" hreflang="fr">Français</a>
+<a href="/intervi/id/" lang="id" hreflang="id">Bahasa Indonesia</a></div></details>
+    </header>
+    <main>
+      <div class="panel"></div>
+      <div class="ask"></div>
+      <p class="mine"></p>
+      <form>
+        <input maxlength="200" autocomplete="off" placeholder="Escreva sua resposta" aria-label="Escreva sua resposta" />
+        <button aria-label="Enviar">↑</button>
+      </form>
+      <p class="hush">Sua resposta só aparece nesta tela. Ela não é enviada nem salva.</p>
+      <button class="again" hidden>De novo</button>
+      <div class="intro">
+        <h1>Intervi</h1>
+        <p>Treine com entrevistadores de IA que perguntam com base na vaga e na sua carta de apresentação, e veja o que melhorar.</p>
+        <div class="stores"><a class="store" href="https://apps.apple.com/app/apple-store/id6746072638?pt=126696895&amp;ct=web-home&amp;mt=8">App Store</a>
+<a class="store" href="https://play.google.com/store/apps/details?id=me.dee3.intervi&amp;referrer=utm_source%3Dweb">Google Play</a></div>
+      </div>
+    </main>
+    <footer>
+      <div class="links"><a href="/intervi/pt-BR/terms">Termos de Serviço</a>
+<a href="/intervi/pt-BR/privacy">Política de Privacidade</a>
+<a href="/intervi/pt-BR/support">Suporte</a></div>
+      <span>© 2026 DDD</span>
+    </footer>
+    <script>
+      // 정해 둔 질문 셋을 차례로 묻는다. 적은 답은 이 화면에만 보이고 보내거나 저장하지 않는다.
+      const T = {"who":["Mr. Press","Mr. Basic","Mr. High"],"ask":["Por que devemos escolher você, e não os outros candidatos de hoje?","Conte um problema que você resolveu há pouco tempo. Como fez?","Se fosse refazer esse trabalho do zero, o que mudaria?"],"end":"É isso por hoje. No app, agora você veria sua nota, o que foi bem e o que melhorar."};
+      const $ = (q) => document.querySelector(q);
+      const ask = $(".ask"), mine = $(".mine"), form = $("form"), input = $("input"), again = $(".again"), hush = $(".hush");
+      const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+      let typing, answered = new Set();
+      const seats = T.who.map((name, i) => {
+        const b = document.createElement("button");
+        b.innerHTML = `<img src="/intervi/interviewer-${i + 1}.webp" width="472" height="400" alt="" /><span></span>`;
+        b.lastChild.textContent = name;
+        b.onclick = () => {
+          if (form.hidden) restart();
+          mine.textContent = "";
+          turn(i);
+        };
+        return b;
+      });
+      $(".panel").append(...seats);
+      let at = 0;
+      function say(text) {
+        clearInterval(typing);
+        if (still) return void (ask.textContent = text);
+        const letters = [...text];
+        let n = 0;
+        ask.textContent = "";
+        typing = setInterval(() => {
+          ask.textContent = letters.slice(0, ++n).join("");
+          if (n >= letters.length) clearInterval(typing);
+        }, 28);
+      }
+      function turn(i) {
+        at = i;
+        seats.forEach((b, n) => (b.ariaPressed = String(n === i)));
+        const [a, b] = [seats[i].getBoundingClientRect(), ask.getBoundingClientRect()];
+        ask.style.setProperty("--at", `${((a.left + a.width / 2 - b.left) / b.width) * 100}%`);
+        say(T.ask[i]);
+      }
+      form.onsubmit = (e) => {
+        e.preventDefault();
+        const text = input.value.trim();
+        if (!text) return input.focus();
+        input.value = "";
+        mine.textContent = text;
+        answered.add(at);
+        const next = [1, 2, 0].find((i) => !answered.has(i));
+        if (next !== undefined) return turn(next);
+        seats.forEach((b) => (b.ariaPressed = "true"));
+        ask.style.setProperty("--at", "50%");
+        say(T.end);
+        form.hidden = hush.hidden = true;
+        again.hidden = false;
+      };
+      function restart() {
+        answered = new Set();
+        mine.textContent = "";
+        form.hidden = hush.hidden = false;
+        again.hidden = true;
+      }
+      again.onclick = () => {
+        restart();
+        turn(1);
+      };
+      turn(1);
+    </script>
+    <script>
+      // 주소 뒤의 ?c=<이름> 을 스토어 링크의 캠페인 이름으로 넘긴다 (홍보 글마다 나눠 보려고).
+      {
+        const c = new URLSearchParams(location.search).get("c");
+        if (/^[\w-]{1,40}$/.test(c ?? "")) {
+          for (const a of document.querySelectorAll(".stores a")) {
+            const url = new URL(a.href);
+            if (url.searchParams.has("ct")) url.searchParams.set("ct", c);
+            if (url.searchParams.has("referrer")) url.searchParams.set("referrer", `utm_source=link&utm_campaign=${c}`);
+            a.href = url;
+          }
+          for (const a of document.querySelectorAll(".langs a")) a.search = `?c=${c}`;
+        }
+      }
+    </script>
+  </body>
+</html>

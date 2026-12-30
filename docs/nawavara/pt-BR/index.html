@@ -1,0 +1,192 @@
+<!doctype html>
+<!-- 원본: sites/apps/home (빌드해서 releases/docs 로 낸다). 여기를 직접 고치지 않는다. -->
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Nawavara - DDD</title>
+    <meta name="description" content="Ache encontros no mapa da sua região, converse no chat antes de ir e conheça quem mora por perto." />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="DDD" />
+    <meta property="og:title" content="Nawavara" />
+    <meta property="og:description" content="Ache encontros no mapa da sua região, converse no chat antes de ir e conheça quem mora por perto." />
+    <meta property="og:url" content="https://apps.dee3.me/nawavara/pt-BR/" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:image" content="https://apps.dee3.me/nawavara/share-pt-BR.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Nawavara" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="canonical" href="https://apps.dee3.me/nawavara/pt-BR/" />
+    <link rel="alternate" hreflang="en" href="https://apps.dee3.me/nawavara/" />
+    <link rel="alternate" hreflang="ko" href="https://apps.dee3.me/nawavara/ko/" />
+    <link rel="alternate" hreflang="ja" href="https://apps.dee3.me/nawavara/ja/" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://apps.dee3.me/nawavara/zh-Hant/" />
+    <link rel="alternate" hreflang="es" href="https://apps.dee3.me/nawavara/es/" />
+    <link rel="alternate" hreflang="pt-BR" href="https://apps.dee3.me/nawavara/pt-BR/" />
+    <link rel="alternate" hreflang="de" href="https://apps.dee3.me/nawavara/de/" />
+    <link rel="alternate" hreflang="fr" href="https://apps.dee3.me/nawavara/fr/" />
+    <link rel="alternate" hreflang="id" href="https://apps.dee3.me/nawavara/id/" />
+    <link rel="alternate" hreflang="x-default" href="https://apps.dee3.me/nawavara/" />
+    <link rel="icon" href="/nawavara/icon.png" type="image/png" />
+    <link rel="apple-touch-icon" href="/nawavara/icon.png" />
+    <meta name="theme-color" content="#f2f3f0" />
+    <style>
+      * { box-sizing: border-box; }
+      body { margin: 0; font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Hiragino Sans", "PingFang TC", "Noto Sans KR", "Segoe UI", sans-serif; word-break: keep-all; overflow-wrap: anywhere; -webkit-font-smoothing: antialiased; }
+      :lang(ja), :lang(zh-Hant) { word-break: normal; }
+      a { color: inherit; }
+      button { font: inherit; color: inherit; cursor: pointer; }
+      small { display: block; margin-top: 4px; font-size: 13px; font-weight: 400; opacity: 0.75; }
+      .bar { display: flex; justify-content: space-between; align-items: center; padding: 20px clamp(20px, 4vw, 56px); font-size: 15px; font-weight: 600; }
+      .bar > a { font-weight: 800; font-size: 20px; text-decoration: none; }
+      .langs { position: relative; }
+      .langs summary { cursor: pointer; list-style: none; }
+      .langs summary::-webkit-details-marker { display: none; }
+      .langs summary::after { content: "▾"; margin-left: 4px; }
+      .langs div { position: absolute; right: 0; z-index: 9; display: grid; margin-top: 8px; padding: 8px 0; background: #17151f; color: #fff; border-radius: 14px; white-space: nowrap; }
+      .langs div a { padding: 7px 18px; text-decoration: none; opacity: 0.75; }
+      .langs [aria-current], .langs div a:hover { opacity: 1; }
+      .stores { display: flex; flex-wrap: wrap; gap: 10px; }
+      .stores img { display: block; height: 46px; }
+      .store { padding: 10px 22px; background: var(--store, #17151f); color: var(--store-text, #fff); border-radius: 999px; font-weight: 700; text-decoration: none; }
+      footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 24px; padding: 18px clamp(20px, 4vw, 56px) 24px; font-size: 13px; }
+      .links { display: flex; flex-wrap: wrap; gap: 4px 16px; }
+      .links a { text-decoration: none; }
+      .links a:hover { text-decoration: underline; }
+      html { background: #f2f3f0; }
+      body { position: relative; min-height: 100vh; min-height: 100svh; display: flex; flex-direction: column; color: #12261d; overflow-x: hidden; }
+      main { flex: 1; display: grid; grid-template-columns: minmax(340px, 430px) 1fr; gap: 24px clamp(24px, 4vw, 64px); padding: 8px clamp(20px, 4vw, 56px) 16px; }
+      .side { display: flex; flex-direction: column; justify-content: center; gap: 20px; }
+      h1 { margin: 0; font-size: clamp(56px, 6.6vw, 96px); line-height: 1; font-weight: 900; letter-spacing: -0.06em; color: #0b8a56; }
+      .say { margin: 0; font-size: 19px; line-height: 1.5; font-weight: 600; }
+      .map { position: absolute; inset: 0 0 0 24%; overflow: hidden; container-type: size; -webkit-mask: linear-gradient(90deg, transparent 14%, #000 32%); mask: linear-gradient(90deg, transparent 14%, #000 32%); }
+      /* 그림이 자리를 꽉 채우게 하고, 이름표의 단추가 그림과 같이 움직이게 한다 */
+      .sheet { --w: max(100cqw, 100cqh * 1.11); position: absolute; left: calc((100cqw - var(--w)) / 4); top: min(0px, (100cqh - var(--w) / 1.11) * 0.6 + 45px); width: var(--w); aspect-ratio: 1110 / 1000; }
+      .sheet img { display: block; width: 100%; height: 100%; }
+      .meet { position: absolute; left: var(--x); top: var(--y); width: var(--w); height: var(--h); padding: 0; border: 0; border-radius: 99px; background: none; transform: translate(-50%, -50%); }
+      .meet::after { content: ""; position: absolute; inset: -4px -4px -190%; }
+      .meet::before { content: ""; position: absolute; inset: -5px; border-radius: inherit; box-shadow: 0 0 0 3px #0b8a56; opacity: 0; transition: opacity 0.2s; }
+      .meet:hover::before { opacity: 0.45; }
+      .meet[aria-pressed="true"]::before { opacity: 1; animation: ring 1.8s infinite; }
+      @keyframes ring { 0% { box-shadow: 0 0 0 3px #0b8a56, 0 0 0 3px rgb(11 138 86 / 0.55); } 70%, 100% { box-shadow: 0 0 0 3px #0b8a56, 0 0 0 16px rgb(11 138 86 / 0); } }
+      /* 지도가 머리줄과 바닥줄 아래까지 깔린다 */
+      .bar, .side, footer { position: relative; z-index: 1; }
+      .bar { z-index: 2; }
+      footer { background: rgb(242 243 240 / 0.86); }
+      .credit { position: relative; font-size: 11px; opacity: 0.75; }
+      .credit a { text-decoration: none; }
+      .chat { padding: 16px; min-height: 232px; border-radius: 22px; background: rgb(255 255 255 / 0.94); box-shadow: 0 14px 40px rgb(10 40 25 / 0.16); }
+      .chat strong { display: block; padding-bottom: 10px; margin-bottom: 12px; border-bottom: 1px solid #e3e9e6; text-align: center; font-size: 15px; }
+      .chat p { width: fit-content; max-width: 86%; margin: 0 0 8px; padding: 9px 14px; border-radius: 4px 16px 16px; background: #eef1f4; font-size: 15px; line-height: 1.45; animation: say 0.35s backwards; animation-delay: var(--d); }
+      .chat p.me { margin-left: auto; border-radius: 16px 4px 16px 16px; background: #15b077; color: #fff; }
+      @keyframes say { from { opacity: 0; transform: translateY(10px); } }
+      .note { margin: 0; font-size: 14px; color: #3e5a4c; }
+      :focus-visible { outline: 3px solid #0b8a56; outline-offset: 3px; border-radius: 12px; }
+      @media (max-width: 980px), (orientation: portrait) {
+        main { display: flex; flex-direction: column; gap: 14px; }
+        .side { display: contents; }
+        h1 { font-size: min(18vw, 110px); }
+        h1:lang(ko) { font-size: min(21vw, 120px); }
+        .say { font-size: 17px; order: 1; }
+        .map { order: 2; position: relative; inset: auto; flex: none; height: clamp(340px, 108vw, max(62svh, 78vw)); margin: 0 calc(-1 * clamp(20px, 4vw, 56px)); -webkit-mask: none; mask: none; }
+        .sheet { --w: max(100cqw, 100cqh * 930 / 1014); left: calc((100cqw - var(--w)) / 2); top: 0; aspect-ratio: 930 / 1014; }
+        .meet { left: var(--mx); top: var(--my); width: var(--mw); height: var(--mh); }
+        .chat { order: 3; min-height: 216px; }
+        .stores { order: 4; }
+        .note { order: 5; }
+      }
+      @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+    </style>
+  </head>
+  <body>
+    <header class="bar">
+      <a href="/pt-BR/">DDD.</a>
+      <details class="langs"><summary>Português</summary><div><a href="/nawavara/" lang="en" hreflang="en">English</a>
+<a href="/nawavara/ko/" lang="ko" hreflang="ko">한국어</a>
+<a href="/nawavara/ja/" lang="ja" hreflang="ja">日本語</a>
+<a href="/nawavara/zh-Hant/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a>
+<a href="/nawavara/es/" lang="es" hreflang="es">Español</a>
+<a href="/nawavara/pt-BR/" lang="pt-BR" hreflang="pt-BR" aria-current="page">Português</a>
+<a href="/nawavara/de/" lang="de" hreflang="de">Deutsch</a>
+<a href="/nawavara/fr/" lang="fr" hreflang="fr">Français</a>
+<a href="/nawavara/id/" lang="id" hreflang="id">Bahasa Indonesia</a></div></details>
+    </header>
+    <main>
+      <div class="side">
+        <h1>Nawavara</h1>
+        <p class="say">Ache encontros no mapa da sua região, converse no chat antes de ir e conheça quem mora por perto.</p>
+        <div class="chat" aria-live="polite"></div>
+        <div class="stores"><a class="store" href="https://apps.apple.com/app/apple-store/id6833378263?pt=126696895&amp;ct=web&amp;mt=8">App Store</a>
+<a class="store" href="https://play.google.com/store/apps/details?id=me.dee3.nawavara&amp;referrer=utm_source%3Dweb">Google Play</a></div>
+        <p class="note">Pessoas nunca aparecem no mapa, só encontros e posts. Para adultos a partir de 19 anos.</p>
+      </div>
+      <div class="map">
+        <div class="sheet">
+          <picture>
+            <source media="(max-width: 980px), (orientation: portrait)" srcset="/nawavara/map-en-tall.webp" />
+            <img src="/nawavara/map-en-wide.webp" width="1110" height="1000" alt="" />
+          </picture>
+        </div>
+      </div>
+    </main>
+    <footer>
+      <div class="links"><a href="/nawavara/pt-BR/terms">Termos de Serviço</a>
+<a href="/nawavara/pt-BR/privacy">Política de Privacidade</a>
+<a href="/nawavara/pt-BR/location">Termos de Serviços Baseados em Localização</a>
+<a href="/nawavara/pt-BR/child-safety">Padrões de Segurança Infantil</a>
+<a href="/nawavara/pt-BR/support">Suporte</a></div>
+      <span class="credit"><a href="https://openfreemap.org">OpenFreeMap</a> <a href="https://www.openmaptiles.org/">© OpenMapTiles</a> <a href="https://www.openstreetmap.org/copyright">Data from OpenStreetMap</a></span>
+      <span>© 2026 DDD</span>
+    </footer>
+    <script>
+      const MEETS = [{"name":"Corrida de manhã","talk":["O ritmo é leve, pode vir quem nunca correu","Tô dentro! Café depois?","Bora! Vamos na padaria nova"]},{"name":"Passeio com cães","talk":["Pode levar um cachorro bem tímido?","O meu também é. Vão se dar bem","Então a gente vai devagar. Às seis"]},{"name":"Noite de jogos","talk":["Falta uma pessoa pra hoje","Nunca joguei. Tem problema?","Nenhum, aqui ninguém leu as regras"]},{"name":"Um livro por mês","talk":["Quem terminou o livro do mês?","Tô na metade. Vou mesmo assim","Metade é a média do grupo"]},{"name":"Almoço no bairro","talk":["Macarrão ou taco?","Os dois. Nem tomei café","Então macarrão primeiro"]}];
+      const NAMES = ["Dolores Park Run Club","Dog Walk Buddies","Board Game Night","One Book a Month","Lunch Near 16th St"];
+      // 그림 속 이름표의 자리: 가운데 x, y 와 너비, 높이 (그림의 %). 앞은 넓은 그림, 뒤는 휴대폰 그림. 글의 순서와 같다.
+      const PINS = {
+        ko: [[46, 60.4, 16.4, 4.6, 18.1, 53.2, 28.8, 6.4], [54.1, 65.6, 15, 4.6, 32.6, 60.5, 26, 6.4], [65.7, 49.1, 13.2, 4.1, 53.3, 36.5, 23.4, 6.2], [46.5, 44.5, 15.8, 4.1, 19, 29.6, 27.8, 6.2], [81.5, 70, 13.2, 4.1, 81.4, 67.2, 23.4, 6.2]],
+        en: [[65.6, 62.7, 20.5, 4.6, 52.8, 57.3, 36.5, 6.4], [48.7, 56.6, 17.4, 4.6, 22.8, 48.4, 30.7, 6.4], [80, 44.9, 17.2, 4.1, 78.7, 31.3, 30.1, 6.2], [50.2, 32.9, 17.2, 4.1, 25.5, 13.7, 30.1, 6.2], [57.6, 49.1, 17.6, 4.1, 38.7, 37.5, 31.4, 6.2]],
+      }["en"];
+      const chat = document.querySelector(".chat");
+      const pins = NAMES.map((name, i) => {
+        const b = document.createElement("button");
+        b.className = "meet";
+        b.ariaLabel = name;
+        ["x", "y", "w", "h", "mx", "my", "mw", "mh"].forEach((k, n) => b.style.setProperty(`--${k}`, `${PINS[i][n]}%`));
+        b.style.zIndex = Math.round(PINS[i][1]); // 아래쪽 이름표가 위쪽 핀의 누르는 자리에 가리지 않게
+        b.onclick = () => open(i);
+        return b;
+      });
+      document.querySelector(".sheet").append(...pins);
+      function open(i) {
+        pins.forEach((b, n) => (b.ariaPressed = String(n === i)));
+        const title = document.createElement("strong");
+        title.textContent = NAMES[i];
+        if (MEETS[i].name !== NAMES[i]) title.append(Object.assign(document.createElement("small"), { textContent: MEETS[i].name }));
+        chat.replaceChildren(title, ...MEETS[i].talk.map((line, n) => {
+          const p = document.createElement("p");
+          p.textContent = line;
+          p.className = n === 1 ? "me" : "";
+          p.style.setProperty("--d", `${0.15 + n * 0.55}s`);
+          return p;
+        }));
+      }
+      open(0);
+    </script>
+    <script>
+      // 주소 뒤의 ?c=<이름> 을 스토어 링크의 캠페인 이름으로 넘긴다 (홍보 글마다 나눠 보려고).
+      {
+        const c = new URLSearchParams(location.search).get("c");
+        if (/^[\w-]{1,40}$/.test(c ?? "")) {
+          for (const a of document.querySelectorAll(".stores a")) {
+            const url = new URL(a.href);
+            if (url.searchParams.has("ct")) url.searchParams.set("ct", c);
+            if (url.searchParams.has("referrer")) url.searchParams.set("referrer", `utm_source=link&utm_campaign=${c}`);
+            a.href = url;
+          }
+          for (const a of document.querySelectorAll(".langs a")) a.search = `?c=${c}`;
+        }
+      }
+    </script>
+  </body>
+</html>

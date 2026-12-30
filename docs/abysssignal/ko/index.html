@@ -8,11 +8,14 @@
     <meta name="description" content="낯선 행성의 바다에서 살아남는 수중 탐험 게임. 잠수 장비를 만들고, 방치된 연구거점을 복구하며 더 깊이 내려가요." />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="DDD" />
-    <meta property="og:title" content="Abyss Signal - DDD" />
+    <meta property="og:title" content="Abyss Signal" />
     <meta property="og:description" content="낯선 행성의 바다에서 살아남는 수중 탐험 게임. 잠수 장비를 만들고, 방치된 연구거점을 복구하며 더 깊이 내려가요." />
     <meta property="og:url" content="https://apps.dee3.me/abysssignal/ko/" />
     <meta property="og:locale" content="ko_KR" />
     <meta property="og:image" content="https://apps.dee3.me/abysssignal/trailer.jpg" />
+    <meta property="og:image:width" content="1600" />
+    <meta property="og:image:height" content="900" />
+    <meta property="og:image:alt" content="Abyss Signal" />
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="canonical" href="https://apps.dee3.me/abysssignal/ko/" />
     <link rel="alternate" hreflang="en" href="https://apps.dee3.me/abysssignal/" />
@@ -25,9 +28,8 @@
     <link rel="alternate" hreflang="fr" href="https://apps.dee3.me/abysssignal/fr/" />
     <link rel="alternate" hreflang="id" href="https://apps.dee3.me/abysssignal/id/" />
     <link rel="alternate" hreflang="x-default" href="https://apps.dee3.me/abysssignal/" />
-    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-    <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32" />
-    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="icon" href="/abysssignal/icon.png" type="image/png" />
+    <link rel="apple-touch-icon" href="/abysssignal/icon.png" />
     <style>
 :root {
   color-scheme: light dark;
@@ -342,8 +344,6 @@ h2.gap {
   border-radius: 11px;
 }
 .others img.plain {
-  padding: 6px;
-  background: #fff;
   border: 1px solid var(--line);
 }
 .others div {
@@ -437,7 +437,8 @@ h2.gap {
   opacity: 0.88;
 }
 .app .icon a,
-.app h3 a {
+.app h3 a,
+.others strong a:not(:hover) {
   color: inherit;
   text-decoration: none;
 }
@@ -449,11 +450,13 @@ h2.gap {
   display: flex;
   align-items: center;
   gap: 22px;
-  margin-top: 36px;
+  margin-top: 12px;
 }
 .about .top img {
   width: 88px;
   height: 88px;
+  outline: 1px solid var(--line);
+  outline-offset: -1px;
   border-radius: 20px;
 }
 .about h1 {
@@ -475,9 +478,18 @@ h2.gap {
   margin: 28px 0 24px;
   font-size: 19px;
 }
+.about .text small {
+  display: block;
+  margin-top: 8px;
+  color: var(--muted);
+  font-size: 14px;
+}
 .about .soon {
   display: inline-block;
   margin: 0;
+}
+.about video + .top {
+  margin-top: 36px;
 }
 footer {
   padding: 40px 0 56px;

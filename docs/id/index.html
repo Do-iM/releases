@@ -340,8 +340,6 @@ h2.gap {
   border-radius: 11px;
 }
 .others img.plain {
-  padding: 6px;
-  background: #fff;
   border: 1px solid var(--line);
 }
 .others div {
@@ -435,7 +433,8 @@ h2.gap {
   opacity: 0.88;
 }
 .app .icon a,
-.app h3 a {
+.app h3 a,
+.others strong a:not(:hover) {
   color: inherit;
   text-decoration: none;
 }
@@ -447,11 +446,13 @@ h2.gap {
   display: flex;
   align-items: center;
   gap: 22px;
-  margin-top: 36px;
+  margin-top: 12px;
 }
 .about .top img {
   width: 88px;
   height: 88px;
+  outline: 1px solid var(--line);
+  outline-offset: -1px;
   border-radius: 20px;
 }
 .about h1 {
@@ -473,9 +474,18 @@ h2.gap {
   margin: 28px 0 24px;
   font-size: 19px;
 }
+.about .text small {
+  display: block;
+  margin-top: 8px;
+  color: var(--muted);
+  font-size: 14px;
+}
 .about .soon {
   display: inline-block;
   margin: 0;
+}
+.about video + .top {
+  margin-top: 36px;
 }
 footer {
   padding: 40px 0 56px;
@@ -556,9 +566,9 @@ footer .row span + span::before {
         <h2 class="gap">Game</h2>
         <div class="apps">
           <article class="app">
-            <div class="icon"><img src="/wuxia/icon.png" width="72" height="72" alt="" /></div>
+            <div class="icon"><a href="/wuxia/id/" tabindex="-1" aria-hidden="true"><img src="/wuxia/icon.png" width="72" height="72" alt="" /></a></div>
             <span class="tag">RPG aksi · Wuxia</span>
-            <h3>Peerless Wulin Road</h3>
+            <h3><a href="/wuxia/id/">Peerless Wulin Road</a></h3>
             <p>Hadapi 27 sekte bela diri dalam pertarungan pixel art yang kamu kendalikan sendiri. Kumpulkan 164 tokoh dan ganti jurusnya.</p>
             <div class="stores">
               <a class="store" href="https://apps.apple.com/app/apple-store/id6848958633?pt=126696895&amp;ct=web-home&amp;mt=8">App Store</a>
@@ -572,9 +582,9 @@ footer .row span + span::before {
           </article>
 
           <article class="app">
-            <div class="icon"><img src="/spinroar/icon.png" width="72" height="72" alt="" /></div>
+            <div class="icon"><a href="/spinroar/id/" tabindex="-1" aria-hidden="true"><img src="/spinroar/icon.png" width="72" height="72" alt="" /></a></div>
             <span class="tag">Aksi · Duel</span>
-            <h3>Spinroar</h3>
+            <h3><a href="/spinroar/id/">Spinroar</a></h3>
             <p>Rakit gasingmu dari berbagai komponen, luncurkan, lalu dorong lawan keluar arena.</p>
             <div class="stores">
               <a class="store" href="https://apps.apple.com/app/apple-store/id6851711699?pt=126696895&amp;ct=web-home&amp;mt=8">App Store</a>
@@ -595,12 +605,12 @@ footer .row span + span::before {
           </article>
 
           <article class="app">
-            <div class="icon"><img src="/huegrid/icon.png" width="72" height="72" alt="" /></div>
+            <div class="icon"><a href="/huegrid/id/" tabindex="-1" aria-hidden="true"><img src="/huegrid/icon.png" width="72" height="72" alt="" /></a></div>
             <span class="tag">Puzzle</span>
-            <h3>Hue Grid</h3>
+            <h3><a href="/huegrid/id/">Hue Grid</a></h3>
             <p>Ketuk satu kotak dan warna berubah sesuai aturan. Jadikan seluruh papan satu warna.</p>
             <div class="stores">
-              <a class="store" href="https://apps.apple.com/app/id6840989476">App Store</a>
+              <a class="store" href="https://apps.apple.com/app/apple-store/id6840989476?pt=126696895&amp;ct=web-home&amp;mt=8">App Store</a>
 <a class="store" href="https://play.google.com/store/apps/details?id=me.dee3.huegrid&amp;referrer=utm_source%3Dweb">Google Play</a>
             </div>
             <div class="links">
@@ -613,18 +623,18 @@ footer .row span + span::before {
         <ul class="others" aria-label="Aplikasi lainnya">
           <li>
             <img src="/applegame/icon.png" width="44" height="44" alt="" />
-            <strong>Apple Game</strong>
-            <div><a href="https://apps.apple.com/app/id6743545518" aria-label="Apple Game App Store">App Store</a> <a href="https://play.google.com/store/apps/details?id=me.dee3.applegame&amp;referrer=utm_source%3Dweb" aria-label="Apple Game Google Play">Google Play</a></div>
+            <strong><a href="/applegame/id/">Apple Game</a></strong>
+            <div><a href="https://apps.apple.com/app/apple-store/id6743545518?pt=126696895&amp;ct=web-home&amp;mt=8" aria-label="Apple Game App Store">App Store</a> <a href="https://play.google.com/store/apps/details?id=me.dee3.applegame&amp;referrer=utm_source%3Dweb" aria-label="Apple Game Google Play">Google Play</a></div>
           </li>
 <li>
             <img src="/nawavara/icon.png" width="44" height="44" alt="" />
-            <strong>Nawavara</strong>
+            <strong><a href="/nawavara/id/">Nawavara</a></strong>
             <div><a href="https://apps.apple.com/app/apple-store/id6833378263?pt=126696895&amp;ct=web&amp;mt=8" aria-label="Nawavara App Store">App Store</a> <a href="https://play.google.com/store/apps/details?id=me.dee3.nawavara&amp;referrer=utm_source%3Dweb" aria-label="Nawavara Google Play">Google Play</a></div>
           </li>
 <li>
             <img class="plain" src="/intervi/icon.png" width="44" height="44" alt="" />
-            <strong>Intervi</strong>
-            <div><a href="https://apps.apple.com/app/id6746072638" aria-label="Intervi App Store">App Store</a> <a href="https://play.google.com/store/apps/details?id=me.dee3.intervi&amp;referrer=utm_source%3Dweb" aria-label="Intervi Google Play">Google Play</a></div>
+            <strong><a href="/intervi/id/">Intervi</a></strong>
+            <div><a href="https://apps.apple.com/app/apple-store/id6746072638?pt=126696895&amp;ct=web-home&amp;mt=8" aria-label="Intervi App Store">App Store</a> <a href="https://play.google.com/store/apps/details?id=me.dee3.intervi&amp;referrer=utm_source%3Dweb" aria-label="Intervi Google Play">Google Play</a></div>
           </li>
         </ul>
       </section>

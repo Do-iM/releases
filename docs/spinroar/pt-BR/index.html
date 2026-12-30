@@ -1,0 +1,185 @@
+<!doctype html>
+<!-- 원본: sites/apps/home (빌드해서 releases/docs 로 낸다). 여기를 직접 고치지 않는다. -->
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Spinroar - DDD</title>
+    <meta name="description" content="Monte seu pião peça por peça, lance e jogue os rivais para fora da arena." />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="DDD" />
+    <meta property="og:title" content="Spinroar" />
+    <meta property="og:description" content="Monte seu pião peça por peça, lance e jogue os rivais para fora da arena." />
+    <meta property="og:url" content="https://apps.dee3.me/spinroar/pt-BR/" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:image" content="https://apps.dee3.me/spinroar/share-pt-BR.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Spinroar" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="canonical" href="https://apps.dee3.me/spinroar/pt-BR/" />
+    <link rel="alternate" hreflang="en" href="https://apps.dee3.me/spinroar/" />
+    <link rel="alternate" hreflang="ko" href="https://apps.dee3.me/spinroar/ko/" />
+    <link rel="alternate" hreflang="ja" href="https://apps.dee3.me/spinroar/ja/" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://apps.dee3.me/spinroar/zh-Hant/" />
+    <link rel="alternate" hreflang="es" href="https://apps.dee3.me/spinroar/es/" />
+    <link rel="alternate" hreflang="pt-BR" href="https://apps.dee3.me/spinroar/pt-BR/" />
+    <link rel="alternate" hreflang="de" href="https://apps.dee3.me/spinroar/de/" />
+    <link rel="alternate" hreflang="fr" href="https://apps.dee3.me/spinroar/fr/" />
+    <link rel="alternate" hreflang="id" href="https://apps.dee3.me/spinroar/id/" />
+    <link rel="alternate" hreflang="x-default" href="https://apps.dee3.me/spinroar/" />
+    <link rel="icon" href="/spinroar/icon.png" type="image/png" />
+    <link rel="apple-touch-icon" href="/spinroar/icon.png" />
+    <meta name="theme-color" content="#070b14" />
+    <style>
+      * { box-sizing: border-box; }
+      body { margin: 0; font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Hiragino Sans", "PingFang TC", "Noto Sans KR", "Segoe UI", sans-serif; word-break: keep-all; overflow-wrap: anywhere; -webkit-font-smoothing: antialiased; }
+      :lang(ja), :lang(zh-Hant) { word-break: normal; }
+      a { color: inherit; }
+      button { font: inherit; color: inherit; cursor: pointer; }
+      small { display: block; margin-top: 4px; font-size: 13px; font-weight: 400; opacity: 0.75; }
+      .bar { display: flex; justify-content: space-between; align-items: center; padding: 20px clamp(20px, 4vw, 56px); font-size: 15px; font-weight: 600; }
+      .bar > a { font-weight: 800; font-size: 20px; text-decoration: none; }
+      .langs { position: relative; }
+      .langs summary { cursor: pointer; list-style: none; }
+      .langs summary::-webkit-details-marker { display: none; }
+      .langs summary::after { content: "▾"; margin-left: 4px; }
+      .langs div { position: absolute; right: 0; z-index: 9; display: grid; margin-top: 8px; padding: 8px 0; background: #17151f; color: #fff; border-radius: 14px; white-space: nowrap; }
+      .langs div a { padding: 7px 18px; text-decoration: none; opacity: 0.75; }
+      .langs [aria-current], .langs div a:hover { opacity: 1; }
+      .stores { display: flex; flex-wrap: wrap; gap: 10px; }
+      .stores img { display: block; height: 46px; }
+      .store { padding: 10px 22px; background: var(--store, #17151f); color: var(--store-text, #fff); border-radius: 999px; font-weight: 700; text-decoration: none; }
+      footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 24px; padding: 18px clamp(20px, 4vw, 56px) 24px; font-size: 13px; }
+      .links { display: flex; flex-wrap: wrap; gap: 4px 16px; }
+      .links a { text-decoration: none; }
+      .links a:hover { text-decoration: underline; }
+      html { background: #070b14; color-scheme: dark; }
+      body { color: #fff; overflow-x: hidden; --store: #fff; --store-text: #070b14; }
+      video { display: block; width: 100%; height: 100%; object-fit: cover; }
+      .bar { position: absolute; inset: 0 0 auto; z-index: 3; }
+      .hero { position: relative; height: 100vh; height: 100svh; min-height: 560px; overflow: hidden; }
+      .arenas { position: absolute; inset: 0 -7vw; display: flex; gap: 6px; transform: skewX(-7deg); }
+      .arenas div { position: relative; flex: 1; overflow: hidden; background-size: cover; transition: flex 0.6s cubic-bezier(0.2, 0.8, 0.2, 1); }
+      .arenas div:hover { flex: 1.9; }
+      .arenas video { position: absolute; left: 50%; width: max(100%, 62vh); min-width: calc(100% + 16vh); transform: translateX(-50%) skewX(7deg); }
+      .arenas span { position: absolute; top: 92px; left: 0; right: 0; text-align: center; font-size: 14px; font-weight: 700; text-shadow: 0 1px 8px #000; transform: skewX(7deg); }
+      .arenas div:first-child span { padding-left: 7vw; }
+      .arenas div:last-child span { padding-right: 7vw; }
+      .phone { display: none; position: absolute; inset: 0; }
+      .hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgb(7 11 20 / 0.55), transparent 22%, transparent 42%, rgb(7 11 20 / 0.94)); pointer-events: none; }
+      .title { position: absolute; z-index: 2; inset: auto clamp(20px, 4vw, 56px) clamp(32px, 6vh, 64px); pointer-events: none; }
+      .title a { pointer-events: auto; }
+      h1 { margin: 0; font-size: clamp(76px, 17vw, 250px); line-height: 0.95; font-weight: 900; font-style: italic; letter-spacing: -0.06em; margin-left: -0.03em; padding-right: 0.22em; width: max-content; max-width: 100%; background: linear-gradient(180deg, #fff6cf 20%, #ffc44d 52%, #ff7a1a 85%); -webkit-background-clip: text; background-clip: text; color: transparent; filter: drop-shadow(0 6px 24px rgb(0 0 0 / 0.55)); }
+      h1:lang(ja) { font-size: clamp(60px, 15vw, 220px); }
+      .title .row { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 20px 40px; margin-top: 14px; }
+      .title p { margin: 0; max-width: 30em; font-size: clamp(17px, 1.7vw, 24px); font-weight: 600; text-shadow: 0 1px 10px #000; }
+      .score { display: grid; grid-template-columns: 1.1fr 1fr; min-height: 100vh; }
+      .out { position: relative; background: #0b2c5c url("/spinroar/clips/ringout.jpg") center / cover; clip-path: polygon(0 0, 100% 0, 86% 100%, 0 100%); }
+      .out video { position: absolute; inset: 0; }
+      .points { align-self: center; padding: 64px clamp(20px, 4vw, 56px) 64px 24px; }
+      h2 { margin: 0 0 28px; font-size: clamp(34px, 4.6vw, 68px); line-height: 1.1; font-weight: 900; font-style: italic; letter-spacing: -0.04em; }
+      ol { margin: 0; padding: 0; list-style: none; }
+      li { display: grid; grid-template-columns: 1.15em 1fr; align-items: center; gap: 0 22px; padding: 14px 0; border-top: 1px solid rgb(255 255 255 / 0.16); }
+      li b { font-size: clamp(76px, 9vw, 132px); line-height: 0.95; font-weight: 900; font-style: italic; letter-spacing: -0.06em; }
+      li { font-size: 17px; }
+      li:nth-child(1) b { color: #7fd6ff; }
+      li:nth-child(2) b { color: #ffc44d; }
+      li:nth-child(3) b { color: #ff5b3a; }
+      li { grid-template-columns: clamp(64px, 7.5vw, 108px) 1fr; }
+      li strong { display: block; font-size: clamp(22px, 2.2vw, 32px); line-height: 1.3; font-style: italic; }
+      li span { color: #b9c3d6; }
+      footer { border-top: 1px solid rgb(255 255 255 / 0.16); padding-block: 28px 36px; color: #98a4ba; }
+      @media (max-width: 760px), (orientation: portrait) {
+        .arenas { display: none; }
+        .phone { display: block; background: url("/spinroar/clips/all.jpg") center / cover; }
+        h1 { font-size: min(19.5vw, 150px); }
+        h1:lang(ko) { font-size: min(25vw, 170px); }
+        h1:lang(ja) { font-size: min(18vw, 150px); }
+        .score { display: block; }
+        .out { height: 92vw; clip-path: polygon(0 0, 100% 0, 100% 88%, 0 100%); }
+        .points { padding: 24px 20px 48px; }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="bar">
+      <a href="/pt-BR/">DDD.</a>
+      <details class="langs"><summary>Português</summary><div><a href="/spinroar/" lang="en" hreflang="en">English</a>
+<a href="/spinroar/ko/" lang="ko" hreflang="ko">한국어</a>
+<a href="/spinroar/ja/" lang="ja" hreflang="ja">日本語</a>
+<a href="/spinroar/zh-Hant/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a>
+<a href="/spinroar/es/" lang="es" hreflang="es">Español</a>
+<a href="/spinroar/pt-BR/" lang="pt-BR" hreflang="pt-BR" aria-current="page">Português</a>
+<a href="/spinroar/de/" lang="de" hreflang="de">Deutsch</a>
+<a href="/spinroar/fr/" lang="fr" hreflang="fr">Français</a>
+<a href="/spinroar/id/" lang="id" hreflang="id">Bahasa Indonesia</a></div></details>
+    </header>
+    <main>
+      <div class="hero">
+        <div class="arenas" aria-hidden="true">
+          <div style="background-image: url(/spinroar/clips/forest.jpg)"><video data-src="/spinroar/clips/forest.mp4" muted loop playsinline></video><span>Clareira</span></div>
+          <div style="background-image: url(/spinroar/clips/desert.jpg)"><video data-src="/spinroar/clips/desert.mp4" muted loop playsinline></video><span>Cânion desértico</span></div>
+          <div style="background-image: url(/spinroar/clips/ice.jpg)"><video data-src="/spinroar/clips/ice.mp4" muted loop playsinline></video><span>Caverna de gelo</span></div>
+          <div style="background-image: url(/spinroar/clips/coast.jpg)"><video data-src="/spinroar/clips/coast.mp4" muted loop playsinline></video><span>Costa rochosa</span></div>
+          <div style="background-image: url(/spinroar/clips/ruins.jpg)"><video data-src="/spinroar/clips/ruins.mp4" muted loop playsinline></video><span>Pista de testes</span></div>
+        </div>
+        <div class="phone" aria-hidden="true"><video data-src="/spinroar/clips/all.mp4" muted loop playsinline></video></div>
+        <div class="title">
+          <h1>Spinroar</h1>
+          <div class="row">
+            <p>Monte seu pião peça por peça, lance e jogue os rivais para fora da arena.</p>
+            <div class="stores"><a class="store" href="https://apps.apple.com/app/apple-store/id6851711699?pt=126696895&amp;ct=web-home&amp;mt=8">App Store</a></div>
+          </div>
+        </div>
+      </div>
+      <section class="score">
+        <div class="out" aria-hidden="true"><video data-src="/spinroar/clips/ringout.mp4" muted loop playsinline></video></div>
+        <div class="points">
+          <h2>Um contra um, até 3 pontos</h2>
+          <ol>
+            <li><b>1</b><div><strong>Parou</strong><span>O pião rival para de girar antes</span></div></li>
+            <li><b>2</b><div><strong>Fora</strong><span>Você joga o rival para fora da arena</span></div></li>
+            <li><b>3</b><div><strong>Quebrou</strong><span>O pião dele se desmonta</span></div></li>
+          </ol>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="links"><a href="/spinroar/pt-BR/terms">Termos de Serviço</a>
+<a href="/spinroar/pt-BR/privacy">Política de Privacidade</a>
+<a href="/spinroar/pt-BR/support">Suporte</a></div>
+      <span>© 2026 DDD</span>
+    </footer>
+    <script>
+      // 보이는 영상만 받고 튼다. 움직임을 줄이는 설정이면 첫 장면 그림만 보인다.
+      if (!matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        const seen = new IntersectionObserver((list) => {
+          for (const { target: v, isIntersecting } of list) {
+            if (!isIntersecting) v.pause();
+            else {
+              if (!v.src) v.src = v.dataset.src;
+              v.play().catch(() => {});
+            }
+          }
+        });
+        document.querySelectorAll("video").forEach((v) => seen.observe(v));
+      }
+    </script>
+    <script>
+      // 주소 뒤의 ?c=<이름> 을 스토어 링크의 캠페인 이름으로 넘긴다 (홍보 글마다 나눠 보려고).
+      {
+        const c = new URLSearchParams(location.search).get("c");
+        if (/^[\w-]{1,40}$/.test(c ?? "")) {
+          for (const a of document.querySelectorAll(".stores a")) {
+            const url = new URL(a.href);
+            if (url.searchParams.has("ct")) url.searchParams.set("ct", c);
+            if (url.searchParams.has("referrer")) url.searchParams.set("referrer", `utm_source=link&utm_campaign=${c}`);
+            a.href = url;
+          }
+          for (const a of document.querySelectorAll(".langs a")) a.search = `?c=${c}`;
+        }
+      }
+    </script>
+  </body>
+</html>

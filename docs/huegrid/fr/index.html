@@ -1,0 +1,220 @@
+<!doctype html>
+<!-- 원본: sites/apps/home (빌드해서 releases/docs 로 낸다). 여기를 직접 고치지 않는다. -->
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Hue Grid - DDD</title>
+    <meta name="description" content="Touchez une case et les couleurs changent selon la règle. Mettez tout le plateau d'une seule couleur." />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="DDD" />
+    <meta property="og:title" content="Hue Grid" />
+    <meta property="og:description" content="Touchez une case et les couleurs changent selon la règle. Mettez tout le plateau d'une seule couleur." />
+    <meta property="og:url" content="https://apps.dee3.me/huegrid/fr/" />
+    <meta property="og:locale" content="fr_FR" />
+    <meta property="og:image" content="https://apps.dee3.me/huegrid/share-fr.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Hue Grid" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="canonical" href="https://apps.dee3.me/huegrid/fr/" />
+    <link rel="alternate" hreflang="en" href="https://apps.dee3.me/huegrid/" />
+    <link rel="alternate" hreflang="ko" href="https://apps.dee3.me/huegrid/ko/" />
+    <link rel="alternate" hreflang="ja" href="https://apps.dee3.me/huegrid/ja/" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://apps.dee3.me/huegrid/zh-Hant/" />
+    <link rel="alternate" hreflang="es" href="https://apps.dee3.me/huegrid/es/" />
+    <link rel="alternate" hreflang="pt-BR" href="https://apps.dee3.me/huegrid/pt-BR/" />
+    <link rel="alternate" hreflang="de" href="https://apps.dee3.me/huegrid/de/" />
+    <link rel="alternate" hreflang="fr" href="https://apps.dee3.me/huegrid/fr/" />
+    <link rel="alternate" hreflang="id" href="https://apps.dee3.me/huegrid/id/" />
+    <link rel="alternate" hreflang="x-default" href="https://apps.dee3.me/huegrid/" />
+    <link rel="icon" href="/huegrid/icon.png" type="image/png" />
+    <link rel="apple-touch-icon" href="/huegrid/icon.png" />
+    <style>
+      * { box-sizing: border-box; }
+      body { margin: 0; font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Hiragino Sans", "PingFang TC", "Noto Sans KR", "Segoe UI", sans-serif; word-break: keep-all; overflow-wrap: anywhere; -webkit-font-smoothing: antialiased; }
+      :lang(ja), :lang(zh-Hant) { word-break: normal; }
+      a { color: inherit; }
+      button { font: inherit; color: inherit; cursor: pointer; }
+      small { display: block; margin-top: 4px; font-size: 13px; font-weight: 400; opacity: 0.75; }
+      .bar { display: flex; justify-content: space-between; align-items: center; padding: 20px clamp(20px, 4vw, 56px); font-size: 15px; font-weight: 600; }
+      .bar > a { font-weight: 800; font-size: 20px; text-decoration: none; }
+      .langs { position: relative; }
+      .langs summary { cursor: pointer; list-style: none; }
+      .langs summary::-webkit-details-marker { display: none; }
+      .langs summary::after { content: "▾"; margin-left: 4px; }
+      .langs div { position: absolute; right: 0; z-index: 9; display: grid; margin-top: 8px; padding: 8px 0; background: #17151f; color: #fff; border-radius: 14px; white-space: nowrap; }
+      .langs div a { padding: 7px 18px; text-decoration: none; opacity: 0.75; }
+      .langs [aria-current], .langs div a:hover { opacity: 1; }
+      .stores { display: flex; flex-wrap: wrap; gap: 10px; }
+      .stores img { display: block; height: 46px; }
+      .store { padding: 10px 22px; background: var(--store, #17151f); color: var(--store-text, #fff); border-radius: 999px; font-weight: 700; text-decoration: none; }
+      footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 24px; padding: 18px clamp(20px, 4vw, 56px) 24px; font-size: 13px; }
+      .links { display: flex; flex-wrap: wrap; gap: 4px 16px; }
+      .links a { text-decoration: none; }
+      .links a:hover { text-decoration: underline; }
+      :root { --c0: #ff6b6b; --c1: #ffc145; --c2: #7b6cf6; --c3: #2ec4b6; --ink: #17151f; }
+      html { background: var(--c2); }
+      body { min-height: 100vh; min-height: 100svh; display: flex; flex-direction: column; color: var(--ink); background: var(--page, var(--c2)); transition: background 0.7s; }
+      main { flex: 1; display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 32px clamp(32px, 7vw, 120px); width: 100%; max-width: 1280px; margin: 0 auto; padding: 8px clamp(20px, 4vw, 56px) 32px; }
+      h1 { margin: 0; font-size: clamp(60px, 10.5vw, 158px); line-height: 0.88; font-weight: 900; letter-spacing: -0.065em; }
+      .say { margin: 26px 0 0; min-height: 3.1em; font-size: clamp(19px, 1.9vw, 26px); line-height: 1.4; font-weight: 700; max-width: 21em; }
+      .stores { margin-top: 26px; }
+      .play { width: min(560px, 74vh, calc(100vw - 40px)); }
+      .rule { display: flex; align-items: center; gap: 14px; margin-bottom: 14px; font-weight: 700; }
+      .rule svg { flex: none; width: 58px; height: 58px; padding: 7px; background: var(--ink); border-radius: 14px; }
+      .rule rect { fill: #46434f; }
+      .rule rect.on { fill: #fff; }
+      .rule button { margin-left: auto; }
+      .ctl { padding: 9px 18px; border: 0; border-radius: 999px; background: var(--ink); color: #fff; font-weight: 700; }
+      .ctl[hidden] { display: none; }
+      .board { display: grid; gap: 2.2%; padding: 3.2%; aspect-ratio: 1; background: var(--ink); border-radius: 30px; box-shadow: 0 24px 60px rgb(0 0 0 / 0.22); touch-action: manipulation; }
+      .board button { padding: 0; border: 0; border-radius: 17%; background: var(--c); transition: background 0.18s, transform 0.18s; transition-delay: var(--d, 0s); }
+      .board button:hover { filter: brightness(1.08); }
+      .board button.hit { animation: hit 0.32s var(--d, 0s); }
+      .board button.next { animation: next 1.3s infinite; }
+      button:focus-visible, a:focus-visible { outline: 4px solid #fff; outline-offset: 2px; }
+      @keyframes hit { 45% { transform: scale(0.72); } }
+      @keyframes next { 50% { box-shadow: 0 0 0 5px #fff; transform: scale(0.93); } }
+      @media (max-width: 820px), (orientation: portrait) {
+        main { grid-template-columns: 1fr; justify-items: center; align-content: start; gap: 22px; }
+        .intro { display: contents; }
+        h1 { justify-self: start; font-size: min(21vw, 150px); order: 0; }
+        .play { order: 1; }
+        .say { order: 2; justify-self: start; margin: 0; min-height: 2.8em; }
+        .stores { order: 3; justify-self: start; margin: 0; }
+      }
+      @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+    </style>
+  </head>
+  <body>
+    <header class="bar">
+      <a href="/fr/">DDD.</a>
+      <details class="langs"><summary>Français</summary><div><a href="/huegrid/" lang="en" hreflang="en">English</a>
+<a href="/huegrid/ko/" lang="ko" hreflang="ko">한국어</a>
+<a href="/huegrid/ja/" lang="ja" hreflang="ja">日本語</a>
+<a href="/huegrid/zh-Hant/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a>
+<a href="/huegrid/es/" lang="es" hreflang="es">Español</a>
+<a href="/huegrid/pt-BR/" lang="pt-BR" hreflang="pt-BR">Português</a>
+<a href="/huegrid/de/" lang="de" hreflang="de">Deutsch</a>
+<a href="/huegrid/fr/" lang="fr" hreflang="fr" aria-current="page">Français</a>
+<a href="/huegrid/id/" lang="id" hreflang="id">Bahasa Indonesia</a></div></details>
+    </header>
+    <main>
+      <div class="intro">
+        <h1>Hue<br />Grid</h1>
+        <p class="say" aria-live="polite">Touchez la case qui clignote.</p>
+        <div class="stores"><a class="store" href="https://apps.apple.com/app/apple-store/id6840989476?pt=126696895&amp;ct=web-home&amp;mt=8">App Store</a>
+<a class="store" href="https://play.google.com/store/apps/details?id=me.dee3.huegrid&amp;referrer=utm_source%3Dweb">Google Play</a></div>
+      </div>
+      <div class="play">
+        <div class="rule">
+          <svg viewBox="0 0 48 48" aria-hidden="true"></svg>
+          <span></span>
+          <button class="ctl" id="reset" hidden>Recommencer</button>
+          <button class="ctl" id="next" hidden>Suivant</button>
+        </div>
+        <div class="board"></div>
+      </div>
+    </main>
+    <footer>
+      <div class="links"><a href="/huegrid/fr/terms">Conditions d'utilisation</a>
+<a href="/huegrid/fr/privacy">Politique de confidentialité</a>
+<a href="/huegrid/fr/support">Assistance</a></div>
+      <span>© 2026 DDD</span>
+    </footer>
+    <script>
+      // 게임의 규칙을 그대로 쓰는 작은 판. 다 맞춘 판에서 taps 를 거꾸로 눌러 만들어서 그 수만큼 누르면 풀린다.
+      const T = {"rules":{"cross":"Change la case et ses quatre voisines","square":"Change la case et les huit autour","diagonal":"Change les diagonales","knight":"Change les cases du saut de cavalier"},"goal":"Mettez tout le plateau d'une seule couleur. % touches suffisent.","clear":"Une seule couleur ! En % touches.","last":"Une seule couleur ! Le jeu a encore d'autres règles."};
+      const box = [-1, 0, 1];
+      const RULES = {
+        cross: [[0, 0], [0, 1], [0, -1], [1, 0], [-1, 0]],
+        square: box.flatMap((y) => box.map((x) => [y, x])),
+        diagonal: [[0, 0], [1, 1], [1, -1], [-1, 1], [-1, -1], [2, 2], [2, -2], [-2, 2], [-2, -2]],
+        knight: [[0, 0], [1, 2], [1, -2], [-1, 2], [-1, -2], [2, 1], [2, -1], [-2, 1], [-2, -1]],
+      };
+      const BOARDS = [
+        { rule: "cross", size: 4, colors: 3, end: 3, taps: [[1, 1], [2, 2]] },
+        { rule: "square", size: 5, colors: 3, end: 0, taps: [[1, 1], [3, 3]] },
+        { rule: "diagonal", size: 5, colors: 4, end: 1, taps: [[2, 2], [1, 2], [3, 2]] },
+        { rule: "knight", size: 5, colors: 4, end: 2, taps: [[2, 2], [2, 1], [1, 3]] },
+      ];
+      const $ = (q) => document.querySelector(q);
+      const board = $(".board"), say = $(".say"), reset = $("#reset"), next = $("#next");
+      let at = 0, count = 0, cells, tiles;
+
+      // 색은 end 에서 시작하는 colors 가지를 돈다. 다 맞추면 end 의 색이 된다.
+      const cssColor = (b, v) => `var(--c${(b.end + v) % 4})`;
+      const hits = (b, y, x) => RULES[b.rule].map(([dy, dx]) => [y + dy, x + dx]).filter(([r, c]) => r >= 0 && c >= 0 && r < b.size && c < b.size);
+
+      function load() {
+        const b = BOARDS[at];
+        count = 0;
+        cells = Array(b.size ** 2).fill(0);
+        for (const [y, x] of b.taps) for (const [r, c] of hits(b, y, x)) cells[r * b.size + c] = (cells[r * b.size + c] + b.colors - 1) % b.colors;
+        board.style.gridTemplateColumns = `repeat(${b.size}, 1fr)`;
+        board.replaceChildren(...cells.map((_, i) => {
+          const tile = document.createElement("button");
+          tile.ariaLabel = `${Math.floor(i / b.size) + 1}-${(i % b.size) + 1}`;
+          tile.onclick = () => tap(Math.floor(i / b.size), i % b.size);
+          return tile;
+        }));
+        tiles = [...board.children];
+        paint();
+        const on = RULES[b.rule].map(([y, x]) => `${y + 2},${x + 2}`);
+        $(".rule svg").innerHTML = Array.from({ length: 25 }, (_, i) => `<rect x="${(i % 5) * 10}" y="${Math.floor(i / 5) * 10}" width="8" height="8" rx="1.6"${on.includes(`${Math.floor(i / 5)},${i % 5}`) ? ' class="on"' : ""}/>`).join("");
+        $(".rule span").textContent = T.rules[b.rule];
+        reset.hidden = next.hidden = true;
+        if (at === 0) tiles[b.taps[0][0] * b.size + b.taps[0][1]].classList.add("next");
+      }
+      const paint = () => tiles.forEach((tile, i) => tile.style.setProperty("--c", cssColor(BOARDS[at], cells[i])));
+
+      function tap(y, x) {
+        const b = BOARDS[at];
+        if (cells.every((v) => v === cells[0])) return;
+        count++;
+        tiles.forEach((tile) => tile.classList.remove("next", "hit"));
+        void board.offsetWidth;
+        for (const [r, c] of hits(b, y, x)) {
+          const i = r * b.size + c;
+          cells[i] = (cells[i] + 1) % b.colors;
+          tiles[i].style.setProperty("--d", `${Math.max(Math.abs(r - y), Math.abs(c - x)) * 0.05}s`);
+          tiles[i].classList.add("hit");
+        }
+        paint();
+        reset.hidden = false;
+        if (!cells.every((v) => v === cells[0])) {
+          say.textContent = T.goal.replace("%", b.taps.length);
+          return;
+        }
+        document.body.style.setProperty("--page", cssColor(b, cells[0]));
+        const last = at === BOARDS.length - 1;
+        say.textContent = last ? T.last : T.clear.replace("%", count);
+        reset.hidden = true;
+        next.hidden = last;
+      }
+      reset.onclick = load;
+      next.onclick = () => {
+        at++;
+        load();
+        say.textContent = T.goal.replace("%", BOARDS[at].taps.length);
+      };
+      load();
+    </script>
+    <script>
+      // 주소 뒤의 ?c=<이름> 을 스토어 링크의 캠페인 이름으로 넘긴다 (홍보 글마다 나눠 보려고).
+      {
+        const c = new URLSearchParams(location.search).get("c");
+        if (/^[\w-]{1,40}$/.test(c ?? "")) {
+          for (const a of document.querySelectorAll(".stores a")) {
+            const url = new URL(a.href);
+            if (url.searchParams.has("ct")) url.searchParams.set("ct", c);
+            if (url.searchParams.has("referrer")) url.searchParams.set("referrer", `utm_source=link&utm_campaign=${c}`);
+            a.href = url;
+          }
+          for (const a of document.querySelectorAll(".langs a")) a.search = `?c=${c}`;
+        }
+      }
+    </script>
+  </body>
+</html>

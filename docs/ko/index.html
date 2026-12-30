@@ -340,8 +340,6 @@ h2.gap {
   border-radius: 11px;
 }
 .others img.plain {
-  padding: 6px;
-  background: #fff;
   border: 1px solid var(--line);
 }
 .others div {
@@ -435,7 +433,8 @@ h2.gap {
   opacity: 0.88;
 }
 .app .icon a,
-.app h3 a {
+.app h3 a,
+.others strong a:not(:hover) {
   color: inherit;
   text-decoration: none;
 }
@@ -447,11 +446,13 @@ h2.gap {
   display: flex;
   align-items: center;
   gap: 22px;
-  margin-top: 36px;
+  margin-top: 12px;
 }
 .about .top img {
   width: 88px;
   height: 88px;
+  outline: 1px solid var(--line);
+  outline-offset: -1px;
   border-radius: 20px;
 }
 .about h1 {
@@ -473,9 +474,18 @@ h2.gap {
   margin: 28px 0 24px;
   font-size: 19px;
 }
+.about .text small {
+  display: block;
+  margin-top: 8px;
+  color: var(--muted);
+  font-size: 14px;
+}
 .about .soon {
   display: inline-block;
   margin: 0;
+}
+.about video + .top {
+  margin-top: 36px;
 }
 footer {
   padding: 40px 0 56px;
@@ -570,9 +580,9 @@ footer .row span + span::before {
         <h2 class="gap">만든 것</h2>
         <div class="apps">
           <article class="app">
-            <div class="icon"><img src="/wuxia/icon.png" width="72" height="72" alt="" /></div>
+            <div class="icon"><a href="/wuxia/ko/" tabindex="-1" aria-hidden="true"><img src="/wuxia/icon.png" width="72" height="72" alt="" /></a></div>
             <span class="tag">게임 · 무협 액션</span>
-            <h3>천하제일 무림행</h3>
+            <h3><a href="/wuxia/ko/">천하제일 무림행</a></h3>
             <p>스물일곱 문파와 직접 싸우는 도트 액션 RPG. 인물 164명을 모으고 무공을 바꿔 끼워요.<small>확률형 아이템 포함</small></p>
             <div class="stores">
               <a href="https://apps.apple.com/app/apple-store/id6848958633?pt=126696895&amp;ct=web-home&amp;mt=8"><img src="/nawavara/badge-app-store.png" height="36" alt="App Store에서 다운로드" /></a>
@@ -586,9 +596,9 @@ footer .row span + span::before {
           </article>
 
           <article class="app">
-            <div class="icon"><img src="/spinroar/icon.png" width="72" height="72" alt="" /></div>
+            <div class="icon"><a href="/spinroar/ko/" tabindex="-1" aria-hidden="true"><img src="/spinroar/icon.png" width="72" height="72" alt="" /></a></div>
             <span class="tag">게임 · 대전 액션</span>
-            <h3>스핀로어</h3>
+            <h3><a href="/spinroar/ko/">스핀로어</a></h3>
             <p>부품을 골라 팽이를 조립하고, 경기장에 쏘아 상대를 밖으로 밀어내요.<small>확률형 아이템 포함</small></p>
             <div class="stores">
               <a href="https://apps.apple.com/app/apple-store/id6851711699?pt=126696895&amp;ct=web-home&amp;mt=8"><img src="/nawavara/badge-app-store.png" height="36" alt="App Store에서 다운로드" /></a>
@@ -609,12 +619,12 @@ footer .row span + span::before {
           </article>
 
           <article class="app">
-            <div class="icon"><img src="/huegrid/icon.png" width="72" height="72" alt="" /></div>
+            <div class="icon"><a href="/huegrid/ko/" tabindex="-1" aria-hidden="true"><img src="/huegrid/icon.png" width="72" height="72" alt="" /></a></div>
             <span class="tag">게임 · 퍼즐</span>
-            <h3>Hue Grid</h3>
+            <h3><a href="/huegrid/ko/">Hue Grid</a></h3>
             <p>칸을 누르면 규칙대로 색이 바뀌어요. 판 전체를 한 색으로 맞추는 퍼즐.</p>
             <div class="stores">
-              <a href="https://apps.apple.com/app/id6840989476"><img src="/nawavara/badge-app-store.png" height="36" alt="App Store에서 다운로드" /></a>
+              <a href="https://apps.apple.com/app/apple-store/id6840989476?pt=126696895&amp;ct=web-home&amp;mt=8"><img src="/nawavara/badge-app-store.png" height="36" alt="App Store에서 다운로드" /></a>
 <a href="https://play.google.com/store/apps/details?id=me.dee3.huegrid&amp;referrer=utm_source%3Dweb"><img src="/nawavara/badge-google-play.png" height="36" alt="Google Play에서 다운로드" /></a>
             </div>
             <div class="links">
@@ -627,18 +637,18 @@ footer .row span + span::before {
         <ul class="others" aria-label="그 밖의 앱">
           <li>
             <img src="/applegame/icon.png" width="44" height="44" alt="" />
-            <strong>사과게임</strong>
-            <div><a href="https://apps.apple.com/app/id6743545518" aria-label="사과게임 App Store">App Store</a> <a href="https://play.google.com/store/apps/details?id=me.dee3.applegame&amp;referrer=utm_source%3Dweb" aria-label="사과게임 Google Play">Google Play</a></div>
+            <strong><a href="/applegame/ko/">사과게임</a></strong>
+            <div><a href="https://apps.apple.com/app/apple-store/id6743545518?pt=126696895&amp;ct=web-home&amp;mt=8" aria-label="사과게임 App Store">App Store</a> <a href="https://play.google.com/store/apps/details?id=me.dee3.applegame&amp;referrer=utm_source%3Dweb" aria-label="사과게임 Google Play">Google Play</a></div>
           </li>
 <li>
             <img src="/nawavara/icon.png" width="44" height="44" alt="" />
-            <strong>나와바라</strong>
+            <strong><a href="/nawavara/ko/">나와바라</a></strong>
             <div><a href="https://apps.apple.com/app/apple-store/id6833378263?pt=126696895&amp;ct=web&amp;mt=8" aria-label="나와바라 App Store">App Store</a> <a href="https://play.google.com/store/apps/details?id=me.dee3.nawavara&amp;referrer=utm_source%3Dweb" aria-label="나와바라 Google Play">Google Play</a></div>
           </li>
 <li>
             <img class="plain" src="/intervi/icon.png" width="44" height="44" alt="" />
-            <strong>면저비</strong>
-            <div><a href="https://apps.apple.com/app/id6746072638" aria-label="면저비 App Store">App Store</a> <a href="https://play.google.com/store/apps/details?id=me.dee3.intervi&amp;referrer=utm_source%3Dweb" aria-label="면저비 Google Play">Google Play</a></div>
+            <strong><a href="/intervi/ko/">면저비</a></strong>
+            <div><a href="https://apps.apple.com/app/apple-store/id6746072638?pt=126696895&amp;ct=web-home&amp;mt=8" aria-label="면저비 App Store">App Store</a> <a href="https://play.google.com/store/apps/details?id=me.dee3.intervi&amp;referrer=utm_source%3Dweb" aria-label="면저비 Google Play">Google Play</a></div>
           </li>
         </ul>
       </section>
