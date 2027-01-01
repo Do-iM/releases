@@ -7,8 +7,8 @@ title: Datenschutzerklärung für Spinroar
 
 [한국어](/spinroar/ko/privacy) · [English](/spinroar/privacy) · [日本語](/spinroar/ja/privacy) · [繁體中文](/spinroar/zh-Hant/privacy) · [Español](/spinroar/es/privacy) · [Português](/spinroar/pt-BR/privacy) · **Deutsch** · [Français](/spinroar/fr/privacy)
 
-- Gültig ab: 25. Dezember 2026
-- Version: 1
+- Gültig ab: 12. Januar 2027
+- Version: 2
 
 Spinroar (im Folgenden „Spiel“) verarbeitet nur die zum Spielen erforderlichen Daten. Eine Registrierung ist nicht nötig. Wir erheben weder E-Mail-Adresse noch Telefonnummer, Standort oder Kontakte. Wenn du in den Optionen ein Google- oder Apple-Konto verknüpfst, erhalten wir die E-Mail-Adresse, den Namen und die Adresse des Profilbilds, die Google oder Apple bereitstellt.
 
@@ -20,7 +20,7 @@ Spinroar (im Folgenden „Spiel“) verarbeitet nur die zum Spielen erforderlich
 | Daten des verknüpften Kontos (Kontokennung, E-Mail-Adresse, Name und Adresse des Profilbilds, die Google oder Apple bereitstellt) | Beim Verknüpfen eines Kontos in den Optionen (freiwillig) | Anmeldung mit dem verknüpften Konto, Weiterspielen auf einem anderen Gerät. E-Mail-Adresse, Name und Bildadresse erhalten wir nur, wenn sie bereitgestellt werden | Supabase (Authentifizierung) |
 | Öffentliche ID (`#` und 6 Zeichen, aus der Konto-ID berechnet) | Beim ersten Start | Für andere Spieler sichtbares Namensschild | Gerät und Gegner |
 | Spitzname, Anzahl und Zeitpunkte der Änderungen | Beim Ändern des Spitznamens | Anzeige in Partien und bei der Gegnersuche, Begrenzung der Änderungen | Supabase (Kontodaten) |
-| Gegnersuche: Konto-ID, öffentliche ID, Spitzname, Liga und Stärke des Kreisels | Während der Gegnersuche | Gegner aus derselben Liga finden | Supabase Realtime und Spieler im selben Warteraum |
+| Gegnersuche: Konto-ID, öffentliche ID, Spitzname, Liga, Stärke des Kreisels und Zeitzone des Geräts | Während der Gegnersuche | Gegner aus derselben Liga und einer nahen Zeitzone finden | Supabase Realtime und Spieler im selben Warteraum |
 | Verbindungsdaten: IP-Adresse und mögliche Netzwerkadressen (ICE) | Beim Verbindungsaufbau für eine Partie | Direkte Verbindung der Geräte (WebRTC) | Gegner und Relay-Server (TURN) |
 | Spieldaten (Eingaben und Zustand des Kreisels) | Während der Partie | Echtzeitduell | Gegner (direkt oder über Relay-Server) |
 | Zugriffsprotokolle (IP-Adresse und Zeitpunkt) | Beim Serverzugriff | Betrieb und Sicherheit des Dienstes | Serverprotokolle von Supabase und dem TURN-Anbieter |
@@ -100,3 +100,4 @@ Wenn du eine Verletzung des Datenschutzes melden oder dich dazu beraten lassen m
 | Datum | Inhalt |
 |---|---|
 | 25. Dezember 2026 | Erstveröffentlichung |
+| 12. Januar 2027 | Zeitzone des Geräts bei der Gegnersuche ergänzt |

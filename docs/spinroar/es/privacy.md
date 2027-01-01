@@ -7,8 +7,8 @@ title: Política de privacidad de Spinroar
 
 [한국어](/spinroar/ko/privacy) · [English](/spinroar/privacy) · [日本語](/spinroar/ja/privacy) · [繁體中文](/spinroar/zh-Hant/privacy) · **Español** · [Português](/spinroar/pt-BR/privacy) · [Deutsch](/spinroar/de/privacy) · [Français](/spinroar/fr/privacy)
 
-- Fecha de entrada en vigor: 25 de diciembre de 2026
-- Versión: 1
+- Fecha de entrada en vigor: 12 de enero de 2027
+- Versión: 2
 
 Spinroar (en adelante, el «Juego») solo trata los datos necesarios para jugar. No se requiere registro ni se solicitan correo electrónico, teléfono, ubicación o contactos. Si vinculas una cuenta de Google o Apple en Ajustes, recibimos el correo electrónico, el nombre y la dirección de la foto de perfil que facilite Google o Apple.
 
@@ -20,7 +20,7 @@ Spinroar (en adelante, el «Juego») solo trata los datos necesarios para jugar.
 | Información de la cuenta vinculada (identificador de cuenta, correo electrónico, nombre y dirección de la foto de perfil que facilita Google o Apple) | Al vincular una cuenta en Ajustes (opcional) | Iniciar sesión con la cuenta vinculada y seguir en otro dispositivo. El correo, el nombre y la foto solo se reciben si se facilitan | Supabase (autenticación) |
 | ID público (`#` y 6 caracteres, calculado a partir del ID de cuenta) | Primer inicio | Identificación visible para otros jugadores | Dispositivo y rivales |
 | Apodo, número y fecha y hora de los cambios | Al cambiar el apodo | Mostrarlo en partidas y emparejamientos y limitar los cambios | Supabase (datos de cuenta) |
-| Emparejamiento: ID de cuenta, ID público, apodo, liga y poder de la peonza | Al buscar rival | Encontrar rivales de la misma liga | Supabase Realtime y jugadores de la misma sala de espera |
+| Emparejamiento: ID de cuenta, ID público, apodo, liga, poder de la peonza y zona horaria del dispositivo | Al buscar rival | Encontrar rivales de la misma liga y de una zona horaria cercana | Supabase Realtime y jugadores de la misma sala de espera |
 | Conexión: dirección IP y direcciones de red candidatas (ICE) | Al conectar la partida | Conexión directa entre dispositivos (WebRTC) | Rival y servidor de retransmisión (TURN) |
 | Datos de partida (controles y estado de la peonza) | Durante la partida | Combate en tiempo real | Rival (directamente o por retransmisión) |
 | Registros de acceso (IP, fecha y hora) | Al conectar con el servidor | Operación y seguridad del servicio | Registros de servidores de Supabase y del proveedor de TURN |
@@ -100,3 +100,4 @@ Anunciaremos cualquier cambio en esta política en esta página y en el Juego 7 
 | Fecha | Descripción |
 |---|---|
 | 25 de diciembre de 2026 | Primera publicación |
+| 12 de enero de 2027 | Se añade la zona horaria del dispositivo a los datos de emparejamiento |

@@ -7,8 +7,8 @@ title: Spinroar Privacy Policy
 
 [한국어](/spinroar/ko/privacy) · **English** · [日本語](/spinroar/ja/privacy) · [繁體中文](/spinroar/zh-Hant/privacy) · [Español](/spinroar/es/privacy) · [Português](/spinroar/pt-BR/privacy) · [Deutsch](/spinroar/de/privacy) · [Français](/spinroar/fr/privacy)
 
-- Effective date: December 25, 2026
-- Version: 1
+- Effective date: January 12, 2027
+- Version: 2
 
 Spinroar ("the game") processes only what it needs to run. It does not ask for sign-up, email, phone number, location or contacts. If you link a Google or Apple account in Settings, we receive the email address, name and profile picture URL that Google or Apple provides.
 
@@ -20,7 +20,7 @@ Spinroar ("the game") processes only what it needs to run. It does not ask for s
 | Linked account information (account identifier, email address, name and profile picture URL provided by Google or Apple) | If you link an account in Settings (optional) | Sign in with the linked account, continue on another device. Email, name and picture URL are received only when provided | Supabase (auth) |
 | Public ID (`#` + 6 characters, derived from the account ID) | First launch | Name tag shown to other players | Device, opponents |
 | Nickname, number and time of changes | When you change your nickname | Show in matches and matchmaking, rename limit | Supabase (account data) |
-| Matchmaking data: account ID, public ID, nickname, league, top power | While searching for an opponent | Find an opponent in the same league | Supabase Realtime, other players in the same lobby |
+| Matchmaking data: account ID, public ID, nickname, league, top power, device time zone | While searching for an opponent | Find an opponent in the same league and a nearby time zone | Supabase Realtime, other players in the same lobby |
 | Connection data: IP address, network candidate addresses (ICE) | When a match connects | Direct device-to-device connection (WebRTC) | Opponent, relay (TURN) server |
 | In-match game data (inputs, top state) | During a match | Real-time play | Opponent (direct or relayed) |
 | Access logs (IP address, time) | When contacting our servers | Running the service, security | Server logs of Supabase and the TURN provider |
@@ -100,3 +100,4 @@ We announce changes on this page and in the game at least 7 days before they tak
 | Date | Change |
 |---|---|
 | December 25, 2026 | First published |
+| January 12, 2027 | Added the device time zone to matchmaking data |

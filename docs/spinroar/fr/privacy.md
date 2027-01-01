@@ -7,8 +7,8 @@ title: Politique de confidentialité de Spinroar
 
 [한국어](/spinroar/ko/privacy) · [English](/spinroar/privacy) · [日本語](/spinroar/ja/privacy) · [繁體中文](/spinroar/zh-Hant/privacy) · [Español](/spinroar/es/privacy) · [Português](/spinroar/pt-BR/privacy) · [Deutsch](/spinroar/de/privacy) · **Français**
 
-- Date d’entrée en vigueur : 25 décembre 2026
-- Version : 1
+- Date d’entrée en vigueur : 12 janvier 2027
+- Version : 2
 
 Spinroar (ci-après le « Jeu ») traite uniquement les données nécessaires pour jouer. Aucune inscription n’est requise. Nous ne demandons ni adresse e-mail, ni numéro de téléphone, ni localisation, ni contacts. Si vous associez un compte Google ou Apple dans les Réglages, nous recevons l’adresse e-mail, le nom et l’adresse de la photo de profil fournis par Google ou Apple.
 
@@ -20,7 +20,7 @@ Spinroar (ci-après le « Jeu ») traite uniquement les données nécessaires po
 | Informations du compte associé (identifiant de compte, adresse e-mail, nom et adresse de la photo de profil fournis par Google ou Apple) | Lorsque vous associez un compte dans les Réglages (facultatif) | Se connecter avec le compte associé, continuer sur un autre appareil. L’adresse e-mail, le nom et la photo ne sont reçus que s’ils sont fournis | Supabase (authentification) |
 | Identifiant public (`#` suivi de 6 caractères, calculé à partir de l’identifiant de compte) | Au premier lancement | Étiquette visible par les autres joueurs | Appareil et adversaires |
 | Pseudo, nombre, dates et heures des modifications | Lors du changement de pseudo | Afficher le pseudo sur les écrans de match et de recherche d’adversaire, limiter les modifications | Supabase (données du compte) |
-| Recherche d’adversaire : identifiant de compte, identifiant public, pseudo, ligue et puissance de la toupie | Pendant la recherche | Trouver un adversaire de la même ligue | Supabase Realtime et joueurs du même salon d’attente |
+| Recherche d’adversaire : identifiant de compte, identifiant public, pseudo, ligue, puissance de la toupie et fuseau horaire de l’appareil | Pendant la recherche | Trouver un adversaire de la même ligue et d’un fuseau horaire proche | Supabase Realtime et joueurs du même salon d’attente |
 | Connexion : adresse IP et adresses réseau candidates (ICE) | À la connexion pour un match | Connexion directe entre appareils (WebRTC) | Adversaire et serveur relais (TURN) |
 | Données de jeu (commandes et état de la toupie) | Pendant le match | Affrontement en temps réel | Adversaire (directement ou par relais) |
 | Journaux d’accès (adresse IP, date et heure) | À la connexion au serveur | Exploitation et sécurité du service | Journaux des serveurs de Supabase et du fournisseur TURN |
@@ -100,3 +100,4 @@ Toute modification de cette politique sera annoncée sur cette page et dans le J
 | Date | Description |
 |---|---|
 | 25 décembre 2026 | Première publication |
+| 12 janvier 2027 | Ajout du fuseau horaire de l’appareil aux données de recherche d’adversaire |

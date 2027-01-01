@@ -7,8 +7,8 @@ title: Política de Privacidade do Spinroar
 
 [한국어](/spinroar/ko/privacy) · [English](/spinroar/privacy) · [日本語](/spinroar/ja/privacy) · [繁體中文](/spinroar/zh-Hant/privacy) · [Español](/spinroar/es/privacy) · **Português** · [Deutsch](/spinroar/de/privacy) · [Français](/spinroar/fr/privacy)
 
-- Data de vigência: 25 de dezembro de 2026
-- Versão: 1
+- Data de vigência: 12 de janeiro de 2027
+- Versão: 2
 
 O Spinroar (doravante, “Jogo”) trata apenas os dados necessários para jogar. Não exigimos cadastro nem solicitamos e-mail, telefone, localização ou contatos. Se você vincular uma conta do Google ou da Apple em Ajustes, receberemos o e-mail, o nome e o endereço da foto de perfil fornecidos pelo Google ou pela Apple.
 
@@ -20,7 +20,7 @@ O Spinroar (doravante, “Jogo”) trata apenas os dados necessários para jogar
 | Informações da conta vinculada (identificador da conta, e-mail, nome e endereço da foto de perfil fornecidos pelo Google ou pela Apple) | Ao vincular uma conta em Ajustes (opcional) | Entrar com a conta vinculada e continuar em outro dispositivo. O e-mail, o nome e a foto só são recebidos quando fornecidos | Supabase (autenticação) |
 | ID público (`#` e 6 caracteres, calculado a partir do ID da conta) | Primeiro acesso | Identificação exibida aos outros jogadores | Dispositivo e adversários |
 | Apelido, número de alterações, datas e horários | Ao alterar o apelido | Exibir nas telas de batalha e pareamento e limitar alterações | Supabase (dados da conta) |
-| Pareamento: ID da conta, ID público, apelido, liga e poder do pião | Durante a busca por adversário | Encontrar adversários da mesma liga | Supabase Realtime e jogadores na mesma sala de espera |
+| Pareamento: ID da conta, ID público, apelido, liga, poder do pião e fuso horário do aparelho | Durante a busca por adversário | Encontrar adversários da mesma liga e de um fuso horário próximo | Supabase Realtime e jogadores na mesma sala de espera |
 | Conexão: endereço IP e endereços de rede candidatos (ICE) | Ao conectar a partida | Conexão direta entre dispositivos (WebRTC) | Adversário e servidor de retransmissão (TURN) |
 | Dados da partida (comandos e estado do pião) | Durante a partida | Batalha em tempo real | Adversário (diretamente ou por retransmissão) |
 | Registros de acesso (IP, data e hora) | Ao acessar o servidor | Operação e segurança do serviço | Registros dos servidores do Supabase e do provedor de TURN |
@@ -100,3 +100,4 @@ Avisaremos sobre mudanças nesta política nesta página e no Jogo 7 dias antes 
 | Data | Descrição |
 |---|---|
 | 25 de dezembro de 2026 | Primeira publicação |
+| 12 de janeiro de 2027 | Fuso horário do aparelho incluído nos dados de pareamento |
