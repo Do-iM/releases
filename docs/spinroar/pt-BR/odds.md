@@ -7,8 +7,8 @@ title: Probabilidades do Spinroar
 
 [한국어](/spinroar/ko/odds) · [English](/spinroar/odds) · [日本語](/spinroar/ja/odds) · [繁體中文](/spinroar/zh-Hant/odds) · [Español](/spinroar/es/odds) · **Português** · [Deutsch](/spinroar/de/odds) · [Français](/spinroar/fr/odds)
 
-- Data de vigência: 25 de dezembro de 2026
-- Versão: 1
+- Data de vigência: 12 de janeiro de 2027
+- Versão: 2
 
 ## 1. Probabilidade de cada grau de baú após uma vitória
 
@@ -208,7 +208,9 @@ Probabilidade por carta = (probabilidade do grau) × (pião 68.0% ou lançador 3
 
 | Pacote | Conteúdo aleatório | Método |
 |---|---|---|
-| Pacote inicial | 3 cartas de 1 peça rara de pião, 2 vezes | Grau fixo (Raro). Se houver peças raras de pião ainda bloqueadas, as desbloqueadas ficam de fora e as demais são sorteadas na proporção das probabilidades da seção 3. A segunda vez exclui a peça da primeira e segue o mesmo método (as duas vezes são peças diferentes); se não houver duas peças assim, não é vendido. Inclui 1 Baú épico (seção 2, apenas cartas) |
+| Pacote inicial | 3 cartas de 1 peça rara de pião, 2 vezes | Grau fixo (Raro). Se houver peças raras de pião ainda bloqueadas, as desbloqueadas ficam de fora e as demais são sorteadas na proporção das probabilidades da seção 3. A segunda vez exclui a peça da primeira e segue o mesmo método (as duas vezes são peças diferentes); se não houver duas peças assim, não é vendido. Inclui 3 Baús épicos (1 até a versão 1.1; seção 2, apenas cartas) |
+| Conjunto de evolução (a partir da versão 1.2) | 6 cartas de 1 peça épica de pião | Grau fixo (Épico). Se houver peças épicas de pião ainda bloqueadas, as desbloqueadas ficam de fora e as demais são sorteadas na proporção das probabilidades da seção 3. Inclui 1 Baú lendário e 5 Baús épicos (seção 2, apenas cartas) |
+| Conjunto de desafio (a partir da versão 1.2) | 6 cartas de 1 peça lendária de pião | Grau fixo (Lendário). Se houver peças lendárias de pião ainda bloqueadas, as desbloqueadas ficam de fora e as demais são sorteadas na proporção das probabilidades da seção 3. Inclui 4 Baús lendários e 4 Baús épicos (seção 2, apenas cartas) |
 | Kit lançador | 6 cartas de 1 peça lendária de lançador | Grau fixo (Lendário). Se houver peças lendárias de lançador ainda bloqueadas, as desbloqueadas ficam de fora e as demais são sorteadas na proporção das probabilidades da seção 3 |
 | Kit de melhoria (Diamantes 260) | 12 cartas de peças raras de pião e 4 de peças épicas de pião | Grau fixo. Cada carta é sorteada separadamente conforme a seção 3, apenas entre peças desbloqueadas. Se não houver peças desbloqueadas desse grau, todas as cartas desse grau serão de 1 única peça do mesmo grau, sorteada conforme a seção 3 |
 | Cartas épicas diárias (1 vez por dia) | 6 cartas de peças épicas de pião | Grau fixo (Épico). Cada carta é sorteada separadamente conforme a seção 3, apenas entre peças épicas de pião desbloqueadas. Se não houver nenhuma desbloqueada, as 6 cartas serão de 1 única peça épica de pião. O pacote não é vendido se todas as peças épicas de pião desbloqueadas estiverem no Lv10 |
@@ -239,4 +241,5 @@ As chances de obter peças aleatórias dependem das peças que o jogador possui.
 
 | Data | Alteração |
 |---|---|
+| 12 de janeiro de 2027 | Versão 2: corrigido o número de baús do Pacote inicial e adicionados o Conjunto de evolução e o Conjunto de desafio (as probabilidades não mudaram) |
 | 25 de dezembro de 2026 | Publicação inicial |

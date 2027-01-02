@@ -7,8 +7,8 @@ title: Spinroar Probability Disclosure
 
 [한국어](/spinroar/ko/odds) · **English** · [日本語](/spinroar/ja/odds) · [繁體中文](/spinroar/zh-Hant/odds) · [Español](/spinroar/es/odds) · [Português](/spinroar/pt-BR/odds) · [Deutsch](/spinroar/de/odds) · [Français](/spinroar/fr/odds)
 
-- Effective date: December 25, 2026
-- Version: 1
+- Effective date: January 12, 2027
+- Version: 2
 
 ## 1. Chest grade after a win
 
@@ -208,7 +208,9 @@ Odds of a given part on one card = (grade odds) × (top 68.0% or launcher 32.0%)
 
 | Pack | Random contents | How |
 |---|---|---|
-| Starter Pack | 3 cards of one Rare top part, twice | Grade fixed (Rare). If you have Rare top parts not unlocked yet, unlocked ones are left out and the rest come in proportion to their section 3 odds. The second draw leaves out the part from the first and works the same way (the two draws are different parts); the pack is not sold when there are not two such parts. Includes one Epic chest (section 2, cards only) |
+| Starter Pack | 3 cards of one Rare top part, twice | Grade fixed (Rare). If you have Rare top parts not unlocked yet, unlocked ones are left out and the rest come in proportion to their section 3 odds. The second draw leaves out the part from the first and works the same way (the two draws are different parts); the pack is not sold when there are not two such parts. Includes three Epic chests (one until version 1.1; section 2, cards only) |
+| Growth set (from version 1.2) | 6 cards of one Epic top part | Grade fixed (Epic). If you have Epic top parts not unlocked yet, unlocked ones are left out and the rest come in proportion to their section 3 odds. Includes one Legendary chest and five Epic chests (section 2, cards only) |
+| Challenger set (from version 1.2) | 6 cards of one Legendary top part | Grade fixed (Legendary). If you have Legendary top parts not unlocked yet, unlocked ones are left out and the rest come in proportion to their section 3 odds. Includes four Legendary chests and four Epic chests (section 2, cards only) |
 | Launcher Pack | 6 cards of one Legendary launcher part | Grade fixed (Legendary). If you have Legendary launcher parts not unlocked yet, unlocked ones are left out and the rest come in proportion to their section 3 odds |
 | Upgrade Pack (260 gems) | 12 Rare top part cards, 4 Epic top part cards | Grade fixed. Each card drawn separately among parts you have unlocked, the same way as section 3. If you have no unlocked part of that grade, all the cards go to one part of that grade (drawn as in section 3) |
 | Daily Epic Cards (once a day) | 6 Epic top part cards | Grade fixed (Epic). Each card drawn separately among your unlocked Epic top parts, the same way as section 3. If you have none, all 6 go to one Epic top part. Not sold while every Epic top part you have unlocked is Lv10 |
@@ -239,4 +241,5 @@ Because these odds depend on the parts a player already has, the in-game "Odds" 
 
 | Date | Change |
 |---|---|
+| January 12, 2027 | Version 2: corrected the number of chests in the Starter Pack and added the Growth set and the Challenger set (the odds are unchanged) |
 | December 25, 2026 | First published |

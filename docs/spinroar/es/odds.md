@@ -7,8 +7,8 @@ title: Probabilidades de Spinroar
 
 [한국어](/spinroar/ko/odds) · [English](/spinroar/odds) · [日本語](/spinroar/ja/odds) · [繁體中文](/spinroar/zh-Hant/odds) · **Español** · [Português](/spinroar/pt-BR/odds) · [Deutsch](/spinroar/de/odds) · [Français](/spinroar/fr/odds)
 
-- Fecha de entrada en vigor: 25 de diciembre de 2026
-- Versión: 1
+- Fecha de entrada en vigor: 12 de enero de 2027
+- Versión: 2
 
 ## 1. Probabilidad de cada grado de cofre al ganar un combate
 
@@ -208,7 +208,9 @@ Probabilidad por carta = (probabilidad del grado) × (peonza 68.0% o lanzador 32
 
 | Paquete | Contenido aleatorio | Método |
 |---|---|---|
-| Paquete inicial | 3 cartas de 1 pieza rara de peonza, 2 veces | Grado fijo (Raro). Si quedan piezas raras de peonza por desbloquear, se excluyen las desbloqueadas y se elige entre las demás en proporción a las probabilidades de la sección 3. La segunda vez excluye la pieza de la primera y sigue el mismo método (las dos veces son piezas distintas); si no hay dos piezas así, no se vende. Incluye 1 Cofre épico (sección 2, solo cartas) |
+| Paquete inicial | 3 cartas de 1 pieza rara de peonza, 2 veces | Grado fijo (Raro). Si quedan piezas raras de peonza por desbloquear, se excluyen las desbloqueadas y se elige entre las demás en proporción a las probabilidades de la sección 3. La segunda vez excluye la pieza de la primera y sigue el mismo método (las dos veces son piezas distintas); si no hay dos piezas así, no se vende. Incluye 3 Cofres épicos (1 hasta la versión 1.1; sección 2, solo cartas) |
+| Set de progreso (desde la versión 1.2) | 6 cartas de 1 pieza épica de peonza | Grado fijo (Épico). Si quedan piezas épicas de peonza por desbloquear, se excluyen las desbloqueadas y se elige entre las demás en proporción a las probabilidades de la sección 3. Incluye 1 Cofre legendario y 5 Cofres épicos (sección 2, solo cartas) |
+| Set de desafío (desde la versión 1.2) | 6 cartas de 1 pieza legendaria de peonza | Grado fijo (Legendario). Si quedan piezas legendarias de peonza por desbloquear, se excluyen las desbloqueadas y se elige entre las demás en proporción a las probabilidades de la sección 3. Incluye 4 Cofres legendarios y 4 Cofres épicos (sección 2, solo cartas) |
 | Pack lanzador | 6 cartas de 1 pieza legendaria de lanzador | Grado fijo (Legendario). Si quedan piezas legendarias de lanzador por desbloquear, se excluyen las desbloqueadas y se elige entre las demás en proporción a las probabilidades de la sección 3 |
 | Kit de mejoras (Diamantes 260) | 12 cartas de piezas raras de peonza y 4 de piezas épicas de peonza | Grado fijo. Cada carta se sortea por separado según la sección 3, solo entre las piezas desbloqueadas. Si no hay ninguna desbloqueada de ese grado, todas las cartas de ese grado corresponden a 1 sola pieza del mismo grado, sorteada según la sección 3 |
 | Cartas épicas diarias (1 vez al día) | 6 cartas de piezas épicas de peonza | Grado fijo (Épico). Cada carta se sortea por separado según la sección 3, solo entre las piezas épicas de peonza desbloqueadas. Si no tienes ninguna desbloqueada, las 6 cartas corresponden a 1 sola pieza épica de peonza. No se vende si todas tus piezas épicas de peonza desbloqueadas están en Lv10 |
@@ -239,4 +241,5 @@ Las probabilidades de obtener piezas aleatorias dependen de las piezas que ya po
 
 | Fecha | Cambio |
 |---|---|
+| 12 de enero de 2027 | Versión 2: se corrige el número de cofres del Paquete inicial y se añaden el Set de progreso y el Set de desafío (las probabilidades no cambian) |
 | 25 de diciembre de 2026 | Primera publicación |

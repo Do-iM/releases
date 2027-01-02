@@ -7,8 +7,8 @@ title: Probabilités de Spinroar
 
 [한국어](/spinroar/ko/odds) · [English](/spinroar/odds) · [日本語](/spinroar/ja/odds) · [繁體中文](/spinroar/zh-Hant/odds) · [Español](/spinroar/es/odds) · [Português](/spinroar/pt-BR/odds) · [Deutsch](/spinroar/de/odds) · **Français**
 
-- Date d’entrée en vigueur : 25 décembre 2026
-- Version : 1
+- Date d’entrée en vigueur : 12 janvier 2027
+- Version : 2
 
 ## 1. Probabilité de chaque rang de coffre après une victoire
 
@@ -208,7 +208,9 @@ Probabilité par carte = (probabilité du rang) × (toupie 68.0% ou lanceur 32.0
 
 | Pack | Contenu aléatoire | Méthode |
 |---|---|---|
-| Pack débutant | 2 tirages de 3 cartes pour 1 même pièce rare de toupie par tirage | Rang fixe (Rare). S’il reste des pièces rares de toupie à débloquer, les pièces déjà débloquées sont exclues et les autres sont tirées au prorata des probabilités de la section 3. Le second tirage exclut la pièce du premier et suit la même règle (deux pièces différentes) ; s’il n’y a pas deux telles pièces, le pack n’est pas vendu. Comprend 1 Coffre épique (section 2, cartes uniquement) |
+| Pack débutant | 2 tirages de 3 cartes pour 1 même pièce rare de toupie par tirage | Rang fixe (Rare). S’il reste des pièces rares de toupie à débloquer, les pièces déjà débloquées sont exclues et les autres sont tirées au prorata des probabilités de la section 3. Le second tirage exclut la pièce du premier et suit la même règle (deux pièces différentes) ; s’il n’y a pas deux telles pièces, le pack n’est pas vendu. Comprend 3 Coffres épiques (1 jusqu’à la version 1.1 ; section 2, cartes uniquement) |
+| Kit progression (à partir de la version 1.2) | 6 cartes pour 1 même pièce épique de toupie | Rang fixe (Épique). S’il reste des pièces épiques de toupie à débloquer, les pièces déjà débloquées sont exclues et les autres sont tirées au prorata des probabilités de la section 3. Comprend 1 Coffre légendaire et 5 Coffres épiques (section 2, cartes uniquement) |
+| Kit challenger (à partir de la version 1.2) | 6 cartes pour 1 même pièce légendaire de toupie | Rang fixe (Légendaire). S’il reste des pièces légendaires de toupie à débloquer, les pièces déjà débloquées sont exclues et les autres sont tirées au prorata des probabilités de la section 3. Comprend 4 Coffres légendaires et 4 Coffres épiques (section 2, cartes uniquement) |
 | Pack lanceur | 6 cartes pour 1 même pièce légendaire de lanceur | Rang fixe (Légendaire). S’il reste des pièces légendaires de lanceur à débloquer, les pièces déjà débloquées sont exclues et les autres sont tirées au prorata des probabilités de la section 3 |
 | Kit de renfort (Diamants 260) | 12 cartes de pièces rares de toupie et 4 de pièces épiques de toupie | Rang fixe. Chaque carte est tirée séparément selon la section 3, uniquement parmi les pièces débloquées. Si aucune pièce de ce rang n’est débloquée, toutes les cartes de ce rang sont attribuées à 1 seule pièce du même rang, tirée selon la section 3 |
 | Cartes épiques du jour (1 fois par jour) | 6 cartes de pièces épiques de toupie | Rang fixe (Épique). Chaque carte est tirée séparément selon la section 3, uniquement parmi les pièces épiques de toupie débloquées. Si vous n’en avez débloqué aucune, les 6 cartes sont attribuées à 1 seule pièce épique de toupie. Le pack n’est pas proposé si toutes vos pièces épiques de toupie débloquées sont au niveau Lv10 |
@@ -239,4 +241,5 @@ Les chances de tirer chaque pièce dépendent des pièces déjà détenues. Avan
 
 | Date | Modification |
 |---|---|
+| 12 janvier 2027 | Version 2 : nombre de coffres du Pack débutant corrigé, Kit progression et Kit challenger ajoutés (probabilités inchangées) |
 | 25 décembre 2026 | Première publication |

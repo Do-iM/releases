@@ -7,8 +7,8 @@ title: Gewinnchancen in Spinroar
 
 [한국어](/spinroar/ko/odds) · [English](/spinroar/odds) · [日本語](/spinroar/ja/odds) · [繁體中文](/spinroar/zh-Hant/odds) · [Español](/spinroar/es/odds) · [Português](/spinroar/pt-BR/odds) · **Deutsch** · [Français](/spinroar/fr/odds)
 
-- Gültig ab: 25. Dezember 2026
-- Version: 1
+- Gültig ab: 12. Januar 2027
+- Version: 2
 
 ## 1. Wahrscheinlichkeit der einzelnen Truhenstufen nach einem Sieg
 
@@ -208,7 +208,9 @@ Chance pro Karte = (Wahrscheinlichkeit der Stufe) × (Kreisel 68.0% oder Starter
 
 | Paket | Zufallsinhalt | Verfahren |
 |---|---|---|
-| Starterpaket | 2 Ziehungen mit je 3 Karten für 1 seltenes Kreiselteil | Feste Stufe (Selten). Sind noch seltene Kreiselteile gesperrt, werden freigeschaltete ausgeschlossen. Die übrigen werden proportional zu ihren Chancen aus Abschnitt 3 gezogen. Die zweite Ziehung schließt das Teil der ersten aus und folgt derselben Regel (zwei verschiedene Teile); gibt es keine zwei solchen Teile, wird das Paket nicht verkauft. Enthält außerdem 1 Epische Truhe (Abschnitt 2, nur Karten) |
+| Starterpaket | 2 Ziehungen mit je 3 Karten für 1 seltenes Kreiselteil | Feste Stufe (Selten). Sind noch seltene Kreiselteile gesperrt, werden freigeschaltete ausgeschlossen. Die übrigen werden proportional zu ihren Chancen aus Abschnitt 3 gezogen. Die zweite Ziehung schließt das Teil der ersten aus und folgt derselben Regel (zwei verschiedene Teile); gibt es keine zwei solchen Teile, wird das Paket nicht verkauft. Enthält außerdem 3 Epische Truhen (bis Version 1.1: 1; Abschnitt 2, nur Karten) |
+| Aufstiegsset (ab Version 1.2) | 6 Karten für 1 episches Kreiselteil | Feste Stufe (Episch). Sind noch epische Kreiselteile gesperrt, werden freigeschaltete ausgeschlossen. Die übrigen werden proportional zu ihren Chancen aus Abschnitt 3 gezogen. Enthält außerdem 1 Legendäre Truhe und 5 Epische Truhen (Abschnitt 2, nur Karten) |
+| Herausforderer-Set (ab Version 1.2) | 6 Karten für 1 legendäres Kreiselteil | Feste Stufe (Legendär). Sind noch legendäre Kreiselteile gesperrt, werden freigeschaltete ausgeschlossen. Die übrigen werden proportional zu ihren Chancen aus Abschnitt 3 gezogen. Enthält außerdem 4 Legendäre Truhen und 4 Epische Truhen (Abschnitt 2, nur Karten) |
 | Starter-Kit | 6 Karten für 1 legendäres Starterteil | Feste Stufe (Legendär). Sind noch legendäre Starterteile gesperrt, werden freigeschaltete ausgeschlossen. Die übrigen werden proportional zu ihren Chancen aus Abschnitt 3 gezogen |
 | Ausbauset (Diamanten 260) | 12 Karten für seltene und 4 für epische Kreiselteile | Feste Stufe. Jede Karte wird gemäß Abschnitt 3 unabhängig und nur unter freigeschalteten Teilen gezogen. Ist kein Teil dieser Stufe freigeschaltet, wird gemäß Abschnitt 3 genau 1 Teil dieser Stufe gezogen, auf das alle Karten dieser Stufe entfallen |
 | Tägliche Episch-Karten (1 Mal täglich) | 6 Karten für epische Kreiselteile | Feste Stufe (Episch). Jede Karte wird gemäß Abschnitt 3 einzeln und unabhängig nur unter den freigeschalteten epischen Kreiselteilen gezogen. Ist keines freigeschaltet, entfallen alle 6 Karten auf 1 einziges episches Kreiselteil. Das Paket wird nicht angeboten, wenn alle freigeschalteten epischen Kreiselteile auf Lv10 sind |
@@ -239,4 +241,5 @@ Die Chancen auf zufällige Teile hängen vom eigenen Bestand ab. Unter „Gewinn
 
 | Datum | Änderung |
 |---|---|
+| 12. Januar 2027 | Version 2: Anzahl der Truhen im Starterpaket korrigiert, Aufstiegsset und Herausforderer-Set ergänzt (Wahrscheinlichkeiten unverändert) |
 | 25. Dezember 2026 | Erstveröffentlichung |
