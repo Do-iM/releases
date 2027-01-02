@@ -7,8 +7,8 @@ title: Conditions d’utilisation de Spinroar
 
 [한국어](/spinroar/ko/terms) · [English](/spinroar/terms) · [日本語](/spinroar/ja/terms) · [繁體中文](/spinroar/zh-Hant/terms) · [Español](/spinroar/es/terms) · [Português](/spinroar/pt-BR/terms) · [Deutsch](/spinroar/de/terms) · **Français**
 
-- Date d’entrée en vigueur : 25 décembre 2026
-- Version : 1
+- Date d’entrée en vigueur : 12 janvier 2027
+- Version : 2
 
 ## 1. Service
 
@@ -23,7 +23,7 @@ Spinroar (ci-après le « Jeu ») est un jeu mobile où vous assemblez des toupi
 ## 3. Matchs en ligne et recherche d’adversaire avec IA
 
 - Une connexion Internet est nécessaire pour jouer. Si la connexion est interrompue, le jeu se met en pause jusqu’au rétablissement de la connexion.
-- **En l’absence d’adversaire, vous pouvez affronter l’IA.** Si aucun joueur de votre ligue n’est en attente, vous pouvez affronter un adversaire contrôlé par ordinateur. Les adversaires IA apparaissent avec des pseudos semblables à ceux des joueurs. Les points et les récompenses fonctionnent comme contre un joueur.
+- **En l’absence d’adversaire, vous pouvez affronter l’IA.** Si aucun joueur de votre ligue ne peut vous être opposé, vous pouvez affronter un adversaire contrôlé par ordinateur. Les adversaires IA apparaissent avec des pseudos semblables à ceux des joueurs. Les points et les récompenses fonctionnent comme contre un joueur.
 - Les appareils des joueurs se connectent directement pour le match. Votre adresse IP peut alors être transmise à l’adversaire (voir la politique de confidentialité).
 - Si la connexion est interrompue ou instable, le match peut prendre fin ou son résultat peut ne pas être pris en compte.
 
@@ -85,4 +85,7 @@ Nous annoncerons les modifications dans le Jeu et sur cette page 7 jours avant l
 
 ## Historique des modifications
 
-- 25 décembre 2026: première version (version 1)
+- 25 décembre 2026 : première version (version 1)
+- 12 janvier 2027 : la section 3 précise que vous pouvez affronter l’IA si aucun joueur ne peut vous être opposé (version 2)
+
+Texte précédent (version 1, en anglais) : https://apps.dee3.me/spinroar/history/terms/1

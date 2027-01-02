@@ -7,8 +7,8 @@ title: Nutzungsbedingungen für Spinroar
 
 [한국어](/spinroar/ko/terms) · [English](/spinroar/terms) · [日本語](/spinroar/ja/terms) · [繁體中文](/spinroar/zh-Hant/terms) · [Español](/spinroar/es/terms) · [Português](/spinroar/pt-BR/terms) · **Deutsch** · [Français](/spinroar/fr/terms)
 
-- Gültig ab: 25. Dezember 2026
-- Version: 1
+- Gültig ab: 12. Januar 2027
+- Version: 2
 
 ## 1. Dienst
 
@@ -23,7 +23,7 @@ Spinroar (im Folgenden „Spiel“) ist ein Mobilspiel, in dem du Kreisel zusamm
 ## 3. Onlinepartien und KI-Gegner
 
 - Zum Spielen brauchst du eine Internetverbindung. Wenn die Verbindung abbricht, pausiert das Spiel, bis die Verbindung wiederhergestellt ist.
-- **Ist kein Gegner verfügbar, kann dir die KI zugeteilt werden.** Wartet niemand in deiner Liga, kannst du gegen einen computergesteuerten Gegner antreten. KI-Gegner erscheinen mit Spitznamen wie Spieler. Punkte und Belohnungen werden wie bei Partien gegen Spieler berechnet.
+- **Ist kein Gegner verfügbar, kann dir die KI zugeteilt werden.** Ist in deiner Liga kein passender Spieler für die Zuteilung verfügbar, kannst du gegen einen computergesteuerten Gegner antreten. KI-Gegner erscheinen mit Spitznamen wie Spieler. Punkte und Belohnungen werden wie bei Partien gegen Spieler berechnet.
 - Die Geräte der Spieler verbinden sich für die Partie direkt miteinander. Dabei kann deine IP-Adresse an deinen Gegner übermittelt werden (siehe Datenschutzerklärung).
 - Bei einem Verbindungsabbruch oder einer instabilen Verbindung kann die Partie enden oder das Ergebnis unberücksichtigt bleiben.
 
@@ -85,4 +85,7 @@ Bei Verstößen können wir Ergebnisse und Belohnungen für ungültig erklären 
 
 ## Änderungsverlauf
 
-- 25. Dezember 2026: erste Fassung (Version 1)
+- Version 1 (25. Dezember 2026): erste Fassung
+- Version 2 (12. Januar 2027): In Abschnitt 3 heißt es nun, dass du gegen die KI antreten kannst, wenn kein passender Spieler für die Zuteilung verfügbar ist
+
+Frühere Fassung (Version 1, auf Englisch): https://apps.dee3.me/spinroar/history/terms/1

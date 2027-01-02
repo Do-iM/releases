@@ -7,8 +7,8 @@ title: Condiciones de uso de Spinroar
 
 [한국어](/spinroar/ko/terms) · [English](/spinroar/terms) · [日本語](/spinroar/ja/terms) · [繁體中文](/spinroar/zh-Hant/terms) · **Español** · [Português](/spinroar/pt-BR/terms) · [Deutsch](/spinroar/de/terms) · [Français](/spinroar/fr/terms)
 
-- Fecha de entrada en vigor: 25 de diciembre de 2026
-- Versión: 1
+- Fecha de entrada en vigor: 12 de enero de 2027
+- Versión: 2
 
 ## 1. Servicio
 
@@ -23,7 +23,7 @@ Spinroar (en adelante, el «Juego») es un juego para móviles en el que armas p
 ## 3. Partidas en línea y emparejamiento con IA
 
 - Para jugar necesitas conexión a internet. Si se pierde la conexión, el juego se pausa hasta que se restablezca.
-- **Si no hay rivales, puedes emparejarte con la IA.** Si nadie espera en tu liga, puedes jugar contra un rival controlado por computadora. Los rivales de IA aparecen con apodos como los de los jugadores, y los puntos y las recompensas funcionan igual que contra otros jugadores.
+- **Si no hay rivales, puedes emparejarte con la IA.** Si en tu liga no hay ningún jugador con el que se te pueda emparejar, puedes jugar contra un rival controlado por computadora. Los rivales de IA aparecen con apodos como los de los jugadores, y los puntos y las recompensas funcionan igual que contra otros jugadores.
 - Los dispositivos se conectan directamente durante la partida y tu dirección IP puede transmitirse al rival (consulta la política de privacidad).
 - Si la conexión se corta o es inestable, la partida puede terminar o el resultado podría no registrarse.
 
@@ -86,3 +86,6 @@ Anunciaremos los cambios en el Juego y en esta página 7 días antes de su entra
 ## Historial de cambios
 
 - 25 de diciembre de 2026: primera versión (versión 1)
+- 12 de enero de 2027: en la sección 3 se aclara que puedes jugar contra la IA si no hay ningún jugador con el que se te pueda emparejar (versión 2)
+
+Texto anterior (versión 1, en inglés): https://apps.dee3.me/spinroar/history/terms/1

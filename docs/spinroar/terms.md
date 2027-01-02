@@ -7,8 +7,8 @@ title: Spinroar Terms of Service
 
 [한국어](/spinroar/ko/terms) · **English** · [日本語](/spinroar/ja/terms) · [繁體中文](/spinroar/zh-Hant/terms) · [Español](/spinroar/es/terms) · [Português](/spinroar/pt-BR/terms) · [Deutsch](/spinroar/de/terms) · [Français](/spinroar/fr/terms)
 
-- Effective date: December 25, 2026
-- Version: 1
+- Effective date: January 12, 2027
+- Version: 2
 
 ## 1. The service
 
@@ -23,7 +23,7 @@ Spinroar ("the game") is a mobile game where you build spinning tops and battle 
 ## 3. Online matches and AI opponents
 
 - The game requires an internet connection. If the connection drops, the game pauses until it reconnects.
-- **If no player is found, you may be matched with an AI opponent.** When nobody else is waiting in your league, you may play against a computer-controlled opponent. AI opponents appear with player-style nicknames, and points and rewards work the same way as against players.
+- **If no player is found, you may be matched with an AI opponent.** When no player in your league is available to be matched with you, you may play against a computer-controlled opponent. AI opponents appear with player-style nicknames, and points and rewards work the same way as against players.
 - Matches connect players' devices directly, which may share your IP address with your opponent (see the Privacy Policy).
 - If the connection drops or is unstable, a match may end or its result may not count.
 
@@ -86,3 +86,6 @@ We announce changes in the game and on this page 7 days before they take effect 
 ## Change history
 
 - December 25, 2026: First version (version 1)
+- January 12, 2027: Section 3 now says you may be matched with an AI opponent when no player is available to be matched with you (version 2)
+
+Earlier text (version 1): https://apps.dee3.me/spinroar/history/terms/1

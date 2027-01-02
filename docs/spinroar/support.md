@@ -17,7 +17,7 @@ Please include: your public ID (`#XXXXXX` on your profile), device model, app ve
 ## FAQ
 
 **Is my opponent a real person?**
-If no player is found in your league, you may be matched with an AI opponent.
+If no player in your league is available to be matched with you, you may be matched with an AI opponent.
 
 **Do I need an internet connection?**
 Yes. Progress is saved on our server, so the game needs an internet connection. If it drops, the game pauses until it reconnects.

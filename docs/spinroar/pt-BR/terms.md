@@ -7,8 +7,8 @@ title: Termos de Uso do Spinroar
 
 [한국어](/spinroar/ko/terms) · [English](/spinroar/terms) · [日本語](/spinroar/ja/terms) · [繁體中文](/spinroar/zh-Hant/terms) · [Español](/spinroar/es/terms) · **Português** · [Deutsch](/spinroar/de/terms) · [Français](/spinroar/fr/terms)
 
-- Data de vigência: 25 de dezembro de 2026
-- Versão: 1
+- Data de vigência: 12 de janeiro de 2027
+- Versão: 2
 
 ## 1. Serviço
 
@@ -23,7 +23,7 @@ O Spinroar (doravante, “Jogo”) é um jogo para celular em que você monta pi
 ## 3. Partidas online e pareamento com IA
 
 - É preciso ter conexão com a internet para jogar. Se a conexão cair, o jogo ficará pausado até que ela seja restabelecida.
-- **Se não houver adversários, você poderá ser pareado com a IA.** Se ninguém estiver esperando na sua liga, você poderá enfrentar um adversário controlado pelo computador. Os adversários de IA aparecem com apelidos parecidos com os dos jogadores, e os pontos e as recompensas funcionam da mesma forma que contra outros jogadores.
+- **Se não houver adversários, você poderá ser pareado com a IA.** Se não houver na sua liga nenhum jogador disponível para pareamento, você poderá enfrentar um adversário controlado pelo computador. Os adversários de IA aparecem com apelidos parecidos com os dos jogadores, e os pontos e as recompensas funcionam da mesma forma que contra outros jogadores.
 - Os dispositivos dos jogadores se conectam diretamente na partida e seu endereço IP pode ser enviado ao adversário durante a conexão (consulte a Política de Privacidade).
 - Se a conexão cair ou ficar instável, a partida poderá terminar ou o resultado poderá não ser registrado.
 
@@ -86,3 +86,6 @@ Avisaremos sobre alterações no Jogo e nesta página 7 dias antes de entrarem e
 ## Histórico de alterações
 
 - 25 de dezembro de 2026: primeira versão (versão 1)
+- 12 de janeiro de 2027: a seção 3 passa a dizer que você poderá enfrentar a IA se não houver nenhum jogador disponível para pareamento (versão 2)
+
+Texto anterior (versão 1, em inglês): https://apps.dee3.me/spinroar/history/terms/1

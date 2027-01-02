@@ -8,7 +8,7 @@ title: Política de privacidad de Spinroar
 [한국어](/spinroar/ko/privacy) · [English](/spinroar/privacy) · [日本語](/spinroar/ja/privacy) · [繁體中文](/spinroar/zh-Hant/privacy) · **Español** · [Português](/spinroar/pt-BR/privacy) · [Deutsch](/spinroar/de/privacy) · [Français](/spinroar/fr/privacy)
 
 - Fecha de entrada en vigor: 12 de enero de 2027
-- Versión: 2
+- Versión: 3
 
 Spinroar (en adelante, el «Juego») solo trata los datos necesarios para jugar. No se requiere registro ni se solicitan correo electrónico, teléfono, ubicación o contactos. Si vinculas una cuenta de Google o Apple en Ajustes, recibimos el correo electrónico, el nombre y la dirección de la foto de perfil que facilite Google o Apple.
 
@@ -31,6 +31,7 @@ Spinroar (en adelante, el «Juego») solo trata los datos necesarios para jugar.
 | Estadísticas de uso: tipo de partida (1 contra 1, batalla campal, amistoso), si el rival era una persona, resultado y abandono, versión de la aplicación, tipo de dispositivo (Android, iOS) e idioma | Al jugar | Análisis de uso. No se guardan junto con tu cuenta ni tu dirección IP, sino con el número de instalación indicado abajo | Supabase |
 | Fechas del primer uso de las funciones principales: primera partida, victoria, partida amistosa, apertura de cofre, mejora y compra | En el primer uso | Análisis de uso. Solo se guarda la fecha, con tu cuenta y el número de instalación | Supabase |
 | Información de instalación: número de instalación aleatorio, origen de la instalación (información de instalación de Google Play y enlaces creados por el operador), datos del dispositivo (versión del sistema operativo, modelo, idioma y zona horaria) y días en que se abrió el Juego | En el primer inicio y, después, una vez cada día que abras el Juego | Análisis del origen de las instalaciones y de las visitas repetidas. No leemos identificadores de publicidad (ID de publicidad de Android, IDFA de iOS) | Supabase |
+| Datos de notificación (opcional): token de notificación (la dirección del dispositivo que recibe los avisos), registro de activación o desactivación de las noticias y de los avisos nocturnos, idioma y zona horaria | Al activar las noticias en Ajustes > Notificaciones | Enviar avisos de noticias y eventos, respetar el horario nocturno y comprobar el consentimiento | Supabase; Apple y Google, que entregan las notificaciones |
 
 El progreso se guarda en el servidor (Supabase) y se mantiene una copia en el dispositivo por si se interrumpe la conexión. Por eso el Juego requiere internet. La cuenta de invitado solo existe en este dispositivo. Si eliminas la aplicación, no podrás retomar la partida aunque vuelvas a instalarla. Si vinculas una cuenta de Google o Apple en Ajustes > Cuenta, podrás seguir en otro dispositivo o después de reinstalar.
 
@@ -39,7 +40,7 @@ El progreso se guarda en el servidor (Supabase) y se mantiene una copia en el di
 - Los dispositivos se conectan directamente para jugar (WebRTC), sin pasar por un servidor. Durante la conexión directa, **tu dirección IP puede transmitirse al dispositivo rival.** La IP puede revelar tu zona aproximada o tu proveedor de internet.
 - Si falla la conexión directa, se usa un servidor de retransmisión (TURN). Este ve la dirección IP, pero el contenido de la partida se transmite cifrado (DTLS).
 - Tu rival y los demás jugadores de la sala de espera de emparejamiento ven tu apodo e ID público.
-- El dispositivo del anfitrión calcula la física de la partida.
+- Los dispositivos de los jugadores calculan la partida y se ajustan al resultado del dispositivo del anfitrión.
 
 ## 2. Encargados del tratamiento y transferencias internacionales
 
@@ -47,9 +48,10 @@ El progreso se guarda en el servidor (Supabase) y se mantiene una copia en el di
 |---|---|---|---|
 | Supabase, Inc. | Autenticación anónima, datos de cuenta (apodo), señales de emparejamiento (Realtime) y funciones de servidor | República de Corea (región de AWS en Seúl). Personal en EE. UU. y Singapur puede acceder para tareas de soporte | Hasta eliminar la cuenta |
 | Cloudflare, Inc. | Retransmisión de datos de partida si falla la conexión directa y STUN | País donde está el servidor de Cloudflare más cercano a ti (EE. UU., etc.) | No se guardan (solo durante la retransmisión) |
-| Apple, Google | Distribución de la aplicación, pagos e inicio de sesión con la cuenta vinculada | Estados Unidos y otros | Según la política de cada empresa |
+| Apple, Google | Distribución de la aplicación, pagos e inicio de sesión con la cuenta vinculada, entrega de notificaciones | Estados Unidos y otros | Según la política de cada empresa |
+| Google LLC | Entrega de notificaciones en Android (Firebase Cloud Messaging): Token de notificaciones del dispositivo, ID de instalación de Firebase, título y contenido de la notificación | Países donde Google tiene instalaciones (EE. UU., etc.) | Notificaciones: hasta su entrega (28 días como máximo). El ID de instalación se elimina en un plazo de 180 días tras 270 días sin uso o tras solicitar su eliminación |
 
-No vendemos datos ni los usamos para publicidad. El Juego no tiene anuncios ni utiliza SDK de publicidad o de análisis de otras empresas. Las estadísticas de uso se guardan únicamente en el servidor del operador (Supabase).
+No vendemos datos. Solo quienes han aceptado recibir noticias reciben avisos con noticias y eventos del Juego (publicidad). Dentro del Juego no hay anuncios ni SDK de publicidad o de análisis de otras empresas. En Android, las notificaciones se entregan con Google Firebase Cloud Messaging. Las estadísticas de uso se guardan únicamente en el servidor del operador (Supabase).
 
 ## 3. Conservación y eliminación
 
@@ -61,6 +63,7 @@ No vendemos datos ni los usamos para publicidad. El Juego no tiene anuncios ni u
 - Registros de acceso: 3 meses (Ley de Protección del Secreto de las Comunicaciones de Corea del Sur).
 - Registros de reclamaciones o disputas de consumidores: 3 años (ley surcoreana de comercio electrónico).
 - Estadísticas de uso, fechas de primer uso e información de instalación: 13 meses desde su registro. Al eliminar la cuenta, se elimina su vínculo con ella y solo quedan estadísticas que no te identifican.
+- Datos de notificación: el token se elimina en cuanto desactivas las noticias. El registro de activación o desactivación se conserva hasta que elimines la cuenta.
 - Pagos: incluso si eliminas la cuenta, conservamos datos que no te identifican (producto, importe, número de transacción de la tienda y país) durante 6 años desde el año siguiente al pago para calcular los ingresos. Mientras exista la cuenta, registramos las compras entregadas para evitar duplicados.
 - Los registros de compra exigidos por ley se conservan durante el plazo legal (ley surcoreana de comercio electrónico: 5 años para registros de pago y suministro de bienes).
 
@@ -68,6 +71,7 @@ No vendemos datos ni los usamos para publicidad. El Juego no tiene anuncios ni u
 
 - Puedes cambiar tu apodo en Perfil > Cambiar nombre dentro del Juego (una vez al día tras el primer cambio).
 - Eliminación de cuenta: en el Juego, Ajustes > Eliminar cuenta > Eliminar cuenta de Spinroar. Se eliminan de forma irreversible la cuenta de invitado del dispositivo y todo el progreso, el apodo y los registros de errores y uso indebido del servidor. También pierdes los diamantes y las monedas restantes. Puedes solicitarlo igualmente mediante el contacto indicado abajo. Si vinculaste una cuenta, solo se eliminan tus datos de Spinroar y la cuenta de inicio de sesión se conserva. Para eliminar esa cuenta y tus datos en todas las aplicaciones del operador, usa Ajustes > Eliminar cuenta > Eliminar toda la cuenta o visita https://apps.dee3.me/account/.
+- Puedes desactivar las noticias en cualquier momento en Ajustes > Notificaciones. Los avisos de cajas se programan solo en el dispositivo y no envían nada al servidor.
 - Envía tus solicitudes de acceso, rectificación, eliminación o suspensión del tratamiento al contacto indicado abajo. Las atenderemos sin demora.
 
 ## 5. Menores
@@ -101,3 +105,6 @@ Anunciaremos cualquier cambio en esta política en esta página y en el Juego 7 
 |---|---|
 | 25 de diciembre de 2026 | Primera publicación |
 | 12 de enero de 2027 | Se añade la zona horaria del dispositivo a los datos de emparejamiento |
+| 12 de enero de 2027 | Se añaden los datos de notificación para las noticias |
+
+Texto anterior (versión 1, en inglés): https://apps.dee3.me/spinroar/history/privacy/1

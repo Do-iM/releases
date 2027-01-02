@@ -17,7 +17,7 @@ Bitte gib deine öffentliche ID (`#XXXXXX` im Profil), dein Gerätemodell und di
 ## Häufige Fragen
 
 **Spiele ich gegen einen Menschen?**
-Wenn niemand in deiner Liga wartet, kann dir ein KI-Gegner zugeteilt werden.
+Wenn in deiner Liga kein passender Spieler für die Zuteilung verfügbar ist, kann dir ein KI-Gegner zugeteilt werden.
 
 **Brauche ich unbedingt Internet?**
 Ja. Da dein Spielstand auf unserem Server gespeichert wird, brauchst du zum Spielen eine Internetverbindung. Wenn die Verbindung abbricht, pausiert das Spiel, bis die Verbindung wiederhergestellt ist.

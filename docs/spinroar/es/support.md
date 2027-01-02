@@ -17,7 +17,7 @@ Incluye tu ID público (`#XXXXXX` en Perfil), el modelo del dispositivo, la vers
 ## Preguntas frecuentes
 
 **¿Mi rival es una persona?**
-Si no hay jugadores esperando en tu liga, puedes emparejarte con la IA.
+Si en tu liga no hay ningún jugador con el que se te pueda emparejar, puedes emparejarte con la IA.
 
 **¿Es imprescindible tener internet?**
 Sí. Como tu progreso se guarda en nuestro servidor, necesitas conexión a internet para jugar. Si se pierde la conexión, el juego se pausa hasta que se restablezca.

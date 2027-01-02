@@ -17,7 +17,7 @@ Informe seu ID público (`#XXXXXX` no Perfil), o modelo do dispositivo, a versã
 ## Perguntas frequentes
 
 **Meu adversário é uma pessoa?**
-Se não houver jogadores esperando na sua liga, você poderá ser pareado com a IA.
+Se não houver na sua liga nenhum jogador disponível para pareamento, você poderá ser pareado com a IA.
 
 **Preciso de internet?**
 Sim. Como seu progresso fica salvo no nosso servidor, você precisa de conexão com a internet para jogar. Se a conexão cair, o jogo ficará pausado até que ela seja restabelecida.

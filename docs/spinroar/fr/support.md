@@ -17,7 +17,7 @@ Indiquez votre identifiant public (`#XXXXXX` dans Profil), le modèle de votre a
 ## Questions fréquentes
 
 **Mon adversaire est-il une personne réelle ?**
-Si aucun joueur de votre ligue n’est en attente, vous pouvez affronter l’IA.
+Si aucun joueur de votre ligue ne peut vous être opposé, vous pouvez affronter l’IA.
 
 **Une connexion Internet est-elle indispensable ?**
 Oui. Comme votre progression est enregistrée sur notre serveur, une connexion Internet est nécessaire pour jouer. Si la connexion est interrompue, le jeu se met en pause jusqu’au rétablissement de la connexion.
