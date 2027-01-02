@@ -7,8 +7,8 @@ title: Peerless Wulin Road Datenschutzerklärung
 
 DDD (der „Betreiber“) schätzt die personenbezogenen Daten der Nutzer von Peerless Wulin Road (der „Dienst“) und hält sich an das Gesetz zum Schutz personenbezogener Daten der Republik Korea und andere geltende Gesetze. Diese Erklärung beschreibt, welche Daten der Betreiber erhebt und warum, wie er sie nutzt und wann er sie löscht.
 
-- Gültig ab: 25. Dezember 2026
-- Version: 1
+- Gültig ab: 12. Januar 2027
+- Version: 2
 
 [한국어](/wuxia/ko/privacy) · [English](/wuxia/privacy) · [日本語](/wuxia/ja/privacy) · [繁體中文](/wuxia/zh-Hant/privacy) · [Español](/wuxia/es/privacy) · [Português](/wuxia/pt-BR/privacy) · **Deutsch** · [Français](/wuxia/fr/privacy)
 
@@ -27,12 +27,14 @@ Der Dienst legt beim ersten Öffnen ohne Registrierung ein Gastkonto an. Er frag
 | Daten des verknüpften Kontos (Kontokennung, E-Mail-Adresse, Name und Adresse des Profilbilds, die Google oder Apple bereitstellt) | Wenn du ein Konto verknüpfst | Um dich mit dem verknüpften Konto anzumelden. E-Mail-Adresse, Name und Bildadresse erhalten wir nur, wenn Google oder Apple sie bereitstellt. |
 | Spielfortschritt | Wenn du ein Konto verknüpfst | Wird auf dem Server gespeichert, damit du auf einem anderen Gerät weiterspielen kannst. |
 | Chat (gesendete Nachrichten, Spitzname, Sekte deines Hauptcharakters, Sprache, Sendezeitpunkt, Meldungen) | Wenn du den Chat nutzt | Um Nachrichten im Chatraum anzuzeigen, Beleidigungen und Werbung zu blockieren und Meldungen zu bearbeiten. |
+| Mitteilungsdaten (Mitteilungs-Token des Geräts, Gerätetyp (Android, iOS), Sprache, Zeitzone, ausgewählte Mitteilungen) | Wenn du Mitteilungen erhalten möchtest | Um dir Wartungshinweise und Neuigkeiten auf dein Handy zu senden. Die Zeitzone dient dazu, nachts keine Werbemitteilungen zu senden. |
+| Nachweis der Einwilligung in Werbemitteilungen (ob du zugestimmt oder sie ausgeschaltet hast, der dabei angezeigte Text, Sprache, Zeitpunkt) | Wenn du Werbemitteilungen ein- oder ausschaltest | Um Werbemitteilungen nur an Personen zu senden, die zugestimmt haben, und um festzustellen, wann du zugestimmt oder sie ausgeschaltet hast. |
 | Nutzungsprotokolle, Zugriffszeiten, IP-Adresse | Automatisch | Vom Server automatisch aufgezeichnet. Werden genutzt, um Fehler zu untersuchen und Missbrauch zu verhindern. |
 | Nutzungsstatistiken: angesehene Bildschirme, durchlaufene Schritte der Einführung, Kampfergebnisse (Sekte, Stufe, Sieg oder Niederlage, Dauer, ob du vorzeitig gegangen bist), Ergebnisse des Turniers und der Jagd auf Göttliche Biester, Anzahl der Beschwörungen, Ergebnis des Kauffensters (Produkt, ob gekauft wurde), App-Version, Gerätetyp (Android, iOS), Sprache | Automatisch | Werden nicht zusammen mit deinem Konto oder deiner IP-Adresse gespeichert, sondern mit der unten genannten Installationsnummer. |
 | Datum der ersten Nutzung wichtiger Funktionen: Namenswahl, Abschluss des Tutorials, erste Beschwörung einer Figur, erste geschaffte Stufe, erste vollständig geschaffte Sekte, erster Turnierkampf, erste Jagd auf Göttliche Biester, erste Chatnachricht, Verknüpfung mit Google oder Apple, erster Kauf | Automatisch | Wird mit deinem Konto und der unten genannten Installationsnummer gespeichert. Nur das Datum der ersten Nutzung wird festgehalten, weder Uhrzeit noch Inhalte. |
 | Installationsdaten: eine zufällige Installationsnummer, wie die App installiert wurde (Installationsdaten von Google Play, vom Betreiber erstellte Links), Geräteinformationen (Betriebssystemversion, Modell, Sprache, Zeitzone), die Tage, an denen du die App öffnest | Automatisch | Werden beim ersten Start einmal und danach an jedem Tag, an dem du die App öffnest, einmal gesendet. Damit sehen wir, woher Installationen kommen und ob Nutzer wiederkommen. Die Installationsnummer ist ein zufälliger Wert, den die App auf deinem Gerät speichert; sie wird vom Gerät gelöscht, wenn du die App löschst. Der Betreiber liest keine Werbe-IDs (Android-Werbe-ID, iOS-IDFA). |
 
-Der Betreiber erhebt keine Ausweisnummern, Telefonnummern, Standortdaten oder Zahlungsmitteldaten. Zahlungen wickeln Google Play und der App Store ab; der Betreiber erhält nur die Belegdaten, die zur Bestätigung einer Transaktion nötig sind. Der Dienst enthält keine Werbung.
+Der Betreiber erhebt keine Ausweisnummern, Telefonnummern, Standortdaten oder Zahlungsmitteldaten. Zahlungen wickeln Google Play und der App Store ab; der Betreiber erhält nur die Belegdaten, die zur Bestätigung einer Transaktion nötig sind. Auf den Bildschirmen des Dienstes gibt es keine Werbung, und Werbemitteilungen erhalten nur Personen, die ihnen gesondert zugestimmt haben.
 
 ## 2. Wofür wir deine Daten nutzen
 
@@ -41,6 +43,7 @@ Der Betreiber erhebt keine Ausweisnummern, Telefonnummern, Standortdaten oder Za
 - Um im Turnier und in Freundschaftsduellen Gegner zu finden und zwei Geräte zu verbinden
 - Um dich mit einem verknüpften Konto anzumelden und deinen Fortschritt auf einem anderen Gerät fortzusetzen
 - Um Chatnachrichten anzuzeigen, Beleidigungen und Werbung zu blockieren und Meldungen zu bearbeiten
+- Um Wartungshinweise und Neuigkeiten als Mitteilungen zu senden und Werbemitteilungen nur an Personen, die zugestimmt haben
 - Um Fehler zu untersuchen, Missbrauch zu verhindern und den Dienst zu verbessern (anhand der Nutzungsstatistiken und der Daten der ersten Nutzung wichtiger Funktionen sehen wir, an welcher Stelle Nutzer aufhören)
 
 ## 3. Für andere Nutzer sichtbare Daten
@@ -51,13 +54,14 @@ Der Betreiber erhebt keine Ausweisnummern, Telefonnummern, Standortdaten oder Za
 
 ## 4. Aufbewahrung und Löschung
 
-Wenn du dein Konto unter Einstellungen > Konto löschen löschst, werden deine personenbezogenen Daten unverzüglich vernichtet. Auch der auf dem Server gespeicherte Spielfortschritt, deine Turnierdaten und deine Chatnachrichten werden gelöscht. Die folgenden Daten werden für den angegebenen Zeitraum aufbewahrt und danach vernichtet.
+Wenn du dein Konto unter Einstellungen > Konto löschen löschst, werden deine personenbezogenen Daten unverzüglich vernichtet. Auch der auf dem Server gespeicherte Spielfortschritt, deine Turnierdaten, deine Chatnachrichten und deine Mitteilungsdaten werden gelöscht. Die Mitteilungsdaten werden auch sofort gelöscht, wenn du die Mitteilungen in den Spieleinstellungen ausschaltest. Die folgenden Daten werden für den angegebenen Zeitraum aufbewahrt und danach vernichtet.
 
 | Aufbewahrte Daten | Zeitraum | Grundlage |
 |---|---|---|
 | Zahlungsdaten (Produkt, Betrag, Transaktionsnummer des Stores, Zahlungszeitpunkt) | 6 Jahre ab dem 1. Januar des auf die Zahlung folgenden Jahres | Koreanisches Gesetz zum Verbraucherschutz im elektronischen Handel und Rahmengesetz über nationale Steuern |
 | Daten zu Verbraucherbeschwerden oder Streitbeilegung | 3 Jahre | Koreanisches Gesetz zum Verbraucherschutz im elektronischen Handel |
 | Zugriffsprotokolle | 3 Monate | Koreanisches Gesetz zum Schutz des Kommunikationsgeheimnisses |
+| Nachweis der Einwilligung in Werbemitteilungen | Solange du den Dienst nutzt | Koreanisches Gesetz zur Förderung der Nutzung von Informations- und Kommunikationsnetzen und zum Informationsschutz. Wenn du dein Konto löschst, wird die Verbindung zu deinem Konto getrennt, und es bleibt nur ein Nachweis erhalten, der niemandem zugeordnet werden kann. |
 | Nutzungsstatistiken, Daten der ersten Nutzung wichtiger Funktionen | 13 Monate ab der Aufzeichnung | Verbesserung des Dienstes. Wenn du dein Konto löschst, wird die Verbindung der Daten zu deinem Konto getrennt, und sie bleiben nur als Statistik erhalten, die niemandem zugeordnet werden kann. |
 | Installationsdaten | 13 Monate ab der Aufzeichnung | Analyse der Installationsquellen und Wiederkehr. Werden nach Ablauf automatisch gelöscht. |
 
@@ -73,9 +77,11 @@ Der Betreiber beauftragt die folgenden Unternehmen mit der Verarbeitung personen
 |---|---|---|---|---|
 | Supabase, Inc. (Infrastruktur: Amazon Web Services) | Datenbank, Anmeldung, Serverfunktionen, Chat, Gegnersuche und Ergebnisse im Turnier sowie Verbindungssignal für Echtzeitduelle | Daten aus Abschnitt 1 | Republik Korea (AWS-Region Seoul). Mitarbeitende in den USA und Singapur können für den Support zugreifen | Bis zur Kontolöschung oder zum Vertragsende |
 | Cloudflare, Inc. | Relay für Turnier und Freundschaftsduelle (nur wenn keine direkte Verbindung möglich ist) | IP-Adresse, während des Duells ausgetauschte Daten | Das Land, in dem der dir nächste Cloudflare-Server steht (USA usw.) | Keine Speicherung (nur während der Weiterleitung) |
+| Google LLC | Zustellung von Mitteilungen auf Android (Firebase Cloud Messaging) | Mitteilungs-Token des Geräts, Firebase-Installations-ID, Titel und Inhalt der Mitteilung | Länder, in denen Google Einrichtungen betreibt (USA usw.) | Mitteilungen: bis zur Zustellung (höchstens 28 Tage). Die Installations-ID wird nach 270 Tagen ohne Nutzung oder nach einem Löschauftrag innerhalb von 180 Tagen gelöscht |
+| Apple Inc. | Zustellung von Mitteilungen auf iOS (Apple Push Notification service) | Mitteilungs-Token des Geräts, Titel und Inhalt der Mitteilung | USA usw. | Mitteilungen: bis zur Zustellung (höchstens 30 Tage) |
 
 - Wann und wie: bei jeder Nutzung des Dienstes über eine verschlüsselte Verbindung (HTTPS, bei Duellen DTLS).
-- Wenn du nicht möchtest, dass deine Daten ins Ausland übermittelt werden, kannst du auf das Turnier und Freundschaftsduelle verzichten oder den Dienst nicht mehr nutzen und dein Konto löschen.
+- Wenn du nicht möchtest, dass deine Daten ins Ausland übermittelt werden, kannst du auf das Turnier und Freundschaftsduelle verzichten und die Mitteilungen ausgeschaltet lassen oder den Dienst nicht mehr nutzen und dein Konto löschen.
 
 ## 6. Weitergabe an Dritte
 
@@ -86,6 +92,7 @@ Der Betreiber gibt personenbezogene Daten nur in den in Abschnitt 5 genannten F�
 Du kannst Auskunft, Berichtigung oder Löschung deiner personenbezogenen Daten sowie die Einschränkung der Verarbeitung verlangen. In der App geht das so:
 
 - **Löschung (Kontolöschung)**: Unter Einstellungen > Konto löschen kannst du deine Kaufdaten, den auf dem Server gespeicherten Spielfortschritt und deine Chatnachrichten löschen. Bei einem Gastkonto wird auch das Konto gelöscht. Um alle Apps und Konten des Betreibers zu löschen, nutze https://apps.dee3.me/account/.
+- **Mitteilungen und Werbemitteilungen ausschalten**: Das kannst du jederzeit im Spiel unter Einstellungen > Mitteilungen tun.
 - **Auskunft, Berichtigung, Einschränkung der Verarbeitung**: Sende deine Anfrage an den Kontakt unten.
 
 Der Betreiber bearbeitet deine Anfrage unverzüglich (innerhalb von 10 Tagen). Auch ein gesetzlicher Vertreter oder eine bevollmächtigte Person kann die Anfrage stellen.
@@ -118,3 +125,6 @@ Wenn du eine Verletzung des Datenschutzes melden oder dich dazu beraten lassen m
 ## 11. Änderungen dieser Erklärung
 
 Wenn sich diese Erklärung ändert, werden die Änderungen und ihr Gültigkeitsdatum vor dem Inkrafttreten in der App und auf dieser Seite veröffentlicht.
+
+- 25\. Dezember 2026: Erste Fassung ([Version 1](/wuxia/history/privacy/1))
+- 12\. Januar 2027: Mitteilungsdaten, Nachweis der Einwilligung in Werbemitteilungen und die Unternehmen ergänzt, die Mitteilungen zustellen (Google, Apple) (Version 2)

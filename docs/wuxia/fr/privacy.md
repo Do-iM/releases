@@ -7,8 +7,8 @@ title: Politique de confidentialité de Peerless Wulin Road
 
 DDD (l’« Opérateur ») accorde de l’importance aux données personnelles des utilisateurs de Peerless Wulin Road (le « Service ») et respecte la loi sur la protection des données personnelles de la République de Corée ainsi que les autres lois applicables. Cette politique explique quelles données l’Opérateur collecte et pourquoi, comment il les utilise et quand il les supprime.
 
-- Date d’entrée en vigueur : 25 décembre 2026
-- Version : 1
+- Date d’entrée en vigueur : 12 janvier 2027
+- Version : 2
 
 [한국어](/wuxia/ko/privacy) · [English](/wuxia/privacy) · [日本語](/wuxia/ja/privacy) · [繁體中文](/wuxia/zh-Hant/privacy) · [Español](/wuxia/es/privacy) · [Português](/wuxia/pt-BR/privacy) · [Deutsch](/wuxia/de/privacy) · **Français**
 
@@ -27,12 +27,14 @@ Le Service crée un compte invité à la première ouverture, sans inscription. 
 | Informations du compte associé (identifiant de compte, adresse e-mail, nom et adresse de la photo de profil fournis par Google ou Apple) | Si vous associez un compte | Pour vous connecter avec le compte associé. L’adresse e-mail, le nom et l’adresse de la photo ne sont reçus que si Google ou Apple les fournit. |
 | Progression du jeu | Si vous associez un compte | Enregistrée sur le serveur afin que vous puissiez continuer sur un autre appareil. |
 | Chat (messages envoyés, pseudo, secte de votre personnage principal, langue, heure d’envoi, signalements) | Si vous utilisez le chat | Pour afficher les messages dans le salon, bloquer les insultes et la publicité, et traiter les signalements. |
+| Données de notification (jeton de notification de l’appareil, type d’appareil (Android, iOS), langue, fuseau horaire, notifications choisies) | Si vous choisissez de recevoir des notifications | Pour vous envoyer sur votre téléphone les avis de maintenance et les nouveautés. Le fuseau horaire sert à ne pas envoyer de notifications publicitaires la nuit. |
+| Trace du consentement aux notifications publicitaires (accord ou désactivation, texte affiché à ce moment-là, langue, heure) | Si vous activez ou désactivez les notifications publicitaires | Pour n’envoyer des notifications publicitaires qu’aux personnes qui ont accepté et vérifier quand vous avez accepté ou les avez désactivées. |
 | Journaux d’utilisation, heures d’accès, adresse IP | Automatique | Enregistrés automatiquement par le serveur. Utilisés pour analyser les erreurs et prévenir les abus. |
 | Statistiques d’utilisation : écrans consultés, étapes du guide de départ franchies, résultats des combats (secte, palier, victoire ou défaite, durée, abandon en cours), résultats du tournoi et de la Chasse à la Bête Divine, nombre d’invocations, résultat de la fenêtre d’achat (produit, achat effectué ou non), version de l’app, type d’appareil (Android, iOS), langue | Automatique | Elles ne sont pas enregistrées avec votre compte ni votre adresse IP, mais avec le numéro d’installation ci-dessous. |
 | Date de première utilisation des fonctions principales : choix du nom, fin du tutoriel, première invocation d’un personnage, premier palier franchi, première secte entièrement franchie, premier combat du tournoi, première Chasse à la Bête Divine, premier message dans le chat, association de Google ou Apple, premier achat | Automatique | Enregistrée avec votre compte et le numéro d’installation ci-dessous. Seule la date de première utilisation est conservée, sans l’heure ni aucun contenu. |
 | Informations d’installation : un numéro d’installation aléatoire, la façon dont l’app a été installée (informations d’installation de Google Play, liens créés par l’Opérateur), des informations sur l’appareil (version du système, modèle, langue, fuseau horaire), les jours où vous ouvrez l’app | Automatique | Envoyées une fois au premier lancement, puis une fois chaque jour où vous ouvrez l’app. Elles servent à savoir d’où viennent les installations et si les joueurs reviennent. Le numéro d’installation est une valeur aléatoire que l’app enregistre sur votre appareil ; il est supprimé de l’appareil lorsque vous supprimez l’app. L’Opérateur ne lit pas les identifiants publicitaires (identifiant publicitaire Android, IDFA iOS). |
 
-L’Opérateur ne collecte ni numéro d’identité, ni numéro de téléphone, ni localisation, ni données de moyen de paiement. Les paiements sont traités par Google Play et l’App Store ; l’Opérateur ne reçoit que les informations de reçu nécessaires pour confirmer une transaction. Le Service ne contient aucune publicité.
+L’Opérateur ne collecte ni numéro d’identité, ni numéro de téléphone, ni localisation, ni données de moyen de paiement. Les paiements sont traités par Google Play et l’App Store ; l’Opérateur ne reçoit que les informations de reçu nécessaires pour confirmer une transaction. Les écrans du Service ne contiennent aucune publicité, et les notifications publicitaires ne sont envoyées qu’aux personnes qui les ont acceptées séparément.
 
 ## 2. Pourquoi nous utilisons vos données
 
@@ -41,6 +43,7 @@ L’Opérateur ne collecte ni numéro d’identité, ni numéro de téléphone, 
 - Pour trouver des adversaires et relier deux appareils lors du tournoi et des duels amicaux
 - Pour vous connecter avec un compte associé et vous permettre de poursuivre votre progression sur un autre appareil
 - Pour afficher les messages du chat, bloquer les insultes et la publicité, et traiter les signalements
+- Pour envoyer les avis de maintenance et les nouveautés sous forme de notifications, et des notifications publicitaires uniquement aux personnes qui ont accepté
 - Pour analyser les erreurs, prévenir les abus et améliorer le Service (les statistiques d’utilisation et les dates de première utilisation des fonctions principales permettent de voir à quel moment les joueurs s’arrêtent)
 
 ## 3. Données visibles par les autres utilisateurs
@@ -51,13 +54,14 @@ L’Opérateur ne collecte ni numéro d’identité, ni numéro de téléphone, 
 
 ## 4. Conservation et suppression
 
-Lorsque vous supprimez votre compte dans Réglages > Supprimer le compte, vos données personnelles sont détruites sans délai. La progression du jeu enregistrée sur le serveur, vos données du tournoi et vos messages du chat sont également supprimés. Les données suivantes sont conservées pendant la durée indiquée, puis détruites.
+Lorsque vous supprimez votre compte dans Réglages > Supprimer le compte, vos données personnelles sont détruites sans délai. La progression du jeu enregistrée sur le serveur, vos données du tournoi, vos messages du chat et vos données de notification sont également supprimés. Les données de notification sont aussi supprimées immédiatement lorsque vous désactivez les notifications dans les réglages du jeu. Les données suivantes sont conservées pendant la durée indiquée, puis détruites.
 
 | Données conservées | Durée | Fondement |
 |---|---|---|
 | Données de paiement (produit, montant, numéro de transaction du store, heure du paiement) | 6 ans à compter du 1er janvier de l’année suivant le paiement | Loi coréenne sur la protection des consommateurs dans le commerce électronique et loi-cadre sur les impôts nationaux |
 | Données de réclamations ou de règlement des litiges | 3 ans | Loi coréenne sur la protection des consommateurs dans le commerce électronique |
 | Journaux d’accès | 3 mois | Loi coréenne sur la protection du secret des communications |
+| Trace du consentement aux notifications publicitaires | Tant que vous utilisez le Service | Loi coréenne sur la promotion de l’utilisation des réseaux d’information et de communication et la protection de l’information. Lorsque vous supprimez votre compte, cette trace en est dissociée et ne subsiste que sous une forme ne pouvant être rattachée à personne. |
 | Statistiques d’utilisation, dates de première utilisation des fonctions principales | 13 mois à compter de leur enregistrement | Amélioration du Service. Lorsque vous supprimez votre compte, les dates sont dissociées de celui-ci et ne subsistent que sous forme de statistiques ne pouvant être rattachées à personne. |
 | Informations d’installation | 13 mois à compter de leur enregistrement | Analyse de l’origine des installations et des retours. Supprimées automatiquement à l’issue de ce délai. |
 
@@ -73,9 +77,11 @@ L’Opérateur confie le traitement de données personnelles aux sociétés suiv
 |---|---|---|---|---|
 | Supabase, Inc. (infrastructure : Amazon Web Services) | Base de données, connexion, fonctions serveur, chat, recherche d’adversaires et résultats du tournoi, et signal de connexion des duels en temps réel | Données de la section 1 | République de Corée (région AWS de Séoul). Du personnel aux États-Unis et à Singapour peut y accéder pour le support | Jusqu’à la suppression du compte ou la fin du contrat |
 | Cloudflare, Inc. | Relais du tournoi et des duels amicaux (uniquement lorsque la connexion directe est impossible) | Adresse IP, données échangées pendant le duel | Pays où se trouve le serveur Cloudflare le plus proche de vous (États-Unis, etc.) | Non conservées (uniquement pendant le relais) |
+| Google LLC | Envoi des notifications sur Android (Firebase Cloud Messaging) | Jeton de notification de l’appareil, identifiant d’installation Firebase, titre et contenu de la notification | Pays où Google dispose d’installations (États-Unis, etc.) | Notifications : jusqu’à leur remise (28 jours au maximum). L’identifiant d’installation est supprimé dans les 180 jours après 270 jours sans utilisation ou après une demande de suppression |
+| Apple Inc. | Envoi des notifications sur iOS (Apple Push Notification service) | Jeton de notification de l’appareil, titre et contenu de la notification | États-Unis, etc. | Notifications : jusqu’à leur remise (30 jours au maximum) |
 
 - Quand et comment : transférées via une connexion chiffrée (HTTPS ; DTLS pour les duels) à chaque utilisation du Service.
-- Si vous ne souhaitez pas que vos données soient transférées à l’étranger, vous pouvez ne pas jouer au tournoi ni faire de duels amicaux, ou cesser d’utiliser le Service et supprimer votre compte.
+- Si vous ne souhaitez pas que vos données soient transférées à l’étranger, vous pouvez ne pas jouer au tournoi ni faire de duels amicaux et laisser les notifications désactivées, ou cesser d’utiliser le Service et supprimer votre compte.
 
 ## 6. Communication à des tiers
 
@@ -86,6 +92,7 @@ L’Opérateur ne communique pas de données personnelles en dehors des cas déc
 Vous pouvez demander l’accès, la rectification ou la suppression de vos données personnelles, ou l’arrêt de leur traitement. Dans l’app, vous pouvez procéder ainsi :
 
 - **Suppression (résiliation)** : dans Réglages > Supprimer le compte, vous pouvez supprimer vos données d’achat, la progression du jeu enregistrée sur le serveur et vos messages du chat. Si vous utilisez un compte invité, le compte est aussi supprimé. Pour supprimer toutes les apps et tous les comptes de l’Opérateur, utilisez https://apps.dee3.me/account/.
+- **Désactiver les notifications et les notifications publicitaires** : vous pouvez le faire à tout moment dans le jeu, dans Réglages > Notifications.
 - **Accès, rectification, arrêt du traitement** : envoyez votre demande au contact ci-dessous.
 
 L’Opérateur traitera votre demande sans délai (sous 10 jours). Un représentant légal ou une personne mandatée peut aussi faire la demande.
@@ -118,3 +125,6 @@ Si vous souhaitez signaler une atteinte à la vie privée ou obtenir des conseil
 ## 11. Modifications de cette politique
 
 Si cette politique change, les modifications et leur date d’entrée en vigueur sont publiées dans l’app et sur cette page avant leur application.
+
+- 25 décembre 2026 : première version ([version 1](/wuxia/history/privacy/1))
+- 12 janvier 2027 : ajout des données de notification, de la trace du consentement aux notifications publicitaires et des entreprises qui remettent les notifications (Google, Apple) (version 2)
